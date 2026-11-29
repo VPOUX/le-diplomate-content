@@ -1,0 +1,428 @@
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Le Diplomate</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  /* Layout: a single broadsheet column on aged paper, masthead up top, rubriques as dated dispatches, rule-lines between sections */
+  :root{
+    --paper:#f2ecdd;
+    --paper-2:#eae2cc;
+    --ink:#2a2420;
+    --ink-soft:#54493f;
+    --rule:#2a2420;
+    --accent:#7a2b22;
+    --accent-soft:#9c5a4c;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#1c1812;
+      --paper-2:#242019;
+      --ink:#ece3d2;
+      --ink-soft:#c9bca7;
+      --rule:#ece3d2;
+      --accent:#d98a73;
+      --accent-soft:#c97a63;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#1c1812;
+    --paper-2:#242019;
+    --ink:#ece3d2;
+    --ink-soft:#c9bca7;
+    --rule:#ece3d2;
+    --accent:#d98a73;
+    --accent-soft:#c97a63;
+    color-scheme: dark;
+  }
+
+  *{box-sizing:border-box;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Source Serif 4", Georgia, serif;
+    line-height:1.55;
+  }
+  .wrap{
+    max-width:720px;
+    margin:0 auto;
+    padding-left:max(18px, env(safe-area-inset-left,0px));
+    padding-right:max(18px, env(safe-area-inset-right,0px));
+    padding-block: 28px 56px;
+  }
+
+  .masthead{
+    text-align:center;
+    border-bottom:3px solid var(--rule);
+    padding-bottom:14px;
+    margin-bottom:10px;
+  }
+  .masthead .kicker{
+    font-family:"JetBrains Mono", monospace;
+    font-size:11px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+  }
+  .masthead h1{
+    font-family:"Fraunces", serif;
+    font-weight:700;
+    font-size:clamp(2.4rem, 9vw, 3.6rem);
+    letter-spacing:-0.01em;
+    margin:6px 0 8px;
+  }
+  .masthead .meta-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    gap:12px;
+    font-family:"JetBrains Mono", monospace;
+    font-size:11px;
+    letter-spacing:0.05em;
+    color:var(--ink-soft);
+    border-top:1px solid var(--ink-soft);
+    padding-top:8px;
+    flex-wrap:wrap;
+  }
+
+  .listen-bar{
+    display:flex;
+    justify-content:center;
+    margin:16px 0 4px;
+  }
+  #listenBtn{
+    font-family:"JetBrains Mono", monospace;
+    font-size:12px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    background:var(--paper-2);
+    color:var(--ink);
+    border:1.5px solid var(--ink);
+    border-radius:999px;
+    padding:9px 18px;
+    cursor:pointer;
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    transition:background .15s ease, color .15s ease;
+  }
+  #listenBtn:hover{ background:var(--ink); color:var(--paper); }
+  #listenBtn[data-playing="true"]{ background:var(--accent); color:var(--paper); border-color:var(--accent); }
+
+  article.section{
+    margin-top:34px;
+    padding-top:22px;
+    border-top:1px solid var(--ink-soft);
+  }
+  article.section:first-of-type{ margin-top:26px; }
+
+  .rubrique-label{
+    font-family:"JetBrains Mono", monospace;
+    font-size:11px;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    color:var(--accent);
+    display:flex;
+    align-items:center;
+    gap:8px;
+  }
+  .rubrique-label::after{
+    content:"";
+    flex:1;
+    height:1px;
+    background:var(--ink-soft);
+    opacity:.5;
+  }
+
+  h2.titre{
+    font-family:"Fraunces", serif;
+    font-weight:600;
+    font-size:clamp(1.5rem, 5.5vw, 2.05rem);
+    line-height:1.18;
+    margin:10px 0 8px;
+    text-wrap:balance;
+  }
+  .chapeau{
+    font-family:"Fraunces", serif;
+    font-style:italic;
+    font-weight:500;
+    font-size:1.08rem;
+    color:var(--ink-soft);
+    margin:0 0 14px;
+    text-wrap:balance;
+  }
+  .duree{
+    font-family:"JetBrains Mono", monospace;
+    font-size:10.5px;
+    letter-spacing:0.05em;
+    color:var(--ink-soft);
+    margin-bottom:16px;
+  }
+
+  .corps p{
+    margin:0 0 14px;
+    font-size:1.02rem;
+  }
+  .corps p:first-of-type::first-letter{
+    font-family:"Fraunces", serif;
+    font-weight:700;
+    font-size:2.9em;
+    float:left;
+    line-height:0.85;
+    padding-right:7px;
+    padding-top:3px;
+    color:var(--accent);
+  }
+
+  .essentiel{
+    background:var(--paper-2);
+    border:1px solid var(--ink-soft);
+    border-radius:4px;
+    padding:14px 16px;
+    margin:18px 0;
+  }
+  .essentiel-label{
+    font-family:"JetBrains Mono", monospace;
+    font-size:10px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--accent-soft);
+    margin-bottom:8px;
+  }
+  .essentiel ul{
+    margin:0;
+    padding-left:1.1em;
+  }
+  .essentiel li{
+    font-size:0.92rem;
+    margin-bottom:5px;
+    color:var(--ink-soft);
+  }
+  .essentiel li::marker{ color:var(--accent); }
+
+  .signature{
+    font-family:"JetBrains Mono", monospace;
+    font-size:11px;
+    letter-spacing:0.05em;
+    color:var(--ink-soft);
+    text-align:right;
+    margin-top:14px;
+  }
+
+  .editorial .titre{ font-style:italic; }
+  .editorial{
+    background:linear-gradient(180deg, transparent, var(--paper-2) 40%);
+    padding-bottom:10px;
+  }
+
+  footer{
+    margin-top:40px;
+    padding-top:16px;
+    border-top:3px solid var(--rule);
+    text-align:center;
+    font-family:"JetBrains Mono", monospace;
+    font-size:10.5px;
+    letter-spacing:0.08em;
+    color:var(--ink-soft);
+  }
+
+  @media (max-width:440px){
+    .masthead h1{ font-size:2.2rem; }
+    .meta-row{ font-size:10px; }
+  }
+</style>
+
+<div class="wrap">
+
+  <div class="masthead">
+    <div class="kicker">Revue matinale de géopolitique</div>
+    <h1>Le Diplomate</h1>
+    <div class="meta-row">
+      <span>Édition n° 53</span>
+      <span>Dimanche 29 novembre 2026</span>
+      <span>07:40</span>
+    </div>
+  </div>
+
+  <div class="listen-bar">
+    <button id="listenBtn" data-playing="false" aria-pressed="false">🔊 Écouter la revue</button>
+  </div>
+
+  <article class="section" data-rubrique="UNE">
+    <div class="rubrique-label">À la une</div>
+    <h2 class="titre">Taïwan-Chine : Pékin hausse le ton après des élections locales qui fragilisent le camp indépendantiste</h2>
+    <p class="chapeau">La défaite du parti au pouvoir à la mairie de Taipei et les accusations d'ingérence chinoise relancent la pression de Pékin sur l'île, sur fond de rivalité stratégique avec Washington.</p>
+    <div class="duree">⏱ 5 min de lecture</div>
+    <div class="corps">
+      <p>Les élections locales taïwanaises de la fin novembre ont tourné au revers politique pour le Parti démocrate progressiste (DPP) du président Lai Ching-te, qui n'est pas parvenu à reprendre la mairie de Taipei. Ce résultat, suivi de près à Pékin comme à Washington, est interprété comme un coup porté à la stratégie de Lai à mi-mandat, dans une île où les scrutins locaux sont traditionnellement moins polarisés par la question des relations avec la Chine continentale que les élections nationales.</p>
+      <p>Côté chinois, la rhétorique officielle s'est durcie au lendemain du vote. Pékin a mis en garde contre les « forces sécessionnistes » à Taïwan, le média d'État CGTN qualifiant certains candidats, dont le maire sortant de Taipei Shen Pao-yang, de partisans acharnés de l'indépendance. Cette séquence s'inscrit dans un effort plus large de Pékin pour peser sur le débat intérieur taïwanais sans intervenir frontalement dans un scrutin local.</p>
+      <p>Les autorités de sécurité taïwanaises affirment de leur côté que la désinformation attribuée à la Chine continentale a progressé d'environ 48 % sur les neuf premiers mois de 2026, avec des contenus ciblant la sécurité énergétique et alimentaire, la défense et des candidats précis. Le bureau de la sécurité nationale évoque six leviers d'influence, dont des offres de billets d'avion à prix réduit pour les Taïwanais résidant en Chine continentale, ainsi que l'enregistrement de candidats affiliés à un parti pro-unification.</p>
+      <p>L'enjeu dépasse la seule politique locale : le détroit de Taïwan reste l'un des points de friction les plus surveillés de la rivalité sino-américaine, avec des répercussions directes sur la sécurité des chaînes d'approvisionnement mondiales en semi-conducteurs, dont Taïwan est un fournisseur central. Toute séquence de tension susceptible d'affecter la stabilité du détroit est donc suivie avec une attention particulière par les partenaires économiques de l'île, au-delà des seuls enjeux de sécurité régionale.</p>
+      <p>Position de la France : aucune réaction officielle française spécifique à ce scrutin local n'a pu être identifiée à ce stade. Paris maintient de longue date une position constante sur le dossier taïwanais, rappelée à plusieurs reprises par le ministère de l'Europe et des Affaires étrangères : la France est opposée à toute modification unilatérale du statu quo par la force ou la menace du recours à la force, et se dit attachée à la préservation de la paix et de la stabilité dans le détroit de Taïwan. Cette position de principe ne doit toutefois pas être présentée comme une réaction aux élections locales de cette semaine, qu'aucune déclaration spécifique n'est venue commenter.</p>
+    </div>
+    <div class="essentiel">
+      <div class="essentiel-label">L'essentiel</div>
+      <ul>
+        <li>Le DPP du président Lai Ching-te échoue à reprendre la mairie de Taipei, un revers politique à mi-mandat</li>
+        <li>Pékin dénonce des « forces sécessionnistes » et durcit sa rhétorique après le scrutin</li>
+        <li>Taipei évoque une ingérence informationnelle chinoise en hausse de 48 % en 2026</li>
+        <li>Aucune réaction officielle française spécifique identifiée ; Paris rappelle sa position constante de refus de toute modification du statu quo par la force</li>
+      </ul>
+    </div>
+    <div class="signature">Par la rédaction du Diplomate</div>
+  </article>
+
+  <article class="section" data-rubrique="GEOPOLITIQUE">
+    <div class="rubrique-label">Géopolitique</div>
+    <h2 class="titre">Israël, détroit d'Ormuz, aciéries ukrainiennes, Espagne : quatre fronts sous tension</h2>
+    <p class="chapeau">De la formation d'un gouvernement israélien à l'élection espagnole, en passant par les tankers d'Ormuz et l'industrie lourde ukrainienne, plusieurs dossiers structurants évoluent simultanément.</p>
+    <div class="duree">⏱ 7 min de lecture</div>
+    <div class="corps">
+      <p>En Israël, le président a chargé le général de réserve Gadi Eisenkot de former un nouveau gouvernement, après que la coalition de Benjamin Netanyahu a perdu sa majorité parlementaire lors des élections d'octobre. Des discussions circulent sur un éventuel accord de rotation au poste de premier ministre entre Eisenkot et Netanyahu, mais les obstacles restent nombreux : les partis ultraorthodoxes exigent le maintien des exemptions de service militaire pour leurs étudiants, tandis que plusieurs figures de l'opposition, dont Avigdor Liberman et Yair Golan, ont exclu de siéger dans un gouvernement incluant Netanyahu.</p>
+      <p>Position de la France : le ministre de l'Europe et des Affaires étrangères, Jean-Noël Barrot, avait indiqué avant les élections israéliennes d'octobre que la diplomatie française garderait son cap quel que soit le résultat du scrutin, réaffirmant le soutien de Paris à la sécurité d'Israël et à une solution à deux États, tout en maintenant ses critiques sur la conduite des opérations israéliennes à Gaza, en Cisjordanie et au Liban. Il s'agit toutefois d'une position générale antérieure au mandat confié à Eisenkot ; aucune déclaration française spécifique sur cette nouvelle étape de la formation du gouvernement n'a été identifiée à ce stade.</p>
+      <p>Dans le détroit d'Ormuz, plusieurs pétroliers ont été touchés à la mi-novembre par des projectiles non identifiés ou auraient heurté des mines, selon les Gardiens de la révolution iraniens, qui évoquent plusieurs navires en feu ou coulés depuis le début du mois. L'agence maritime britannique UKMTO a relevé son niveau de menace à « substantiel » dans la zone. Ces incidents, dont l'ampleur exacte reste difficile à vérifier de façon indépendante, mettent à l'épreuve une trêve déjà fragile entre Téhéran et Washington et renouvellent les inquiétudes sur la sécurité d'une des routes énergétiques les plus stratégiques au monde.</p>
+      <p>Position de la France : la France figure parmi la vingtaine de pays qui ont condamné dans un communiqué commun les attaques contre des navires et des infrastructures pétrolières et gazières dans la région, en demandant un moratoire immédiat et global sur les frappes visant des infrastructures civiles. Paris a par ailleurs fait état d'une initiative franco-britannique de sécurisation du détroit, présentée comme étant à un stade avancé et distincte de la coalition conduite par les États-Unis. Des échanges entre Emmanuel Macron et le président iranien Massoud Pezeshkian ont également été évoqués dans ce contexte. Ces prises de position s'inscrivent toutefois dans la durée de la crise et ne constituent pas une réaction formellement datée aux tout derniers incidents de la mi-novembre.</p>
+      <p>En Ukraine, les frappes russes continues contre les sites sidérurgiques ont provoqué l'arrêt de la production dans plusieurs grandes aciéries, une situation inédite depuis l'indépendance du pays. Le complexe d'ArcelorMittal à Kryvyi Rih, premier site du pays, a notamment suspendu son activité, et un responsable de Metinvest a indiqué que l'Ukraine ne disposait plus, de fait, d'une industrie sidérurgique opérationnelle. La presse évoque désormais le risque de voir émerger des « villes zombies » dans les bassins industriels les plus touchés, où l'arrêt de la production prive des bassins d'emploi entiers de leur activité économique.</p>
+      <p>Position de la France : le Quai d'Orsay a condamné à plusieurs reprises des vagues de frappes russes contre les infrastructures civiles et énergétiques ukrainiennes, les qualifiant de potentiellement constitutives de crimes de guerre, notamment après des frappes sur le réseau énergétique de la région de Zaporijjia début novembre. Aucune déclaration française distincte visant spécifiquement les sites sidérurgiques n'a toutefois été identifiée à ce stade ; la doctrine française de qualification de ces frappes en crimes de guerre potentiels s'applique néanmoins à la campagne plus large contre l'industrie lourde ukrainienne.</p>
+      <p>En Espagne, les électeurs se rendent aux urnes ce week-end dans un scrutin où le Parti populaire (PP) d'Alberto Núñez Feijóo part favori selon les sondages et les marchés prédictifs, avec Vox en position de faiseur de roi. Les agrégateurs de sondages créditent le PP d'environ 32 % des intentions de vote contre 26 % pour les socialistes de Pedro Sánchez et proche de 19 % pour Vox, un résultat qui, s'il se confirme, consacrerait une nouvelle progression de la droite radicale en Europe du Sud.</p>
+      <p>Position de la France : aucune réaction officielle française à ce scrutin espagnol n'a pu être identifiée à ce stade, le vote se déroulant au moment de la rédaction de cette édition.</p>
+    </div>
+    <div class="essentiel">
+      <div class="essentiel-label">L'essentiel</div>
+      <ul>
+        <li>Israël : Gadi Eisenkot chargé de former un gouvernement après la perte de majorité de Netanyahu ; la position française de fond reste inchangée, sans réaction spécifique identifiée</li>
+        <li>Détroit d'Ormuz : nouvelle vague d'attaques contre des pétroliers, trêve américano-iranienne fragilisée ; la France et le Royaume-Uni avancent une initiative de sécurisation distincte de celle de Washington</li>
+        <li>Ukraine : l'arrêt inédit de la production sidérurgique fait craindre l'apparition de « villes zombies » industrielles ; Paris dénonce de façon générale les frappes sur les infrastructures civiles comme de possibles crimes de guerre</li>
+        <li>Espagne : scrutin législatif sous tension avec un PP favori et Vox en position de faiseur de roi ; aucune réaction française identifiée, le vote étant en cours</li>
+      </ul>
+    </div>
+    <div class="signature">Par la rédaction du Diplomate</div>
+  </article>
+
+  <article class="section" data-rubrique="GEOECONOMIE">
+    <div class="rubrique-label">Géoéconomie</div>
+    <h2 class="titre">Dette post-Covid, marché vert chinois et guerre des brevets de l'IA : la géoéconomie en mouvement</h2>
+    <p class="chapeau">De Bruxelles à Pékin en passant par la Silicon Valley, plusieurs dossiers économiques à forte portée géopolitique avancent de concert.</p>
+    <div class="duree">⏱ 6 min de lecture</div>
+    <div class="corps">
+      <p>À Bruxelles, la Commission européenne étudierait un report du remboursement de la dette commune contractée pendant la pandémie, dans le cadre du fonds de relance NextGenerationEU, afin de faciliter un accord plus large sur le budget européen. Ce fonds avait permis d'émettre jusqu'à 750 milliards d'euros de dette commune, une première pour l'Union, dont le remboursement doit en principe commencer à partir de 2028 ; un report de cette échéance aurait des implications directes sur les marges de négociation budgétaire des États membres pour les années à venir.</p>
+      <p>En Chine, Pékin construit un marché national permettant d'échanger en temps réel l'électricité solaire et éolienne, dans l'objectif de réduire la consommation de charbon. Ce projet, présenté comme une révolution dans la gestion du mix énergétique chinois, illustre la volonté de Pékin de peser davantage sur les normes mondiales de la transition énergétique, à un moment où la compétition sino-occidentale sur les technologies vertes s'intensifie.</p>
+      <p>Aux États-Unis, plusieurs cabinets d'avocats d'affaires retarderaient des opérations de capital-investissement sous l'effet des bouleversements liés à l'intelligence artificielle, les investisseurs cherchant des garanties sur l'adaptation des pratiques de facturation du secteur juridique à cette nouvelle donne technologique. Ce mouvement illustre la manière dont la diffusion rapide de l'IA générative commence à redessiner des pans entiers des services financiers et juridiques, au-delà du seul secteur technologique.</p>
+      <p>Dans le même secteur, OpenAI a engagé une contre-plainte contre Apple, qu'elle accuse d'avoir dérobé des secrets commerciaux, une nouvelle étape dans la rivalité croissante entre grands acteurs de l'intelligence artificielle et géants historiques de la technologie, avec des implications potentielles sur les politiques industrielles nationales en matière d'IA.</p>
+      <p>Sur le terrain commercial, le constructeur automobile chinois Geely viserait à plus que doubler ses ventes au Royaume-Uni, portant son réseau de concessions à 140 d'ici la mi-2027, malgré la menace de nouvelles barrières commerciales britanniques visant les véhicules électriques chinois. Ce dossier illustre les tensions persistantes entre les ambitions d'expansion des constructeurs chinois et les réflexes protectionnistes croissants des marchés occidentaux, déjà observés dans l'Union européenne et aux États-Unis.</p>
+      <p>Enfin, la note de crédit de l'Afrique du Sud a été relevée après plusieurs années de stagnation économique, un signal positif pour la crédibilité des réformes engagées par Pretoria et pour l'accès du pays aux marchés de capitaux internationaux, dans un contexte où plusieurs économies émergentes cherchent à regagner la confiance des investisseurs.</p>
+    </div>
+    <div class="essentiel">
+      <div class="essentiel-label">L'essentiel</div>
+      <ul>
+        <li>Bruxelles envisagerait de reporter le remboursement de la dette commune post-Covid pour débloquer un accord budgétaire européen</li>
+        <li>Pékin bâtit un marché national de l'électricité verte pour réduire sa dépendance au charbon, renforçant son poids dans la transition énergétique mondiale</li>
+        <li>L'IA bouleverse déjà le secteur juridique et financier américain, tandis qu'OpenAI et Apple s'affrontent sur des secrets commerciaux</li>
+        <li>Geely accélère au Royaume-Uni malgré la menace de barrières commerciales ; l'Afrique du Sud voit sa note de crédit relevée</li>
+      </ul>
+    </div>
+    <div class="signature">Par la rédaction du Diplomate</div>
+  </article>
+
+  <article class="section" data-rubrique="FRANCE">
+    <div class="rubrique-label">France</div>
+    <h2 class="titre">Budget 2027 dans l'impasse à l'Assemblée, nouvelle enquête sur des fuites au profit du RN</h2>
+    <p class="chapeau">Le volet recettes du budget 2027 a été rejeté à l'unanimité par les députés, tandis qu'une information judiciaire vise des fuites de documents confidentiels vers le Rassemblement national.</p>
+    <div class="duree">⏱ 5 min de lecture</div>
+    <div class="corps">
+      <p>À l'Assemblée nationale, les députés ont rejeté à l'unanimité, début novembre, la partie recettes du projet de loi de finances pour 2027, un épisode qui illustre l'absence de majorité stable autour du texte budgétaire. Le texte initial du gouvernement part désormais vers le Sénat sans que la partie dépenses n'ait pu être examinée à l'Assemblée, celle-ci ne pouvant être débattue qu'une fois la partie recettes adoptée. Le gouvernement vise un déficit public ramené à 5 % du produit intérieur brut en 2027, contre 5,4 % attendu cette année.</p>
+      <p>Face à l'absence de majorité, plusieurs options sont évoquées pour que le texte puisse malgré tout aboutir, dont un recours à l'article 49.3 de la Constitution par le Premier ministre Sébastien Lecornu, ou la voie des ordonnances. Plusieurs responsables politiques, de bords différents, ont qualifié le projet de budget, une fois amendé en commission, d'« indigeste » et de « sans cohérence », signe des tensions qui traversent la majorité relative comme l'opposition sur la trajectoire des finances publiques.</p>
+      <p>Sur le plan judiciaire, une nouvelle information judiciaire a été ouverte visant des soupçons de fuites de documents confidentiels du ministère de l'Intérieur vers le Rassemblement national. Des perquisitions ont été menées au siège du parti ainsi qu'au ministère, après la découverte d'éléments évoquant un document confidentiel lors d'une précédente perquisition menée par le Parquet européen. La présence, selon Le Monde, d'un procureur adjoint de Paris lors de la perquisition au siège du RN a suscité des interrogations, le parquet assurant que cette présence n'avait pas de lien avec le dossier. Le Rassemblement national a dénoncé une « manipulation » et indiqué ne pas vouloir commenter davantage une procédure en cours.</p>
+    </div>
+    <div class="essentiel">
+      <div class="essentiel-label">L'essentiel</div>
+      <ul>
+        <li>L'Assemblée nationale rejette à l'unanimité le volet recettes du budget 2027, qui part au Sénat sans examen des dépenses</li>
+        <li>Le gouvernement vise un déficit de 5 % du PIB en 2027 ; un recours au 49.3 ou aux ordonnances est évoqué faute de majorité</li>
+        <li>Une information judiciaire est ouverte sur des fuites de documents du ministère de l'Intérieur vers le RN, qui dénonce une « manipulation »</li>
+      </ul>
+    </div>
+    <div class="signature">Par la rédaction du Diplomate</div>
+  </article>
+
+  <article class="section editorial" data-rubrique="REGARD_DIPLOMATE">
+    <div class="rubrique-label">Le regard du diplomate</div>
+    <h2 class="titre">Ce que les urnes et les hauts-fourneaux nous rappellent</h2>
+    <div class="duree">⏱ 4 min de lecture</div>
+    <div class="corps">
+      <p>Trois scrutins se tiennent presque simultanément cette semaine à Taïwan, en Israël et en Espagne, et dans les trois cas, l'enjeu dépasse largement la politique intérieure : ingérence informationnelle supposée à Taïwan, recomposition d'une coalition en Israël sous le regard des partenaires occidentaux, poussée d'une droite radicale en Espagne qui s'inscrit dans une tendance européenne plus large. Un principe de lecture diplomatique utile ici consiste à toujours distinguer ce qui relève de la politique intérieure d'un pays de ce qui constitue, de fait, un terrain d'influence extérieure assumé ou non. Confondre les deux conduit à surinterpréter des résultats locaux comme des signaux géopolitiques univoques, alors que la réalité est souvent plus fragmentée.</p>
+      <p>L'autre fil de la journée est celui de l'infrastructure comme cible : aciéries ukrainiennes à l'arrêt, pétroliers visés dans le détroit d'Ormuz. Dans les deux cas, ce ne sont pas seulement des capacités militaires qui sont visées, mais des capacités économiques et logistiques dont la perte se mesure en années plutôt qu'en mois. C'est là une leçon de lecture diplomatique de plus long terme : la guerre économique par l'attrition des infrastructures critiques est devenue, pour certains acteurs, un substitut ou un complément à l'affrontement direct, rendant d'autant plus nécessaire une vigilance constante sur la frontière, parfois ténue, entre déclaration de principe et engagement réellement documenté des chancelleries, la France comprise. Ce dernier point, qui n'est qu'un avis éditorial, mérite d'être gardé à l'esprit par tout lecteur attentif de la presse diplomatique.</p>
+    </div>
+    <div class="essentiel">
+      <div class="essentiel-label">L'essentiel</div>
+      <ul>
+        <li>Les scrutins de Taïwan, d'Israël et d'Espagne rappellent qu'il faut distinguer dynamiques intérieures et terrains d'influence extérieure</li>
+        <li>L'attrition des infrastructures critiques (aciéries, routes maritimes) devient un outil de conflit à part entière</li>
+        <li>Point de vue éditorial : la vigilance sur l'écart entre position de principe et réaction documentée reste une discipline de lecture essentielle</li>
+      </ul>
+    </div>
+    <div class="signature">L'éditorial du Diplomate</div>
+  </article>
+
+  <footer>Le Diplomate · Revue matinale générée automatiquement · 29 novembre 2026</footer>
+</div>
+
+<script>
+(function(){
+  var btn = document.getElementById('listenBtn');
+  var synth = window.speechSynthesis;
+  var utter = null;
+
+  function collectText(){
+    var parts = [];
+    document.querySelectorAll('article.section').forEach(function(sec){
+      var label = sec.querySelector('.rubrique-label');
+      var titre = sec.querySelector('.titre');
+      if(label) parts.push(label.textContent.trim() + '.');
+      if(titre) parts.push(titre.textContent.trim() + '.');
+      sec.querySelectorAll('.corps p').forEach(function(p){
+        parts.push(p.textContent.trim());
+      });
+      var sig = sec.querySelector('.signature');
+      if(sig) parts.push(sig.textContent.trim() + '.');
+    });
+    return parts.join(' ');
+  }
+
+  function stop(){
+    try{ synth.cancel(); }catch(e){}
+    btn.dataset.playing = 'false';
+    btn.setAttribute('aria-pressed','false');
+    btn.textContent = '🔊 Écouter la revue';
+  }
+
+  btn.addEventListener('click', function(){
+    if(!synth){
+      btn.textContent = 'Lecture vocale indisponible';
+      return;
+    }
+    if(btn.dataset.playing === 'true'){
+      stop();
+      return;
+    }
+    try{
+      synth.cancel();
+      utter = new SpeechSynthesisUtterance(collectText());
+      utter.lang = 'fr-FR';
+      utter.rate = 0.98;
+      utter.onend = stop;
+      utter.onerror = stop;
+      synth.speak(utter);
+      btn.dataset.playing = 'true';
+      btn.setAttribute('aria-pressed','true');
+      btn.textContent = '⏸ Arrêter la lecture';
+    }catch(e){
+      stop();
+    }
+  });
+
+  window.addEventListener('beforeunload', function(){
+    try{ synth.cancel(); }catch(e){}
+  });
+})();
+</script>
