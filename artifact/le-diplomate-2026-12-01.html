@@ -1,0 +1,488 @@
+<title>Le Diplomate — 1er décembre 2026</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: single-column press column (masthead, sticky rubrique nav, dispatch sections, telex-style "essentiel" sidebar boxes) */
+:root{
+  --paper:#e8e4d9;
+  --paper-raised:#f2efe6;
+  --ink:#1c1f2a;
+  --ink-soft:#52564f;
+  --rule:#c9c3b2;
+  --accent:#7a2731;
+  --accent-soft:#9c4a53;
+  --gold:#8a6d1f;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#13151d;
+    --paper-raised:#1b1e29;
+    --ink:#e8e4d9;
+    --ink-soft:#a8a79c;
+    --rule:#343a4a;
+    --accent:#c85561;
+    --accent-soft:#e07982;
+    --gold:#d1ab3e;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#13151d;
+  --paper-raised:#1b1e29;
+  --ink:#e8e4d9;
+  --ink-soft:#a8a79c;
+  --rule:#343a4a;
+  --accent:#c85561;
+  --accent-soft:#e07982;
+  --gold:#d1ab3e;
+  color-scheme: dark;
+}
+
+*{box-sizing:border-box}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:"Source Serif 4", Georgia, "Times New Roman", serif;
+  padding-left:max(16px, env(safe-area-inset-left,0px));
+  padding-right:max(16px, env(safe-area-inset-right,0px));
+  padding-block:0;
+}
+.utility{font-family:"Space Grotesk","Helvetica Neue",Arial,sans-serif;}
+h1,h2,h3{font-family:"Fraunces","Source Serif 4",Georgia,serif;text-wrap:balance;margin:0}
+
+.wrap{max-width:720px;margin:0 auto;}
+
+/* Masthead */
+.masthead{
+  padding-top:calc(env(safe-area-inset-top,0px) + 28px);
+  padding-bottom:18px;
+  border-bottom:3px solid var(--ink);
+  text-align:center;
+  position:relative;
+}
+.masthead .kicker{
+  font-family:"Space Grotesk",sans-serif;
+  font-size:11px;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:var(--accent);
+  margin-bottom:10px;
+}
+.masthead h1{
+  font-size:clamp(2.1rem,8vw,3.2rem);
+  font-weight:600;
+  letter-spacing:-0.01em;
+}
+.masthead .meta{
+  margin-top:10px;
+  font-family:"Space Grotesk",sans-serif;
+  font-size:12px;
+  color:var(--ink-soft);
+  letter-spacing:.04em;
+  display:flex;
+  justify-content:center;
+  gap:14px;
+  flex-wrap:wrap;
+}
+.masthead .meta span:not(:last-child)::after{content:"·";margin-left:14px;color:var(--rule)}
+
+/* Listen control — framed like a transmission dial */
+.transmit{
+  position:sticky;
+  top:calc(env(safe-area-inset-top,0px) + 10px);
+  z-index:5;
+  display:flex;
+  justify-content:center;
+  margin:16px 0 0;
+}
+.transmit button{
+  font-family:"Space Grotesk",sans-serif;
+  font-size:12.5px;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  background:var(--paper-raised);
+  color:var(--ink);
+  border:1.5px solid var(--ink);
+  border-radius:999px;
+  padding:9px 18px;
+  display:flex;
+  align-items:center;
+  gap:9px;
+  cursor:pointer;
+  box-shadow:0 2px 0 var(--rule);
+}
+.transmit button:hover{border-color:var(--accent);color:var(--accent)}
+.transmit button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.transmit .dot{
+  width:8px;height:8px;border-radius:50%;
+  background:var(--ink-soft);
+  flex:none;
+}
+.transmit button[data-playing="true"] .dot{
+  background:var(--accent);
+  animation:pulse 1.1s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce){ .transmit button[data-playing="true"] .dot{animation:none} }
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+
+/* Sommaire nav */
+nav.sommaire{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  justify-content:center;
+  margin:18px 0 0;
+  padding-bottom:18px;
+  border-bottom:1px solid var(--rule);
+}
+nav.sommaire a{
+  font-family:"Space Grotesk",sans-serif;
+  font-size:11px;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  text-decoration:none;
+  color:var(--ink-soft);
+  border:1px solid var(--rule);
+  padding:5px 10px;
+  border-radius:3px;
+}
+nav.sommaire a:hover{color:var(--accent);border-color:var(--accent)}
+
+/* Dispatch sections */
+article.dispatch{
+  padding:38px 0 30px;
+  border-bottom:1px solid var(--rule);
+  scroll-margin-top: calc(env(safe-area-inset-top,0px) + 70px);
+}
+article.dispatch:last-of-type{border-bottom:none}
+
+.tag-row{
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  gap:10px;
+  margin-bottom:10px;
+  flex-wrap:wrap;
+}
+.rubrique-tag{
+  font-family:"Space Grotesk",sans-serif;
+  font-size:11.5px;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--accent);
+  font-weight:600;
+}
+.rubrique-tag.edito{color:var(--gold)}
+.duree{
+  font-family:"Space Grotesk",sans-serif;
+  font-size:11px;
+  color:var(--ink-soft);
+  letter-spacing:.04em;
+}
+
+.dispatch h2{
+  font-size:clamp(1.5rem,5vw,2.05rem);
+  font-weight:600;
+  line-height:1.15;
+  margin-bottom:12px;
+}
+.chapeau{
+  font-style:italic;
+  color:var(--ink-soft);
+  font-size:1.08rem;
+  line-height:1.5;
+  margin-bottom:20px;
+  padding-left:14px;
+  border-left:2px solid var(--accent);
+}
+
+.corps p{
+  max-width:64ch;
+  font-size:1.03rem;
+  line-height:1.68;
+  margin:0 0 16px;
+}
+.corps p:first-of-type::first-letter{
+  font-family:"Fraunces",serif;
+  font-size:2.6em;
+  font-weight:600;
+  float:left;
+  line-height:.86;
+  padding-right:6px;
+  color:var(--accent);
+}
+
+.essentiel{
+  margin-top:24px;
+  background:var(--paper-raised);
+  border:1px dashed var(--rule);
+  border-radius:4px;
+  padding:16px 18px;
+  max-width:64ch;
+}
+.essentiel .label{
+  font-family:"Space Grotesk",sans-serif;
+  font-size:10.5px;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--ink-soft);
+  margin-bottom:10px;
+}
+.essentiel ul{margin:0;padding:0;list-style:none}
+.essentiel li{
+  font-family:"Space Grotesk",sans-serif;
+  font-size:.92rem;
+  line-height:1.5;
+  padding-left:16px;
+  position:relative;
+  margin-bottom:8px;
+  color:var(--ink);
+}
+.essentiel li::before{
+  content:"—";
+  position:absolute;
+  left:0;
+  color:var(--accent);
+}
+.essentiel li:last-child{margin-bottom:0}
+
+.signature{
+  margin-top:18px;
+  font-family:"Space Grotesk",sans-serif;
+  font-size:11.5px;
+  letter-spacing:.06em;
+  color:var(--ink-soft);
+  font-style:italic;
+}
+
+footer.colophon{
+  padding:28px 0 calc(40px + env(safe-area-inset-bottom,0px));
+  text-align:center;
+  font-family:"Space Grotesk",sans-serif;
+  font-size:11px;
+  letter-spacing:.06em;
+  color:var(--ink-soft);
+}
+
+</style>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Space+Grotesk:wght@400;500;600&display=swap">
+
+<div class="wrap">
+
+  <header class="masthead">
+    <div class="kicker">Revue de presse diplomatique</div>
+    <h1>Le Diplomate</h1>
+    <div class="meta">
+      <span>Mardi 1er décembre 2026</span>
+      <span>N° 55</span>
+      <span>07:45</span>
+    </div>
+  </header>
+
+  <div class="transmit">
+    <button id="listenBtn" data-playing="false" aria-pressed="false">
+      <span class="dot" aria-hidden="true"></span>
+      <span id="listenLabel">🔊 Écouter la revue</span>
+    </button>
+  </div>
+
+  <nav class="sommaire" aria-label="Sommaire">
+    <a href="#une">Une</a>
+    <a href="#geopolitique">Géopolitique</a>
+    <a href="#geoeconomie">Géoéconomie</a>
+    <a href="#france">France</a>
+    <a href="#regard">Regard du Diplomate</a>
+  </nav>
+
+  <main id="content">
+
+    <article class="dispatch" id="une">
+      <div class="tag-row">
+        <span class="rubrique-tag">Une</span>
+        <span class="duree">4 min de lecture</span>
+      </div>
+      <h2>Gaza : le compte à rebours du déploiement de la force internationale de stabilisation</h2>
+      <p class="chapeau">Maroc, Kosovo et Albanie ont formellement rejoint le dispositif de stabilisation voulu par Washington ; son entrée en service pourrait débuter dès janvier, loin cependant de l'ampleur initialement promise.</p>
+      <div class="corps">
+        <p>Le "Board of Peace" piloté par l'administration américaine a conclu des accords formels avec le Maroc, le Kosovo et l'Albanie pour la mise en place d'une Force internationale de stabilisation (ISF) à Gaza, dont le déploiement pourrait débuter dès janvier, après des mois de retard dans l'application du plan de reconstruction du territoire.</p>
+        <p>Conçue à l'origine pour compter jusqu'à 20 000 soldats, l'ISF n'a pour l'instant rassemblé qu'une force avancée d'environ 500 hommes, fournie par le Maroc et le Kosovo, selon le général Jasper Jeffers, qui en a la charge. L'Albanie a rejoint le dispositif en octobre, apportant un soutien supplémentaire en matière de sécurité et de planification. Israël avait approuvé en juillet l'entrée de la force sur le territoire palestinien.</p>
+        <p>Ce format inédit, financé et coordonné hors du cadre classique des opérations de maintien de la paix de l'ONU, illustre la difficulté à transformer un cessez-le-feu fragile en stabilisation durable, alors que le désarmement du Hamas, préalable énoncé par Washington et Le Caire, reste incertain.</p>
+        <p><em>Position de la France&nbsp;:</em> la France a réitéré, par la voix du porte-parole du Quai d'Orsay, son intention de contribuer à la force internationale de stabilisation pour accompagner le retour des forces de sécurité palestiniennes, désarmer les groupes armés et préparer le retour de l'Autorité palestinienne à Gaza. Paris a par ailleurs déployé trois gendarmes au sein de la mission européenne EUBAM Rafah pour appuyer ce processus. Le gouvernement français a précisé que cette force ne devrait pas revêtir la forme d'une opération de maintien de la paix classique financée par l'ONU, une architecture encore en discussion au Conseil de sécurité.</p>
+      </div>
+      <div class="essentiel">
+        <div class="label">L'essentiel</div>
+        <ul>
+          <li>Maroc, Kosovo et Albanie ont formellement rejoint l'ISF ; déploiement espéré dès janvier.</li>
+          <li>Force avancée actuelle : environ 500 hommes, loin de l'objectif initial de 20 000.</li>
+          <li>La France contribue via EUBAM Rafah et soutient une force hors cadre onusien classique.</li>
+          <li>Le désarmement du Hamas reste la condition non remplie du plan.</li>
+        </ul>
+      </div>
+      <div class="signature">Par la rédaction du Diplomate</div>
+    </article>
+
+    <article class="dispatch" id="geopolitique">
+      <div class="tag-row">
+        <span class="rubrique-tag">Géopolitique</span>
+        <span class="duree">5 min de lecture</span>
+      </div>
+      <h2>Corée du Nord-Chine, RDC-Rwanda, Pakistan-Arabie saoudite : trois dossiers sous tension</h2>
+      <p class="chapeau">Trois foyers de tension se sont rallumés ou intensifiés ces dernières heures, de l'Asie du Nord-Est à l'Afrique des Grands Lacs jusqu'à la péninsule Arabique.</p>
+      <div class="corps">
+        <p>Le dirigeant nord-coréen Kim Jong Un s'est rendu en Chine pour des entretiens avec le président Xi Jinping, un déplacement que des analystes cités par le Financial Times interprètent comme une volonté d'approfondir le partenariat économique et géopolitique entre les deux pays, dans un contexte de rapprochement accru depuis la visite de M. Xi à Pyongyang en juin.</p>
+        <p><em>Position de la France&nbsp;:</em> aucune réaction officielle française n'a été identifiée à ce stade concernant ce déplacement.</p>
+        <p>En République démocratique du Congo, la diplomatie congolaise a salué le durcissement de la position américaine à l'égard du Rwanda, accusé de soutenir militairement la rébellion du M23 dans l'est du pays. Washington a étendu le 29 octobre ses sanctions au ministère rwandais de la Défense, estimant que Kigali n'a pas pleinement respecté l'accord de paix signé sous l'égide américaine en décembre 2025. Les combats se poursuivent néanmoins sur plusieurs fronts dans l'est congolais, et Kigali continue de qualifier ces sanctions d'injustes et unilatérales.</p>
+        <p><em>Position de la France&nbsp;:</em> aucune réaction officielle française à ce nouveau train de sanctions américaines n'a pu être identifiée à ce stade. Paris avait toutefois pris ses distances, en mai 2026, avec une approche occidentale unifiée de pression sur Kigali ; cette position mériterait d'être réexaminée à la lumière des derniers développements.</p>
+        <p>Le Pakistan a envoyé ses premiers soldats en Arabie saoudite dans le cadre d'un pacte de défense mutuelle, un déploiement qui intervient alors que les attaques de missiles et de drones des rebelles houthis yéménites s'intensifient contre le royaume.</p>
+        <p><em>Position de la France&nbsp;:</em> aucune réaction officielle française n'a été identifiée à ce stade.</p>
+      </div>
+      <div class="essentiel">
+        <div class="label">L'essentiel</div>
+        <ul>
+          <li>Kim Jong Un reçu par Xi Jinping ; partenariat sino-nord-coréen en consolidation.</li>
+          <li>Washington sanctionne le ministère rwandais de la Défense ; Kinshasa salue, Kigali fustige.</li>
+          <li>Premiers soldats pakistanais déployés en Arabie saoudite face à la menace houthie.</li>
+          <li>Aucune réaction officielle française identifiée sur ces trois dossiers à ce stade.</li>
+        </ul>
+      </div>
+      <div class="signature">Par la rédaction du Diplomate</div>
+    </article>
+
+    <article class="dispatch" id="geoeconomie">
+      <div class="tag-row">
+        <span class="rubrique-tag">Géoéconomie</span>
+        <span class="duree">5 min de lecture</span>
+      </div>
+      <h2>Tarifs douaniers, guerre des puces et énergie : la géoéconomie sous tension</h2>
+      <p class="chapeau">De la bataille sur les droits de douane sur le champagne au reflux du "AI trade" qui ébranle les minières, la journée confirme l'enchevêtrement croissant entre commerce, technologie et sécurité.</p>
+      <div class="corps">
+        <p>Le ministre délégué au Commerce extérieur, Nicolas Forissier, a indiqué que Washington "commence à bouger" sur une possible baisse des droits de douane de 10 % appliqués au champagne et aux vins et spiritueux français, après que l'administration Trump a levé en octobre ceux visant le whiskey irlandais. Paris demande un traitement équivalent et rappelle qu'une hausse à 200 %, évoquée oralement par le président américain en janvier, violerait l'accord commercial conclu entre l'Union européenne et les États-Unis en juillet 2025.</p>
+        <p>Dans une tribune au Financial Times, l'ancienne vice-première ministre canadienne Chrystia Freeland avertit que les politiques protectionnistes du président Trump risquent de s'ancrer durablement : les intérêts économiques qui se sont construits autour des barrières douanières rendent leur démantèlement politiquement coûteux, quel que soit le successeur de l'actuel président.</p>
+        <p>Sur le front énergétique, le groupe italien Eni a annoncé la construction, au large de l'Argentine, du plus grand projet flottant de gaz naturel liquéfié au monde, susceptible de générer environ 10 milliards de dollars de recettes d'exportation par an pendant deux décennies, dans un contexte général de diversification des approvisionnements gaziers.</p>
+        <p>La rivalité technologique continue de redessiner les équilibres économiques mondiaux : la Corée du Sud a dépassé pour la première fois 1 000 milliards de dollars d'exportations annuelles, portée par la demande de semi-conducteurs de Samsung et SK Hynix liée à l'essor de l'intelligence artificielle, tandis que le reflux du "AI trade" a effacé près de 500 milliards de dollars de valeur boursière des plus grands groupes miniers mondiaux en quatre mois. Le fournisseur britannique de cloud Nscale fait par ailleurs l'objet d'un examen accru après des révélations sur l'ampleur de ses contrats avec des clients chinois, en pleine offensive de Washington pour restreindre l'accès de Pékin aux semi-conducteurs américains.</p>
+        <p>Londres a par ailleurs indiqué vouloir s'appuyer sur la future banque européenne de défense pour financer la hausse de ses dépenses militaires "tout en maintenant des finances publiques soutenables", selon des propos attribués au ministre britannique de la Défense, John Healey, illustrant la montée en puissance d'instruments financiers européens mutualisés pour accompagner le réarmement du continent.</p>
+      </div>
+      <div class="essentiel">
+        <div class="label">L'essentiel</div>
+        <ul>
+          <li>Paris espère une baisse des tarifs américains sur le champagne ; Washington "commence à bouger".</li>
+          <li>Le protectionnisme de Trump pourrait s'ancrer durablement, avertit une tribune du Financial Times.</li>
+          <li>Eni lance le plus grand projet de GNL flottant au monde au large de l'Argentine.</li>
+          <li>Guerre des puces IA : la Corée du Sud franchit 1 000 Md$ d'exportations, les minières perdent 500 Md$.</li>
+        </ul>
+      </div>
+      <div class="signature">Par la rédaction du Diplomate</div>
+    </article>
+
+    <article class="dispatch" id="france">
+      <div class="tag-row">
+        <span class="rubrique-tag">France</span>
+        <span class="duree">4 min de lecture</span>
+      </div>
+      <h2>Budget 2027 dans l'impasse, hausse du Smic et de la réversion, froid annoncé</h2>
+      <p class="chapeau">Entre blocage budgétaire à l'Assemblée, revalorisation sociale du 1er décembre et vigilance météorologique, l'actualité intérieure reste dominée par les enjeux de pouvoir d'achat et de finances publiques.</p>
+      <div class="corps">
+        <p>Le projet de budget 2027 reste dans l'impasse à l'Assemblée nationale : les députés ont rejeté à l'unanimité, début novembre, la partie recettes du texte, qui a ensuite été transmis tel que déposé par le gouvernement au Sénat, sans examen des dépenses à l'Assemblée. Le ministre des Comptes publics, David Amiel, a chiffré à 177,1 milliards d'euros le déficit qu'aurait entraîné le texte amendé, contre 156,4 milliards d'euros prévus initialement pour 2027. Le Premier ministre Sébastien Lecornu pourrait être contraint de recourir à l'article 49.3 pour faire adopter le texte.</p>
+        <p>Sur le plan social, la revalorisation du Smic au 1er décembre entraîne mécaniquement une hausse des pensions de réversion pour certains bénéficiaires, dont le montant est indexé sur le salaire minimum.</p>
+        <p>Côté météo, après un été 2026 qualifié de plus chaud jamais enregistré en France, des prévisionnistes s'interrogent sur un possible épisode de froid marqué en ce début décembre.</p>
+      </div>
+      <div class="essentiel">
+        <div class="label">L'essentiel</div>
+        <ul>
+          <li>Budget 2027 : rejet unanime de la partie recettes, texte transmis au Sénat, 49.3 possible.</li>
+          <li>Déficit prévisionnel de 156,4 Md€, contre 177,1 Md€ dans la version amendée rejetée.</li>
+          <li>Hausse du Smic au 1er décembre, effet mécanique sur les pensions de réversion.</li>
+          <li>Vigilance sur un possible coup de froid début décembre après un été record.</li>
+        </ul>
+      </div>
+      <div class="signature">Par la rédaction du Diplomate</div>
+    </article>
+
+    <article class="dispatch" id="regard">
+      <div class="tag-row">
+        <span class="rubrique-tag edito">Regard du Diplomate</span>
+        <span class="duree">3 min de lecture</span>
+      </div>
+      <h2>Entre accords signés et réalité du terrain</h2>
+      <p class="chapeau">Gaza et la RDC rappellent qu'un accord diplomatique n'est qu'un point de départ, jamais une garantie.</p>
+      <div class="corps">
+        <p>La diplomatie du jour illustre un décalage récurrent entre la signature d'un accord et sa traduction opérationnelle. À Gaza, la force internationale de stabilisation existe sur le papier depuis l'été, mais ne rassemble encore qu'une poignée de centaines de soldats sur les 20 000 initialement envisagés. En République démocratique du Congo, l'accord de paix signé à Washington en décembre 2025 n'a pas empêché la poursuite des combats, ni les sanctions américaines répétées contre l'armée rwandaise. Dans les deux cas, l'architecture diplomatique a précédé, et de loin, la réalité du terrain.</p>
+        <p>Ce point de vue n'y voit pas un échec en soi, mais le reflet d'une difficulté intrinsèque : transformer un cessez-le-feu ou un accord-cadre en paix durable suppose des mécanismes de vérification, des moyens humains et une volonté politique soutenue dans la durée, bien au-delà de la cérémonie de signature. Pour l'observateur des relations internationales, la leçon à retenir est moins celle du cynisme que celle de la patience méthodique : juger un accord de paix non à l'aune de sa signature, mais de sa mise en œuvre, année après année.</p>
+      </div>
+      <div class="essentiel">
+        <div class="label">L'essentiel</div>
+        <ul>
+          <li>Les accords diplomatiques précèdent souvent, de loin, leur mise en œuvre réelle.</li>
+          <li>Gaza et la RDC illustrent ce décalage entre cadre signé et réalité du terrain.</li>
+          <li>Point de vue éditorial : juger la paix dans la durée, pas à la signature.</li>
+        </ul>
+      </div>
+      <div class="signature">L'éditorial du Diplomate</div>
+    </article>
+
+  </main>
+
+  <footer class="colophon">
+    Le Diplomate — revue de presse matinale pour études diplomatiques<br>
+    Compilation automatisée à partir de sources publiques · N° 55 · 1er décembre 2026
+  </footer>
+</div>
+
+<script>
+(function(){
+  var btn = document.getElementById('listenBtn');
+  var label = document.getElementById('listenLabel');
+  var synth = window.speechSynthesis;
+  var utter = null;
+
+  function buildText(){
+    var parts = [];
+    document.querySelectorAll('article.dispatch').forEach(function(sec){
+      var h = sec.querySelector('h2');
+      var chap = sec.querySelector('.chapeau');
+      if(h) parts.push(h.textContent.trim() + '.');
+      if(chap) parts.push(chap.textContent.trim());
+      sec.querySelectorAll('.corps p').forEach(function(p){
+        parts.push(p.textContent.trim());
+      });
+    });
+    return parts.join(' ... ');
+  }
+
+  function setPlaying(isPlaying){
+    btn.setAttribute('data-playing', isPlaying ? 'true' : 'false');
+    btn.setAttribute('aria-pressed', isPlaying ? 'true' : 'false');
+    label.textContent = isPlaying ? '⏸ Interrompre la lecture' : '🔊 Écouter la revue';
+  }
+
+  if(!synth){
+    label.textContent = 'Lecture audio indisponible';
+    btn.disabled = true;
+    return;
+  }
+
+  btn.addEventListener('click', function(){
+    if(synth.speaking){
+      synth.cancel();
+      setPlaying(false);
+      return;
+    }
+    var text = buildText();
+    utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'fr-FR';
+    utter.rate = 0.98;
+    utter.onend = function(){ setPlaying(false); };
+    utter.onerror = function(){ setPlaying(false); };
+    synth.speak(utter);
+    setPlaying(true);
+  });
+
+  document.addEventListener('visibilitychange', function(){
+    if(document.hidden && synth.speaking){
+      synth.cancel();
+      setPlaying(false);
+    }
+  });
+})();
+</script>
