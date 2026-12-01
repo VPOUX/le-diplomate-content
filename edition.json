@@ -1,106 +1,104 @@
 {
-  "date": "2026-11-30",
-  "numero": 54,
-  "heureGeneration": "07:40",
+  "date": "2026-12-01",
+  "numero": 55,
+  "heureGeneration": "07:45",
   "sections": [
     {
       "ordre": 1,
       "rubrique": "UNE",
-      "titre": "Séisme politique en Espagne : l'extrême droite aux portes du pouvoir",
-      "chapeau": "Pour la première fois depuis la fin du franquisme, le parti Vox s'apprête à entrer au gouvernement espagnol, aux côtés du Parti populaire. Pedro Sánchez a reconnu sa défaite.",
-      "dureeLectureMin": 5,
+      "titre": "Gaza : le compte à rebours du déploiement de la force internationale de stabilisation",
+      "chapeau": "Maroc, Kosovo et Albanie ont formellement rejoint le dispositif de stabilisation voulu par Washington ; son entrée en service pourrait débuter dès janvier, loin cependant de l'ampleur initialement promise.",
+      "dureeLectureMin": 4,
       "corpsArticle": [
-        "Les élections législatives anticipées du 29 novembre en Espagne ont abouti à une victoire nette de la droite et de l'extrême droite réunies. Selon les résultats quasi définitifs, portant sur plus de 99 % des bulletins dépouillés, le Parti populaire (PP) d'Alberto Núñez Feijóo obtient 132 sièges (32,5 % des suffrages) et Vox, le parti de Santiago Abascal, 52 sièges (16,1 %). Ensemble, ils disposent de 184 sièges sur 350, soit huit de plus que la majorité absolue fixée à 176. Le Parti socialiste (PSOE) de Pedro Sánchez recule à 116 sièges (28,9 %), contre 121 lors du scrutin de 2023. La participation a atteint 79,59 %.",
-        "Pedro Sánchez a reconnu sa défaite dès la soirée électorale. Il avait convoqué ce scrutin anticipé début octobre, près de neuf mois avant l'échéance normale, après le rejet par le Congrès de ses décrets sur le logement. Ce pari n'a pas payé : les électeurs ont sanctionné huit années de pouvoir socialiste, marquées selon les analystes par la colère liée à l'immigration, à la hausse du coût du logement, à des affaires de corruption et à deux accidents ferroviaires meurtriers survenus cette année.",
-        "Vox est le grand vainqueur de la soirée : avec 52 sièges contre 33 en 2023, le parti de Santiago Abascal est la seule force politique majeure à progresser par rapport au précédent scrutin. Le PP, lui, perd légèrement du terrain en sièges mais s'impose comme la force dominante du bloc de droite. Alberto Núñez Feijóo, 65 ans, ancien président de la région de Galice, est en position de devenir le prochain chef du gouvernement espagnol, avec Vox comme partenaire junior d'une coalition dont les contours restent à négocier.",
-        "L'enjeu dépasse largement l'Espagne. Le pays n'avait pas connu l'extrême droite au pouvoir depuis la fin de la dictature de Francisco Franco, il y a plus d'un demi-siècle. Pour la presse économique et diplomatique internationale, ce basculement espagnol est aussi lu comme un signal pour l'ensemble du continent : il intervient au début d'un cycle électoral européen dense et pourrait encourager d'autres forces nationalistes et conservatrices ailleurs dans l'Union, à un moment où l'Espagne était jusqu'ici l'un des derniers grands pays de l'UE dirigés par la gauche."
+        "Le \"Board of Peace\" piloté par l'administration américaine a conclu des accords formels avec le Maroc, le Kosovo et l'Albanie pour la mise en place d'une Force internationale de stabilisation (ISF) à Gaza, dont le déploiement pourrait débuter dès janvier, après des mois de retard dans l'application du plan de reconstruction du territoire.",
+        "Conçue à l'origine pour compter jusqu'à 20 000 soldats, l'ISF n'a pour l'instant rassemblé qu'une force avancée d'environ 500 hommes, fournie par le Maroc et le Kosovo, selon le général Jasper Jeffers, qui en a la charge. L'Albanie a rejoint le dispositif en octobre, apportant un soutien supplémentaire en matière de sécurité et de planification. Israël avait approuvé en juillet l'entrée de la force sur le territoire palestinien.",
+        "Ce format inédit, financé et coordonné hors du cadre classique des opérations de maintien de la paix de l'ONU, illustre la difficulté à transformer un cessez-le-feu fragile en stabilisation durable, alors que le désarmement du Hamas, préalable énoncé par Washington et Le Caire, reste incertain.",
+        "Position de la France : la France a réitéré, par la voix du porte-parole du Quai d'Orsay, son intention de contribuer à la force internationale de stabilisation pour accompagner le retour des forces de sécurité palestiniennes, désarmer les groupes armés et préparer le retour de l'Autorité palestinienne à Gaza. Paris a par ailleurs déployé trois gendarmes au sein de la mission européenne EUBAM Rafah pour appuyer ce processus. Le gouvernement français a précisé que cette force ne devrait pas revêtir la forme d'une opération de maintien de la paix classique financée par l'ONU, une architecture encore en discussion au Conseil de sécurité."
       ],
       "essentiel": [
-        "PP (132 sièges) et Vox (52 sièges) obtiennent ensemble 184 sièges, au-dessus du seuil de majorité absolue (176).",
-        "Pedro Sánchez (PSOE, 116 sièges) reconnaît sa défaite après huit ans au pouvoir.",
-        "Vox entrerait au gouvernement pour la première fois depuis la fin du franquisme, comme partenaire junior d'Alberto Núñez Feijóo (PP).",
-        "La presse économique y voit un signal pour le cycle électoral européen à venir."
+        "Maroc, Kosovo et Albanie ont formellement rejoint l'ISF ; déploiement espéré dès janvier.",
+        "Force avancée actuelle : environ 500 hommes, loin de l'objectif initial de 20 000.",
+        "La France contribue via EUBAM Rafah et soutient une force hors cadre onusien classique.",
+        "Le désarmement du Hamas reste la condition non remplie du plan."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 2,
       "rubrique": "GEOPOLITIQUE",
-      "titre": "Taïwan, Arabie saoudite, Ukraine, Israël : les lignes de fracture s'élargissent",
-      "chapeau": "Au-delà de l'Espagne, quatre dossiers internationaux retiennent l'attention ce lundi : la mise en garde chinoise après les élections locales taïwanaises, la campagne houthie contre l'Arabie saoudite, le siège économique de l'industrie sidérurgique ukrainienne, et la crise de formation du gouvernement israélien.",
-      "dureeLectureMin": 7,
+      "titre": "Corée du Nord-Chine, RDC-Rwanda, Pakistan-Arabie saoudite : trois dossiers sous tension",
+      "chapeau": "Trois foyers de tension se sont rallumés ou intensifiés ces dernières heures, de l'Asie du Nord-Est à l'Afrique des Grands Lacs jusqu'à la péninsule Arabique.",
+      "dureeLectureMin": 5,
       "corpsArticle": [
-        "Pékin a adressé un avertissement à Taïwan après les élections locales de l'île, mettant en garde contre des « forces sécessionnistes » et des « ingérences étrangères ». Le scrutin a livré un résultat mitigé pour la présidente... pour le président Lai Ching-te et son Parti démocrate progressiste (DPP) : celui-ci n'est pas parvenu à ravir la mairie de Taipei au Kuomintang, parti considéré comme plus proche de la Chine continentale, à l'approche de la présidentielle prévue au début de 2028.",
-        "Position de la France : aucune réaction officielle française à ce scrutin local spécifique n'a été identifiée à ce stade. Paris maintient en revanche une position constante, réaffirmée en février 2026 dans une réponse parlementaire du ministère de l'Europe et des Affaires étrangères : attachement à la politique dite « d'une seule Chine », assorti de préoccupations exprimées sur la multiplication des tensions et des manœuvres autour de Taïwan dans l'Indo-Pacifique.",
-        "En Arabie saoudite, la campagne de frappes houthies contre l'aéroport international Roi Khaled de Riyad, entamée début octobre, continue de peser sur les ambitions de diversification économique du royaume. L'attaque la plus meurtrière, le 10 octobre, avait fait une douzaine de morts et plusieurs centaines de blessés selon les autorités saoudiennes — la plus grave sur le sol saoudien depuis une décennie selon plusieurs agences. Les Houthis présentent ces tirs comme des représailles dans un conflit de « blocus contre blocus » avec Riyad, qui soutient militairement le gouvernement yéménite reconnu internationalement.",
-        "Position de la France : le Quai d'Orsay a condamné à plusieurs reprises ces attaques, les qualifiant d'« odieuses » dans des déclarations des 7 et 11 octobre 2026, exprimé sa pleine solidarité avec Riyad et affirmé son soutien à la défense du territoire saoudien et de ses infrastructures. Le ministère a également placé l'ensemble du royaume en zone de vigilance renforcée dans ses conseils aux voyageurs.",
-        "En Ukraine, c'est l'industrie plutôt que le front qui subit une pression croissante. Depuis le mois d'août, les forces russes mènent une campagne méthodique de frappes de missiles balistiques contre les derniers grands complexes sidérurgiques du pays, notamment à Kryvyi Rih, Zaporijjia et Kamianske — ce dernier site ayant représenté plus d'un quart de la production d'acier ukrainienne en 2025. Cette campagne a interrompu la production sidérurgique du pays pour la première fois de son histoire post-soviétique, nourrissant les craintes de voir se multiplier des « villes zombies » dans le bassin industriel ukrainien, vidées de leurs habitants par la fermeture des usines.",
-        "Position de la France : le Quai d'Orsay a condamné à plusieurs reprises, tout au long du mois de novembre 2026, les frappes massives russes visant les infrastructures énergétiques et critiques ukrainiennes — notamment après les frappes du 2 novembre sur la région de Zaporijjia —, les qualifiant de potentiellement constitutives de crimes de guerre et dénonçant une stratégie de terreur. Aucune déclaration ciblant spécifiquement les sites sidérurgiques n'a toutefois été identifiée à ce stade ; la position française documentée porte sur les infrastructures énergétiques et les frappes de masse en général.",
-        "Enfin, en Israël, le président Isaac Herzog a confié au général Gadi Eisenkot, chef de l'opposition, le mandat de former le prochain gouvernement, après un scrutin qui n'a donné de majorité à aucun bloc. Soixante-sept parlementaires avaient recommandé sa désignation, contre quarante-six pour Benjamin Netanyahu, dont le bloc religieux-nationaliste est tombé de 64 à 53 sièges. Netanyahu a proposé à Eisenkot d'intégrer une coalition élargie sous sa propre direction ; cette option est pour l'instant écartée par le camp Eisenkot, qui dispose de 28 jours, prorogeables de 14, pour bâtir une majorité.",
-        "Position de la France : aucune réaction officielle française n'a été identifiée concernant ce processus interne de formation du gouvernement israélien."
+        "Le dirigeant nord-coréen Kim Jong Un s'est rendu en Chine pour des entretiens avec le président Xi Jinping, un déplacement que des analystes cités par le Financial Times interprètent comme une volonté d'approfondir le partenariat économique et géopolitique entre les deux pays, dans un contexte de rapprochement accru depuis la visite de M. Xi à Pyongyang en juin.",
+        "Position de la France : aucune réaction officielle française n'a été identifiée à ce stade concernant ce déplacement.",
+        "En République démocratique du Congo, la diplomatie congolaise a salué le durcissement de la position américaine à l'égard du Rwanda, accusé de soutenir militairement la rébellion du M23 dans l'est du pays. Washington a étendu le 29 octobre ses sanctions au ministère rwandais de la Défense, estimant que Kigali n'a pas pleinement respecté l'accord de paix signé sous l'égide américaine en décembre 2025. Les combats se poursuivent néanmoins sur plusieurs fronts dans l'est congolais, et Kigali continue de qualifier ces sanctions d'injustes et unilatérales.",
+        "Position de la France : aucune réaction officielle française à ce nouveau train de sanctions américaines n'a pu être identifiée à ce stade. Paris avait toutefois pris ses distances, en mai 2026, avec une approche occidentale unifiée de pression sur Kigali ; cette position mériterait d'être réexaminée à la lumière des derniers développements.",
+        "Le Pakistan a envoyé ses premiers soldats en Arabie saoudite dans le cadre d'un pacte de défense mutuelle, un déploiement qui intervient alors que les attaques de missiles et de drones des rebelles houthis yéménites s'intensifient contre le royaume.",
+        "Position de la France : aucune réaction officielle française n'a été identifiée à ce stade."
       ],
       "essentiel": [
-        "Taïwan : la Chine dénonce des « forces sécessionnistes » après un scrutin local mitigé pour le DPP du président Lai.",
-        "Arabie saoudite : la campagne houthie contre l'aéroport de Riyad, condamnée par Paris, fragilise les ambitions de diversification du royaume.",
-        "Ukraine : les frappes russes paralysent l'essentiel de la production sidérurgique du pays, faisant craindre des « villes zombies » industrielles.",
-        "Israël : Gadi Eisenkot reçoit le mandat de former un gouvernement face à un Benjamin Netanyahu affaibli."
+        "Kim Jong Un reçu par Xi Jinping ; partenariat sino-nord-coréen en consolidation.",
+        "Washington sanctionne le ministère rwandais de la Défense ; Kinshasa salue, Kigali fustige.",
+        "Premiers soldats pakistanais déployés en Arabie saoudite face à la menace houthie.",
+        "Aucune réaction officielle française identifiée sur ces trois dossiers à ce stade."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 3,
       "rubrique": "GEOECONOMIE",
-      "titre": "Taxe carbone maritime, fonds souverain technologique et or illicite : la géoéconomie en mouvement",
-      "chapeau": "Entre résistance à la régulation climatique du transport maritime, mobilisation des États dans la course à l'intelligence artificielle et inquiétudes sur le financement occulte via l'or, la semaine confirme que l'économie est redevenue un terrain d'affrontement géopolitique à part entière.",
-      "dureeLectureMin": 6,
+      "titre": "Tarifs douaniers, guerre des puces et énergie : la géoéconomie sous tension",
+      "chapeau": "De la bataille sur les droits de douane sur le champagne au reflux du \"AI trade\" qui ébranle les minières, la journée confirme l'enchevêtrement croissant entre commerce, technologie et sécurité.",
+      "dureeLectureMin": 5,
       "corpsArticle": [
-        "Le Panama s'est aligné sur l'Arabie saoudite et les États-Unis pour continuer à bloquer l'adoption du cadre « zéro émission nette » de l'Organisation maritime internationale (OMI), qui instaurerait la première taxe carbone jamais appliquée à l'échelle d'un secteur économique mondial. Ce ralliement est notable : le Panama, qui abrite l'un des plus grands registres maritimes du monde, avait pourtant soutenu publiquement l'action climatique. Après un report d'un an obtenu en octobre 2025 sous la pression saoudienne, le texte doit faire l'objet d'un nouveau vote autour d'octobre 2026 ; Panama, avec le Liberia et l'Argentine, pousse une version édulcorée du texte, qui abandonnerait le mécanisme de collecte et de redistribution directe des revenus.",
-        "En Corée du Sud, le gouvernement crée une enveloppe d'environ 20 000 milliards de wons (près de 14 milliards de dollars) au sein de la Korea Investment Corporation pour soutenir les valeurs liées à l'intelligence artificielle, aux centres de données et aux semi-conducteurs, après une correction boursière sur ces secteurs. L'indice Kospi a bondi à l'annonce. Un fonds plus vaste encore, doté de 200 000 milliards de wons, serait en préparation pour financer la filière IA et les semi-conducteurs sur le plus long terme — signe que les États se positionnent désormais directement, et non plus seulement via la régulation, dans la course technologique qui oppose les États-Unis et la Chine.",
-        "Des organisations du secteur aurifère et des associations de lutte contre la criminalité financière réclament un durcissement des règles internationales de lutte contre le blanchiment pour endiguer un commerce illicite de l'or évalué à 90 milliards de dollars, de plus en plus utilisé pour la fraude et le contournement des sanctions internationales — notamment par la Russie, selon plusieurs travaux de recherche indépendants. Le dernier examen sectoriel consacré à l'or par le Groupe d'action financière (GAFI), l'organe de référence en la matière, remonterait à 2015.",
-        "Sur le front de l'énergie, les prix de gros de l'essence en Europe sont retombés à leurs plus bas niveaux depuis le début de la guerre en Iran, les raffineries disposant d'un approvisionnement abondant en brut et fonctionnant à plein régime pour profiter de marges élevées. Les compagnies énergétiques, elles, restent marquées par cet épisode : elles estiment qu'il pourrait coûter jusqu'à 675 milliards de dollars de prévenir de nouveaux chocs similaires sur l'approvisionnement mondial.",
-        "Enfin, le ministère britannique de la Défense a signé un partenariat de 500 millions de livres avec la société d'investissement Bridgepoint pour aider à développer des entreprises britanniques du secteur militaire et dual-use — une illustration supplémentaire du recours croissant au capital privé pour financer le réarmement européen."
+        "Le ministre délégué au Commerce extérieur, Nicolas Forissier, a indiqué que Washington \"commence à bouger\" sur une possible baisse des droits de douane de 10 % appliqués au champagne et aux vins et spiritueux français, après que l'administration Trump a levé en octobre ceux visant le whiskey irlandais. Paris demande un traitement équivalent et rappelle qu'une hausse à 200 %, évoquée oralement par le président américain en janvier, violerait l'accord commercial conclu entre l'Union européenne et les États-Unis en juillet 2025.",
+        "Dans une tribune au Financial Times, l'ancienne vice-première ministre canadienne Chrystia Freeland avertit que les politiques protectionnistes du président Trump risquent de s'ancrer durablement : les intérêts économiques qui se sont construits autour des barrières douanières rendent leur démantèlement politiquement coûteux, quel que soit le successeur de l'actuel président.",
+        "Sur le front énergétique, le groupe italien Eni a annoncé la construction, au large de l'Argentine, du plus grand projet flottant de gaz naturel liquéfié au monde, susceptible de générer environ 10 milliards de dollars de recettes d'exportation par an pendant deux décennies, dans un contexte général de diversification des approvisionnements gaziers.",
+        "La rivalité technologique continue de redessiner les équilibres économiques mondiaux : la Corée du Sud a dépassé pour la première fois 1 000 milliards de dollars d'exportations annuelles, portée par la demande de semi-conducteurs de Samsung et SK Hynix liée à l'essor de l'intelligence artificielle, tandis que le reflux du \"AI trade\" a effacé près de 500 milliards de dollars de valeur boursière des plus grands groupes miniers mondiaux en quatre mois. Le fournisseur britannique de cloud Nscale fait par ailleurs l'objet d'un examen accru après des révélations sur l'ampleur de ses contrats avec des clients chinois, en pleine offensive de Washington pour restreindre l'accès de Pékin aux semi-conducteurs américains.",
+        "Londres a par ailleurs indiqué vouloir s'appuyer sur la future banque européenne de défense pour financer la hausse de ses dépenses militaires \"tout en maintenant des finances publiques soutenables\", selon des propos attribués au ministre britannique de la Défense, John Healey, illustrant la montée en puissance d'instruments financiers européens mutualisés pour accompagner le réarmement du continent."
       ],
       "essentiel": [
-        "Le Panama rejoint l'Arabie saoudite et les États-Unis contre la taxe carbone maritime de l'OMI, nouveau vote attendu vers octobre 2026.",
-        "La Corée du Sud crée un fonds souverain d'environ 14 milliards de dollars pour soutenir ses valeurs technologiques et d'IA.",
-        "Le commerce illicite de l'or (90 milliards de dollars) suscite des appels à durcir les règles anti-blanchiment face au contournement des sanctions.",
-        "Le capital privé s'impose comme un nouveau levier de financement du réarmement européen, avec l'accord Bridgepoint-MoD britannique."
+        "Paris espère une baisse des tarifs américains sur le champagne ; Washington \"commence à bouger\".",
+        "Le protectionnisme de Trump pourrait s'ancrer durablement, avertit une tribune du Financial Times.",
+        "Eni lance le plus grand projet de GNL flottant au monde au large de l'Argentine.",
+        "Guerre des puces IA : la Corée du Sud franchit 1 000 Md$ d'exportations, les minières perdent 500 Md$."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 4,
       "rubrique": "FRANCE",
-      "titre": "Budget sous tension et mobilisation sociale : la rentrée de l'hiver",
-      "chapeau": "Entre un projet de budget 2027 rejeté à l'Assemblée et renvoyé au Sénat, et une mobilisation sociale qui ne retombe pas, la France aborde l'hiver sur fond de tensions politiques et sociales.",
+      "titre": "Budget 2027 dans l'impasse, hausse du Smic et de la réversion, froid annoncé",
+      "chapeau": "Entre blocage budgétaire à l'Assemblée, revalorisation sociale du 1er décembre et vigilance météorologique, l'actualité intérieure reste dominée par les enjeux de pouvoir d'achat et de finances publiques.",
       "dureeLectureMin": 4,
       "corpsArticle": [
-        "Le 4 novembre, l'Assemblée nationale a rejeté à l'unanimité la partie « recettes » du projet de loi de finances pour 2027, supprimant au passage environ 20,7 milliards d'euros d'économies prévues par le gouvernement. Le ministre chargé des comptes publics, David Amiel, a indiqué que le texte, s'il avait été adopté en l'état, aurait conduit à un déficit de 177,1 milliards d'euros, soit 5,9 % du PIB. Faute d'adoption de la partie recettes, la partie dépenses n'a pas pu être examinée dans l'hémicycle, et le texte initial du gouvernement a été transmis tel quel au Sénat, qui l'examine depuis le 20 novembre.",
-        "Matignon évoque désormais le mois de décembre pour trouver un compromis entre la version sénatoriale et celle de l'Assemblée, ou pour un retour du texte en nouvelle lecture devant les députés. Le Premier ministre Sébastien Lecornu n'a pas exclu de recourir à l'article 49.3 de la Constitution pour faire adopter le budget si aucun accord ne se dégageait d'ici la fin de l'année.",
-        "Sur le plan social, le mouvement de mobilisation engagé depuis début novembre contre le coût de la vie et les arbitrages budgétaires ne s'essouffle pas. Après une première journée de grève interprofessionnelle le 5 novembre, une nouvelle mobilisation le 17 novembre a réuni plus de 100 000 personnes selon les estimations rapportées par la presse internationale, dans un mouvement de convergence entre fonctionnaires, salariés du privé et jeunesse étudiante, cette dernière ayant engagé ses propres mobilisations de blocages lycéens et universitaires. Des organisations syndicales et des associations de défense du droit au logement, en lien avec des homologues d'autres pays européens, appelaient par ailleurs à des manifestations coordonnées à l'échelle européenne contre la vie chère en cette fin de mois de novembre."
+        "Le projet de budget 2027 reste dans l'impasse à l'Assemblée nationale : les députés ont rejeté à l'unanimité, début novembre, la partie recettes du texte, qui a ensuite été transmis tel que déposé par le gouvernement au Sénat, sans examen des dépenses à l'Assemblée. Le ministre des Comptes publics, David Amiel, a chiffré à 177,1 milliards d'euros le déficit qu'aurait entraîné le texte amendé, contre 156,4 milliards d'euros prévus initialement pour 2027. Le Premier ministre Sébastien Lecornu pourrait être contraint de recourir à l'article 49.3 pour faire adopter le texte.",
+        "Sur le plan social, la revalorisation du Smic au 1er décembre entraîne mécaniquement une hausse des pensions de réversion pour certains bénéficiaires, dont le montant est indexé sur le salaire minimum.",
+        "Côté météo, après un été 2026 qualifié de plus chaud jamais enregistré en France, des prévisionnistes s'interrogent sur un possible épisode de froid marqué en ce début décembre."
       ],
       "essentiel": [
-        "L'Assemblée a rejeté à l'unanimité la partie recettes du budget 2027 ; le texte du gouvernement est désormais examiné au Sénat depuis le 20 novembre.",
-        "Un recours à l'article 49.3 n'est pas exclu par Matignon si aucun compromis n'émerge en décembre.",
-        "La mobilisation sociale contre le coût de la vie se poursuit, avec plus de 100 000 manifestants le 17 novembre.",
-        "Des appels à des manifestations coordonnées à l'échelle européenne contre la vie chère visent la fin du mois de novembre."
+        "Budget 2027 : rejet unanime de la partie recettes, texte transmis au Sénat, 49.3 possible.",
+        "Déficit prévisionnel de 156,4 Md€, contre 177,1 Md€ dans la version amendée rejetée.",
+        "Hausse du Smic au 1er décembre, effet mécanique sur les pensions de réversion.",
+        "Vigilance sur un possible coup de froid début décembre après un été record."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 5,
       "rubrique": "REGARD_DIPLOMATE",
-      "titre": "Ce que les urnes et les usines racontent de l'ordre du monde",
-      "chapeau": "Un regard éditorial sur les leçons de lecture diplomatique que suggère l'actualité du jour — à prendre comme un point de vue, non comme un fait établi.",
+      "titre": "Entre accords signés et réalité du terrain",
+      "chapeau": "Gaza et la RDC rappellent qu'un accord diplomatique n'est qu'un point de départ, jamais une garantie.",
       "dureeLectureMin": 3,
       "corpsArticle": [
-        "Trois scrutins coexistaient ce lundi dans l'actualité : un basculement sans ambiguïté en Espagne ; un résultat local mitigé à Taïwan, que Pékin choisit de lire comme une alerte plutôt que comme un verdict ; et une arithmétique parlementaire inextricable en Israël, où la victoire se mesure en fractions de coalition plutôt qu'en majorité claire. Le réflexe diplomatique le plus utile face à ce triptyque n'est peut-être pas de chercher un fil commun univoque, mais de résister à la tentation de transformer chaque élection nationale en présage définitif pour la région ou pour le monde. Une seule urne ne fait ni un basculement continental, ni une crise régionale : elle ouvre une fenêtre de négociation, qui se refermera ou s'élargira selon ce que les acteurs en feront dans les semaines qui suivent. C'est un principe de prudence de lecture, pas une loi de l'histoire.",
-        "L'autre fil de la journée est plus silencieux mais tout aussi instructif : les missiles qui visent des aciéries ukrainiennes et un aéroport saoudien rappellent que l'infrastructure économique est devenue, depuis plusieurs années déjà, un objectif militaire à part entière — au même titre, sinon davantage, que les lignes de front elles-mêmes. Pendant ce temps, des États comme la Corée du Sud répondent à la compétition technologique non par la diplomatie classique mais par l'argent public injecté directement dans leurs entreprises stratégiques. Le lecteur attentif à la diplomatie de demain aurait sans doute intérêt à surveiller les bilans industriels et les flux financiers avec la même rigueur qu'il surveille les communiqués des ministères des Affaires étrangères : c'est, du moins, l'hypothèse de lecture que suggère cette journée du 30 novembre."
+        "La diplomatie du jour illustre un décalage récurrent entre la signature d'un accord et sa traduction opérationnelle. À Gaza, la force internationale de stabilisation existe sur le papier depuis l'été, mais ne rassemble encore qu'une poignée de centaines de soldats sur les 20 000 initialement envisagés. En République démocratique du Congo, l'accord de paix signé à Washington en décembre 2025 n'a pas empêché la poursuite des combats, ni les sanctions américaines répétées contre l'armée rwandaise. Dans les deux cas, l'architecture diplomatique a précédé, et de loin, la réalité du terrain.",
+        "Ce point de vue n'y voit pas un échec en soi, mais le reflet d'une difficulté intrinsèque : transformer un cessez-le-feu ou un accord-cadre en paix durable suppose des mécanismes de vérification, des moyens humains et une volonté politique soutenue dans la durée, bien au-delà de la cérémonie de signature. Pour l'observateur des relations internationales, la leçon à retenir est moins celle du cynisme que celle de la patience méthodique : juger un accord de paix non à l'aune de sa signature, mais de sa mise en œuvre, année après année."
       ],
       "essentiel": [
-        "Lire une élection nationale comme un signal régional, jamais comme un verdict définitif.",
-        "L'infrastructure économique (aciéries, aéroports, chaînes technologiques) est devenue un front à part entière.",
-        "Point de vue éditorial, non un constat factuel."
+        "Les accords diplomatiques précèdent souvent, de loin, leur mise en œuvre réelle.",
+        "Gaza et la RDC illustrent ce décalage entre cadre signé et réalité du terrain.",
+        "Point de vue éditorial : juger la paix dans la durée, pas à la signature."
       ],
       "signature": "L'éditorial du Diplomate"
     }
