@@ -1,104 +1,100 @@
 {
-  "date": "2026-12-01",
-  "numero": 55,
-  "heureGeneration": "07:45",
+  "date": "2026-12-02",
+  "numero": 56,
+  "heureGeneration": "07:40",
   "sections": [
     {
       "ordre": 1,
       "rubrique": "UNE",
-      "titre": "Gaza : le compte à rebours du déploiement de la force internationale de stabilisation",
-      "chapeau": "Maroc, Kosovo et Albanie ont formellement rejoint le dispositif de stabilisation voulu par Washington ; son entrée en service pourrait débuter dès janvier, loin cependant de l'ampleur initialement promise.",
+      "titre": "Mort de Warren Buffett à 96 ans : la fin d'une ère pour Berkshire Hathaway et la finance mondiale",
+      "chapeau": "Le \"Sage d'Omaha\", qui avait déjà cédé la direction puis la présidence de son conglomérat en 2026, est mort à 96 ans, selon plusieurs alertes du Financial Times. Sa disparition clôt six décennies d'influence sur les marchés et la philanthropie mondiale.",
       "dureeLectureMin": 4,
       "corpsArticle": [
-        "Le \"Board of Peace\" piloté par l'administration américaine a conclu des accords formels avec le Maroc, le Kosovo et l'Albanie pour la mise en place d'une Force internationale de stabilisation (ISF) à Gaza, dont le déploiement pourrait débuter dès janvier, après des mois de retard dans l'application du plan de reconstruction du territoire.",
-        "Conçue à l'origine pour compter jusqu'à 20 000 soldats, l'ISF n'a pour l'instant rassemblé qu'une force avancée d'environ 500 hommes, fournie par le Maroc et le Kosovo, selon le général Jasper Jeffers, qui en a la charge. L'Albanie a rejoint le dispositif en octobre, apportant un soutien supplémentaire en matière de sécurité et de planification. Israël avait approuvé en juillet l'entrée de la force sur le territoire palestinien.",
-        "Ce format inédit, financé et coordonné hors du cadre classique des opérations de maintien de la paix de l'ONU, illustre la difficulté à transformer un cessez-le-feu fragile en stabilisation durable, alors que le désarmement du Hamas, préalable énoncé par Washington et Le Caire, reste incertain.",
-        "Position de la France : la France a réitéré, par la voix du porte-parole du Quai d'Orsay, son intention de contribuer à la force internationale de stabilisation pour accompagner le retour des forces de sécurité palestiniennes, désarmer les groupes armés et préparer le retour de l'Autorité palestinienne à Gaza. Paris a par ailleurs déployé trois gendarmes au sein de la mission européenne EUBAM Rafah pour appuyer ce processus. Le gouvernement français a précisé que cette force ne devrait pas revêtir la forme d'une opération de maintien de la paix classique financée par l'ONU, une architecture encore en discussion au Conseil de sécurité."
+        "Warren Buffett, l'investisseur américain devenu l'une des figures les plus influentes de la finance mondiale, est mort à l'âge de 96 ans. La nouvelle a été diffusée dans la nuit et au petit matin du 2 décembre par plusieurs alertes du Financial Times, dont l'édition \"International morning headlines\" qui présente sa mort comme marquant \"la fin d'une ère\" pour Berkshire Hathaway, le conglomérat qu'il a dirigé pendant un demi-siècle.",
+        "Surnommé l'\"Oracle d'Omaha\" pour la constance de ses succès boursiers et la clarté de ses lettres annuelles aux actionnaires, Warren Buffett avait entamé depuis plusieurs années une transmission progressive des rênes de Berkshire Hathaway. Il avait renoncé à la direction générale du groupe au profit de Greg Abel au tournant de l'année 2026, avant d'abandonner, en septembre dernier, le titre de président du conseil d'administration qu'il détenait depuis 1970, tout en conservant un rôle de président honoraire et en préparant l'arrivée de son fils Howard Buffett à la présidence non exécutive.",
+        "Cette architecture de succession, bâtie de longue date et par étapes, avait été conçue précisément pour éviter qu'un événement comme celui de ce 2 décembre ne déstabilise le conglomérat : Berkshire Hathaway, qui regroupe des participations dans l'assurance, l'énergie, les chemins de fer et des entreprises technologiques comme Apple, continue donc d'être dirigée par Greg Abel, sans vacance de pouvoir.",
+        "Au-delà de sa réussite financière, Warren Buffett avait marqué la philanthropie mondiale en initiant en 2010, avec Bill et Melinda Gates, le \"Giving Pledge\", par lequel des centaines de grandes fortunes se sont engagées à céder la majorité de leur patrimoine à des causes caritatives. Sa disparition devrait donner lieu, dans les prochains jours, à de nombreux hommages de dirigeants économiques et politiques à travers le monde."
       ],
       "essentiel": [
-        "Maroc, Kosovo et Albanie ont formellement rejoint l'ISF ; déploiement espéré dès janvier.",
-        "Force avancée actuelle : environ 500 hommes, loin de l'objectif initial de 20 000.",
-        "La France contribue via EUBAM Rafah et soutient une force hors cadre onusien classique.",
-        "Le désarmement du Hamas reste la condition non remplie du plan."
+        "Warren Buffett, l'\"Oracle d'Omaha\", est mort à 96 ans selon plusieurs alertes du Financial Times du 2 décembre.",
+        "Il avait déjà transmis la direction de Berkshire Hathaway à Greg Abel début 2026, puis la présidence en septembre.",
+        "Son fils Howard Buffett était pressenti pour la présidence non exécutive du conglomérat.",
+        "Il laisse l'héritage du \"Giving Pledge\", initiative philanthropique lancée en 2010 avec Bill et Melinda Gates."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 2,
       "rubrique": "GEOPOLITIQUE",
-      "titre": "Corée du Nord-Chine, RDC-Rwanda, Pakistan-Arabie saoudite : trois dossiers sous tension",
-      "chapeau": "Trois foyers de tension se sont rallumés ou intensifiés ces dernières heures, de l'Asie du Nord-Est à l'Afrique des Grands Lacs jusqu'à la péninsule Arabique.",
-      "dureeLectureMin": 5,
+      "titre": "Contrôle des exportations de puces vers la Chine et violence des cartels au Mexique : deux failles de sécurité mises à nu",
+      "chapeau": "À Washington, l'aveu de Jensen Huang sur des puces Nvidia parvenues en Chine relance le débat sur l'efficacité des contrôles à l'exportation. Au Mexique, l'insécurité liée aux cartels gagne jusqu'aux enclaves les plus huppées du pays.",
+      "dureeLectureMin": 4,
       "corpsArticle": [
-        "Le dirigeant nord-coréen Kim Jong Un s'est rendu en Chine pour des entretiens avec le président Xi Jinping, un déplacement que des analystes cités par le Financial Times interprètent comme une volonté d'approfondir le partenariat économique et géopolitique entre les deux pays, dans un contexte de rapprochement accru depuis la visite de M. Xi à Pyongyang en juin.",
-        "Position de la France : aucune réaction officielle française n'a été identifiée à ce stade concernant ce déplacement.",
-        "En République démocratique du Congo, la diplomatie congolaise a salué le durcissement de la position américaine à l'égard du Rwanda, accusé de soutenir militairement la rébellion du M23 dans l'est du pays. Washington a étendu le 29 octobre ses sanctions au ministère rwandais de la Défense, estimant que Kigali n'a pas pleinement respecté l'accord de paix signé sous l'égide américaine en décembre 2025. Les combats se poursuivent néanmoins sur plusieurs fronts dans l'est congolais, et Kigali continue de qualifier ces sanctions d'injustes et unilatérales.",
-        "Position de la France : aucune réaction officielle française à ce nouveau train de sanctions américaines n'a pu être identifiée à ce stade. Paris avait toutefois pris ses distances, en mai 2026, avec une approche occidentale unifiée de pression sur Kigali ; cette position mériterait d'être réexaminée à la lumière des derniers développements.",
-        "Le Pakistan a envoyé ses premiers soldats en Arabie saoudite dans le cadre d'un pacte de défense mutuelle, un déploiement qui intervient alors que les attaques de missiles et de drones des rebelles houthis yéménites s'intensifient contre le royaume.",
-        "Position de la France : aucune réaction officielle française n'a été identifiée à ce stade."
+        "Jensen Huang a reconnu devant des élus américains que des semi-conducteurs Nvidia avaient été acheminés vers la Chine en contournement des restrictions à l'exportation imposées par Washington, selon le Financial Times. Le président de la commission des Affaires étrangères de la Chambre des représentants a jugé que le dirigeant, réinstallé à la tête de l'entreprise après une controverse sur ses précédentes déclarations, avait fait preuve d'un \"aveuglement volontaire\" lors de son audition. Plusieurs sénateurs, dont Elizabeth Warren, avaient déjà demandé au département du Commerce d'enquêter sur la possibilité que les assurances données par Nvidia sur l'absence de détournement de ses puces aient été contredites par des informations disponibles publiquement. Une nouvelle audition devant le Congrès est prévue dans les prochains jours.",
+        "Position de la France : aucune réaction officielle française n'a été identifiée à ce stade sur ce dossier, qui relève avant tout d'un différend intérieur américain, bien qu'il touche indirectement à la politique européenne de contrôle des exportations de technologies sensibles.",
+        "Au Mexique, la presse économique anglo-saxonne a de nouveau fait état, ces derniers jours, d'épisodes de violence liée aux cartels dans des zones résidentielles aisées, notamment autour de Valle de Bravo, une ville lacustre prisée des familles fortunées de Mexico et parfois qualifiée de \"Hamptons mexicains\". Ces incidents s'inscrivent dans une vague plus large d'instabilité sécuritaire qui a suivi, au cours de l'année 2026, l'élimination de plusieurs chefs de cartels historiques et la recomposition violente des zones d'influence criminelle à travers le pays.",
+        "Position de la France : aucune réaction officielle française n'a été identifiée à ce stade concernant cette situation sécuritaire intérieure au Mexique."
       ],
       "essentiel": [
-        "Kim Jong Un reçu par Xi Jinping ; partenariat sino-nord-coréen en consolidation.",
-        "Washington sanctionne le ministère rwandais de la Défense ; Kinshasa salue, Kigali fustige.",
-        "Premiers soldats pakistanais déployés en Arabie saoudite face à la menace houthie.",
-        "Aucune réaction officielle française identifiée sur ces trois dossiers à ce stade."
+        "Jensen Huang admet que des puces Nvidia ont été détournées vers la Chine ; accusé d'\"aveuglement volontaire\" par un élu américain.",
+        "Une nouvelle audition devant le Congrès américain est annoncée dans les prochains jours.",
+        "Au Mexique, la violence des cartels continue de toucher des zones résidentielles aisées comme Valle de Bravo.",
+        "Aucune réaction officielle française identifiée sur ces deux dossiers à ce stade."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 3,
       "rubrique": "GEOECONOMIE",
-      "titre": "Tarifs douaniers, guerre des puces et énergie : la géoéconomie sous tension",
-      "chapeau": "De la bataille sur les droits de douane sur le champagne au reflux du \"AI trade\" qui ébranle les minières, la journée confirme l'enchevêtrement croissant entre commerce, technologie et sécurité.",
+      "titre": "Trêve commerciale USA-Chine sous tension, \"diesel deal\" russe à l'arrêt, financement de l'IA en question",
+      "chapeau": "Entre la menace américaine de droits de douane à 100 % sur les produits chinois, l'échec apparent de l'accord sur le diesel russe voulu par Washington, et les difficultés de financement d'OpenAI, la géoéconomie mondiale reste dominée par les tensions commerciales et technologiques.",
       "dureeLectureMin": 5,
       "corpsArticle": [
-        "Le ministre délégué au Commerce extérieur, Nicolas Forissier, a indiqué que Washington \"commence à bouger\" sur une possible baisse des droits de douane de 10 % appliqués au champagne et aux vins et spiritueux français, après que l'administration Trump a levé en octobre ceux visant le whiskey irlandais. Paris demande un traitement équivalent et rappelle qu'une hausse à 200 %, évoquée oralement par le président américain en janvier, violerait l'accord commercial conclu entre l'Union européenne et les États-Unis en juillet 2025.",
-        "Dans une tribune au Financial Times, l'ancienne vice-première ministre canadienne Chrystia Freeland avertit que les politiques protectionnistes du président Trump risquent de s'ancrer durablement : les intérêts économiques qui se sont construits autour des barrières douanières rendent leur démantèlement politiquement coûteux, quel que soit le successeur de l'actuel président.",
-        "Sur le front énergétique, le groupe italien Eni a annoncé la construction, au large de l'Argentine, du plus grand projet flottant de gaz naturel liquéfié au monde, susceptible de générer environ 10 milliards de dollars de recettes d'exportation par an pendant deux décennies, dans un contexte général de diversification des approvisionnements gaziers.",
-        "La rivalité technologique continue de redessiner les équilibres économiques mondiaux : la Corée du Sud a dépassé pour la première fois 1 000 milliards de dollars d'exportations annuelles, portée par la demande de semi-conducteurs de Samsung et SK Hynix liée à l'essor de l'intelligence artificielle, tandis que le reflux du \"AI trade\" a effacé près de 500 milliards de dollars de valeur boursière des plus grands groupes miniers mondiaux en quatre mois. Le fournisseur britannique de cloud Nscale fait par ailleurs l'objet d'un examen accru après des révélations sur l'ampleur de ses contrats avec des clients chinois, en pleine offensive de Washington pour restreindre l'accès de Pékin aux semi-conducteurs américains.",
-        "Londres a par ailleurs indiqué vouloir s'appuyer sur la future banque européenne de défense pour financer la hausse de ses dépenses militaires \"tout en maintenant des finances publiques soutenables\", selon des propos attribués au ministre britannique de la Défense, John Healey, illustrant la montée en puissance d'instruments financiers européens mutualisés pour accompagner le réarmement du continent."
+        "Pékin a rejeté les accusations américaines selon lesquelles la Chine aurait \"gravement compromis\" la trêve commerciale conclue avec Washington, alors que la date limite fixée pour la mise en œuvre de cet accord approche. Les tensions se concentrent sur l'accès aux terres rares et les contrôles à l'exportation : la Chine a étendu ses restrictions sur l'exportation de plusieurs métaux stratégiques vers des entreprises américaines, tandis que l'administration Trump a menacé d'imposer des droits de douane pouvant atteindre 100 % sur les produits chinois si Pékin ne revenait pas sur ces mesures. Le représentant américain au Commerce a qualifié les restrictions chinoises de \"coercition économique\" visant l'ensemble des partenaires commerciaux des États-Unis, et non les seuls Américains.",
+        "L'accord conclu à l'automne entre Donald Trump et Vladimir Poutine pour l'importation de diesel russe aux États-Unis, présenté par la Maison Blanche comme un moyen de faire baisser les prix du carburant avant les élections de mi-mandat, semble en voie d'échec. Selon le Financial Times, le dernier pétrolier acheminant cette cargaison a changé de cap, les acheteurs redoutant des poursuites judiciaires tant que l'interdiction votée par le Congrès sur les importations d'énergie russe reste en vigueur. Aucune cargaison n'est à ce jour parvenue aux États-Unis dans le cadre de cet accord.",
+        "Sur le front de l'intelligence artificielle, OpenAI rencontrerait des difficultés à réunir le montant visé lors de son dernier tour de financement, selon le Financial Times, signe de la prudence croissante de certains investisseurs face à l'ampleur des valorisations du secteur. Ces interrogations contrastent avec le rebond observé sur les marchés boursiers asiatiques, où l'indice sud-coréen Kospi a enchaîné une cinquième séance de hausse, porté par Samsung et SK Hynix, dans un contexte de demande soutenue de semi-conducteurs liés à l'intelligence artificielle - illustrant la coexistence, au sein même de l'écosystème de l'IA, d'un optimisme industriel et d'une prudence financière croissante."
       ],
       "essentiel": [
-        "Paris espère une baisse des tarifs américains sur le champagne ; Washington \"commence à bouger\".",
-        "Le protectionnisme de Trump pourrait s'ancrer durablement, avertit une tribune du Financial Times.",
-        "Eni lance le plus grand projet de GNL flottant au monde au large de l'Argentine.",
-        "Guerre des puces IA : la Corée du Sud franchit 1 000 Md$ d'exportations, les minières perdent 500 Md$."
+        "Pékin rejette les accusations américaines de violation de la trêve commerciale ; menace américaine de droits de douane à 100 %.",
+        "L'accord Trump-Poutine sur le diesel russe est au point mort : le dernier pétrolier a changé de cap, aucune cargaison livrée.",
+        "OpenAI peinerait à boucler son dernier tour de financement, signe de prudence des investisseurs sur la \"bulle IA\".",
+        "Le Kospi sud-coréen enchaîne une cinquième hausse, porté par la demande de semi-conducteurs IA."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 4,
       "rubrique": "FRANCE",
-      "titre": "Budget 2027 dans l'impasse, hausse du Smic et de la réversion, froid annoncé",
-      "chapeau": "Entre blocage budgétaire à l'Assemblée, revalorisation sociale du 1er décembre et vigilance météorologique, l'actualité intérieure reste dominée par les enjeux de pouvoir d'achat et de finances publiques.",
+      "titre": "Budget 2027 : le Sénat rejette le texte, Sébastien Lecornu annonce le recours au 49.3",
+      "chapeau": "Après le rejet du projet de loi de finances par le Sénat, le Premier ministre a annoncé, \"avec regret et amertume\", qu'il aurait recours à l'article 49.3 pour faire adopter le budget 2027, au risque d'une nouvelle motion de censure.",
       "dureeLectureMin": 4,
       "corpsArticle": [
-        "Le projet de budget 2027 reste dans l'impasse à l'Assemblée nationale : les députés ont rejeté à l'unanimité, début novembre, la partie recettes du texte, qui a ensuite été transmis tel que déposé par le gouvernement au Sénat, sans examen des dépenses à l'Assemblée. Le ministre des Comptes publics, David Amiel, a chiffré à 177,1 milliards d'euros le déficit qu'aurait entraîné le texte amendé, contre 156,4 milliards d'euros prévus initialement pour 2027. Le Premier ministre Sébastien Lecornu pourrait être contraint de recourir à l'article 49.3 pour faire adopter le texte.",
-        "Sur le plan social, la revalorisation du Smic au 1er décembre entraîne mécaniquement une hausse des pensions de réversion pour certains bénéficiaires, dont le montant est indexé sur le salaire minimum.",
-        "Côté météo, après un été 2026 qualifié de plus chaud jamais enregistré en France, des prévisionnistes s'interrogent sur un possible épisode de froid marqué en ce début décembre."
+        "Le feuilleton budgétaire français a connu un nouveau rebondissement : le Sénat a rejeté d'emblée le projet de loi de finances pour 2027, après que l'Assemblée nationale avait déjà écarté la partie recettes du texte début novembre. Sébastien Lecornu a annoncé, selon Public Sénat, qu'il recourrait \"avec regret et amertume\" à l'article 49.3 de la Constitution pour faire adopter le budget, une procédure qui expose à nouveau son gouvernement au risque d'une motion de censure à l'Assemblée nationale.",
+        "Sur le fond, le gouvernement vise un déficit de la Sécurité sociale ramené à 12,7 milliards d'euros en 2027, contre 21,8 milliards attendus pour 2026, tandis que le Sénat entend maintenir l'objectif d'un déficit public limité à 5 % du PIB. Les retraites demeurent le point de friction le plus disputé entre les différentes sensibilités parlementaires, retardant tout compromis durable sur l'ensemble du texte budgétaire.",
+        "Ce nouvel épisode intervient un an presque jour pour jour après un scénario similaire sur le budget 2026, lui aussi adopté par un recours au 49.3 après un rejet sénatorial, signe de la difficulté structurelle de l'exécutif à réunir une majorité de rechange sur les textes financiers depuis la dissolution de 2024."
       ],
       "essentiel": [
-        "Budget 2027 : rejet unanime de la partie recettes, texte transmis au Sénat, 49.3 possible.",
-        "Déficit prévisionnel de 156,4 Md€, contre 177,1 Md€ dans la version amendée rejetée.",
-        "Hausse du Smic au 1er décembre, effet mécanique sur les pensions de réversion.",
-        "Vigilance sur un possible coup de froid début décembre après un été record."
+        "Le Sénat rejette d'emblée le projet de loi de finances pour 2027.",
+        "Sébastien Lecornu annonce le recours à l'article 49.3, \"avec regret et amertume\".",
+        "Déficit de la Sécurité sociale visé à 12,7 Md€ pour 2027, contre 21,8 Md€ en 2026 ; le Sénat veut un déficit public à 5 % du PIB.",
+        "Les retraites restent le principal point de blocage entre les groupes parlementaires."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 5,
       "rubrique": "REGARD_DIPLOMATE",
-      "titre": "Entre accords signés et réalité du terrain",
-      "chapeau": "Gaza et la RDC rappellent qu'un accord diplomatique n'est qu'un point de départ, jamais une garantie.",
+      "titre": "Des règles sans verification : la faille commune des contrôles à l'export, des sanctions et des budgets",
+      "chapeau": "Entre les puces Nvidia détournées, le diesel russe refusé par les acheteurs et un budget français de nouveau imposé par ordonnance d'autorité, le fil rouge du jour est celui des dispositifs qui existent sur le papier mais peinent à s'imposer dans les faits.",
       "dureeLectureMin": 3,
       "corpsArticle": [
-        "La diplomatie du jour illustre un décalage récurrent entre la signature d'un accord et sa traduction opérationnelle. À Gaza, la force internationale de stabilisation existe sur le papier depuis l'été, mais ne rassemble encore qu'une poignée de centaines de soldats sur les 20 000 initialement envisagés. En République démocratique du Congo, l'accord de paix signé à Washington en décembre 2025 n'a pas empêché la poursuite des combats, ni les sanctions américaines répétées contre l'armée rwandaise. Dans les deux cas, l'architecture diplomatique a précédé, et de loin, la réalité du terrain.",
-        "Ce point de vue n'y voit pas un échec en soi, mais le reflet d'une difficulté intrinsèque : transformer un cessez-le-feu ou un accord-cadre en paix durable suppose des mécanismes de vérification, des moyens humains et une volonté politique soutenue dans la durée, bien au-delà de la cérémonie de signature. Pour l'observateur des relations internationales, la leçon à retenir est moins celle du cynisme que celle de la patience méthodique : juger un accord de paix non à l'aune de sa signature, mais de sa mise en œuvre, année après année."
+        "Trois actualités du jour, pourtant sans lien apparent, dessinent un même constat : la différence entre une règle énoncée et une règle appliquée. Les contrôles américains à l'exportation de semi-conducteurs vers la Chine existent depuis plusieurs années, mais leur contournement, admis par le principal dirigeant de Nvidia lui-même, montre les limites d'une politique reposant largement sur l'auto-déclaration des entreprises. L'accord sur le diesel russe, annoncé en grande pompe par la Maison Blanche, se heurte de son côté à une réalité juridique simple : l'interdiction votée par le Congrès reste en vigueur, et aucun armateur ni assureur sérieux ne prendra le risque de la braver pour une cargaison. Dans les deux cas, l'architecture de la règle a précédé, et de loin, les instruments concrets de sa vérification.",
+        "Ce constat n'est pas propre aux relations internationales : le recours à répétition du 49.3 en France, d'un budget à l'autre, illustre une difficulté comparable à faire vivre une règle - ici, la procédure parlementaire normale d'adoption du budget - lorsque les conditions politiques de son application (une majorité stable) ne sont pas réunies. Ce regard éditorial y voit moins un problème technique qu'un rappel méthodologique utile à l'observateur des relations internationales comme des affaires intérieures : une norme, un accord ou une sanction ne valent, en pratique, que ce que valent les moyens réels mis en œuvre pour les faire respecter - et c'est précisément cet écart qu'il convient de surveiller, plus que l'annonce initiale elle-même."
       ],
       "essentiel": [
-        "Les accords diplomatiques précèdent souvent, de loin, leur mise en œuvre réelle.",
-        "Gaza et la RDC illustrent ce décalage entre cadre signé et réalité du terrain.",
-        "Point de vue éditorial : juger la paix dans la durée, pas à la signature."
+        "Contrôles à l'export, sanctions et procédures budgétaires partagent une même faiblesse : l'écart entre la règle énoncée et son application réelle.",
+        "L'aveu de Nvidia et l'échec du \"diesel deal\" illustrent les limites d'une régulation sans vérification indépendante.",
+        "Le recours répété au 49.3 en France relève d'une logique similaire, appliquée à la vie parlementaire."
       ],
       "signature": "L'éditorial du Diplomate"
     }
