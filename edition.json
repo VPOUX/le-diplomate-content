@@ -1,103 +1,105 @@
 {
-  "date": "2026-12-03",
-  "numero": 57,
-  "heureGeneration": "07:45",
+  "date": "2026-12-04",
+  "numero": 58,
+  "heureGeneration": "07:35",
   "sections": [
     {
       "ordre": 1,
       "rubrique": "UNE",
-      "titre": "Scandale de contournement : Jensen Huang reconnaît devant le Sénat américain que des puces Nvidia ont atteint la Chine",
-      "chapeau": "Convoqué par la commission bancaire du Sénat, l'ancien patron de Nvidia a admis le 3 décembre que des semi-conducteurs destinés en principe à rester hors de portée de Pékin avaient été introduits clandestinement en Chine, relançant le débat sur l'efficacité des contrôles américains à l'exportation.",
-      "dureeLectureMin": 5,
+      "titre": "Guerre en Ukraine : Washington met en garde contre une « métastase » du conflit, tandis que Moscou s'enfonce dans la crise financière",
+      "chapeau": "Le secrétaire d'État américain Marco Rubio a averti les ministres de l'OTAN réunis à Bruxelles que la guerre russe contre l'Ukraine risquait de s'étendre à d'autres pays. Cet avertissement intervient alors que la situation financière de la Russie se détériore et que l'Union européenne prépare un nouveau plan de soutien à Kyiv.",
+      "dureeLectureMin": 6,
       "corpsArticle": [
-        "Jensen Huang, l'ancien directeur général de Nvidia, a comparu le 3 décembre devant la commission bancaire du Sénat américain pour s'expliquer sur le contournement des contrôles à l'exportation visant les semi-conducteurs d'intelligence artificielle. Selon plusieurs alertes du Financial Times, le dirigeant a reconnu devant les sénateurs que des puces Nvidia, en principe interdites d'exportation vers la Chine, avaient bien été introduites clandestinement dans le pays, confirmant des informations selon lesquelles le ministère de la Justice américain a récemment démantelé un réseau de contrebande portant notamment sur des puces de la gamme H200.",
-        "L'audition a rapidement tourné à la confrontation. Le président d'une commission de la Chambre des représentants a accusé Jensen Huang d'avoir fait preuve d'un « aveuglement volontaire » face aux risques de détournement, tandis qu'un autre élu a qualifié l'attitude du conseiller juridique général de Nvidia d'« inquiétante naïveté » sur les enjeux de sécurité nationale. Les marchés ont réagi presque immédiatement : les contrats à terme sur les indices américains ont reculé au lendemain de l'audition.",
-        "Cette affaire relance un débat plus ancien. Les sénateurs Elizabeth Warren et Jim Banks avaient déjà demandé au secrétaire au Commerce Howard Lutnick d'enquêter sur de précédentes déclarations de Jensen Huang, qui avait affirmé qu'« aucune preuve » ne montrait de détournement de puces -- des propos qui auraient pu influencer la décision de l'administration d'accorder des licences d'exportation à Nvidia. L'entreprise a, pour sa part, rappelé que la vente de puces H200 vers la Chine reste soumise à une autorisation du gouvernement américain.",
-        "L'épisode illustre la difficulté, pour Washington, à faire respecter ses propres restrictions technologiques dans un contexte où la relation économique avec Pékin reste par ailleurs en phase d'apaisement : la trêve commerciale sino-américaine a été prolongée jusqu'au 10 janvier 2027, la Chine ayant accepté de suspendre pour deux mois de nouveaux contrôles à l'exportation sur certains minerais critiques. Le volume exact de puces effectivement parvenues en Chine n'a pas été rendu public à ce stade."
+        "Réunis à Bruxelles, les ministres des Affaires étrangères de l'OTAN ont écouté un avertissement sans détour de Marco Rubio : la guerre menée par la Russie contre l'Ukraine risque, selon le secrétaire d'État américain, de « métastaser » vers d'autres pays si elle n'est pas contenue. Cette mise en garde fait écho à une série d'incidents récents aux marges du conflit : des missiles russes seraient tombés sur le territoire polonais, et des navires dans les eaux roumaines ont été attaqués par des drones. De son côté, l'Ukraine a étendu ses frappes contre des actifs russes jusqu'en Méditerranée.",
+        "Sur le plan économique, la situation russe continue de se dégrader. Moscou prévoit de consacrer l'an prochain près de 30 % de plus au service de sa dette qu'aux dépenses combinées de santé et d'éducation, la dette publique devant dépasser 19 % du PIB — un net recul pour un pays qui avait longtemps revendiqué sa prudence budgétaire comme un atout stratégique. La Russie importe par ailleurs des volumes record d'essence, conséquence directe des frappes ukrainiennes sur ses raffineries. En Ukraine même, les attaques russes contre les aéciers ont contraint certains sites à interrompre leur production pour la première fois depuis la fin de l'URSS, faisant craindre l'apparition de « villes zombies » privées d'activité industrielle.",
+        "Washington, qui avait envisagé d'offrir à Moscou des incitations économiques — projets dans l'énergie et l'aviation — en échange d'une désescalade, a discrètement rangé ces propositions, le Kremlin n'ayant montré que peu d'intérêt. Un accord américano-russe sur le gazole est lui aussi à l'arrêt : le dernier pétrolier transportant du carburant russe précédemment sanctionné a été refoulé des côtes américaines, les acheteurs ayant été dissuadés par la menace de sanctions financières.",
+        "La couverture assurantielle contre le risque de guerre, fournie historiquement par le marché londonien de la Lloyd's, s'est quasiment asséchée face à l'intensification des frappes sur les infrastructures ukrainiennes. Kyiv prépare en réponse le lancement d'un fonds d'assurance soutenu par l'État pour tenter de faire revenir les assureurs internationaux.",
+        "Sur le plan financier, Bruxelles — portée par un soutien appuyé de l'Allemagne — cherche à mobiliser les vingt-sept États membres et leurs alliés pour combler le déficit de financement de l'Ukraine pour 2027, estimé à 70 milliards d'euros. La Commission européenne propose de couvrir les deux tiers de ce besoin via un prêt de 45 milliards d'euros, adossé aux profits des avoirs russes gelés. Un sommet européen les 17 et 18 décembre devra tenter de dégager un consensus, certains États membres ayant exprimé des réserves.",
+        "Position de la France : le 25 novembre, le ministre de l'Europe et des Affaires étrangères Jean-Noël Barrot a déclaré devant l'Assemblée nationale que la France ne se laisserait pas entraîner dans l'escalade recherchée par Vladimir Poutine et resterait « ferme et unie » avec ses partenaires européens. Il a également relativisé la demande ukrainienne d'une aide de 115 milliards d'euros, estimant que la Russie était en échec sur le front depuis cinq ans. Paris avait par ailleurs soutenu, le 13 octobre, l'adoption de 1 600 nouvelles désignations de sanctions européennes visant le complexe militaro-industriel russe, portant le total à 4 600 depuis le début du conflit, et a accueilli favorablement la proposition de la Commission européenne, présentée le 18 novembre, d'un nouveau prêt de 45 milliards d'euros à l'Ukraine."
       ],
       "essentiel": [
-        "Jensen Huang a reconnu le 3 décembre devant le Sénat américain que des puces Nvidia avaient été introduites clandestinement en Chine.",
-        "Des élus ont dénoncé un « aveuglement volontaire » de Nvidia ; les marchés américains ont reculé après l'audition.",
-        "Les sénateurs Warren et Banks avaient déjà demandé une enquête sur d'anciennes déclarations de Jensen Huang niant tout détournement.",
-        "L'affaire intervient alors que la trêve commerciale sino-américaine a été prolongée jusqu'au 10 janvier 2027."
+        "Rubio avertit l'OTAN d'un risque de « métastase » de la guerre russo-ukrainienne",
+        "La dette russe doit atteindre plus de 19 % du PIB, son service dépassant les budgets santé et éducation réunis",
+        "L'accord américano-russe sur le gazole est « mort dans l'eau » ; Washington a aussi gelé ses propositions d'incitations économiques à Moscou",
+        "L'UE prépare un prêt de 45 milliards d'euros pour l'Ukraine, un sommet décisif prévu les 17-18 décembre"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 2,
       "rubrique": "GEOPOLITIQUE",
-      "titre": "Guerre de l'ombre en Méditerranée, échec du « deal du diesel » : la pression occidentale sur Moscou se fissure",
-      "chapeau": "Au large de la Libye, l'attaque revendiquée par l'Ukraine contre une corvette russe ouvre un nouveau front régional. Aux Etats-Unis, l'accord censé faire venir du diesel russe sur le marché américain s'enlise face aux réticences des acheteurs.",
-      "dureeLectureMin": 6,
+      "titre": "Pyongyang à Pékin, Moscou accuse l'Albanie, Londres face à de nouvelles arrestations liées à l'Iran",
+      "chapeau": "Trois dossiers illustrent la recomposition des lignes de tension internationales : le rapprochement affiché entre la Chine et la Corée du Nord, une nouvelle accusation russe contre un État membre de l'OTAN, et la persistance des affaires d'ingérence iranienne en Europe.",
+      "dureeLectureMin": 5,
       "corpsArticle": [
-        "La guerre russo-ukrainienne a franchi un nouveau seuil géographique le 22 novembre, lorsque la corvette russe Merkury a chaviré dans le port de Benghazi, en Libye orientale, après une explosion que les autorités locales attribuent à des drones maritimes. Kyiv a revendiqué l'opération, affirmant avoir également visé un cargo russe, l'Angara, qui escortait le navire de guerre ; les autorités libyennes évoquent, elles, des dégâts importants plutôt qu'un naufrage complet.",
-        "L'incident a provoqué une crise diplomatique régionale : les autorités de Tripoli ont exigé des explications de Kyiv et dénoncé une atteinte à la souveraineté libyenne, rappelant que le pays n'est pas partie au conflit russo-ukrainien. La mission d'appui des Nations unies en Libye a demandé une enquête indépendante, tandis que l'Italie, par la voix de son ministre des Affaires étrangères, a fait part de sa préoccupation face à un risque d'extension du conflit à la Méditerranée.",
-        "Position de la France : aucune réaction officielle française n'a été identifiée à ce stade sur l'incident de Benghazi proprement dit. La diplomatie française poursuit en revanche, sur le dossier connexe du contournement des sanctions visant la marine marchande russe, une initiative distincte : le 4 décembre, le ministre de l'Europe et des Affaires étrangères doit coprésider avec son homologue britannique une conférence ministérielle consacrée à la lutte contre la « flotte fantôme » utilisée par Moscou.",
-        "Autre signe de l'embarras occidental face à la Russie : l'accord annoncé par Donald Trump à l'automne, qui devait permettre l'importation aux Etats-Unis de diesel russe pour faire baisser les prix à la pompe avant les élections de mi-mandat, semble en voie d'échec. Selon le Financial Times, au moins trois pétroliers transportant du carburant russe ont changé de cap ces dernières semaines, et aucune cargaison n'a pour l'instant été débarquée sur le sol américain, les acheteurs redoutant des poursuites judiciaires alors que l'interdiction votée par le Congrès sur les importations d'énergie russe reste en vigueur.",
-        "Un analyste en sécurité maritime cité par le quotidien britannique a résumé la situation en estimant que l'accord est « mort, en pratique », même si le Kremlin, par la voix de son porte-parole Dmitri Peskov, assure que « tout le diesel trouvera des acheteurs ». L'épisode souligne combien les engagements pris au sommet entre grandes puissances se heurtent, une fois redescendus au niveau des opérateurs privés, aux risques juridiques et réputationnels liés au régime de sanctions.",
-        "Position de la France : aucune réaction officielle française n'a été identifiée sur ce dossier spécifique du diesel russe destiné aux Etats-Unis. Paris n'est pas partie à cet accord bilatéral américano-russe, mais la France reste engagée, au sein de l'Union européenne, dans le renforcement des sanctions pétrolières contre la Russie."
+        "Kim Jong-un a entamé sa première visite d'État en Chine depuis quinze ans, reçu avec les honneurs par Pékin. Ce déplacement intervient alors que Pyongyang a simultanément renforcé ses liens avec Moscou, dessinant un axe informel entre la Corée du Nord, la Chine et la Russie que plusieurs observateurs occidentaux surveillent avec attention, sans toutefois qu'il s'agisse d'une alliance formalisée. Pour Pékin, le geste envoie un signal de soutien à un partenaire régional à un moment de tensions accrues avec Washington.",
+        "Position de la France : aucune réaction officielle française n'a été identifiée à ce stade concernant cette visite. Paris a toutefois constamment réaffirmé par le passé son attachement à une dénucléarisation complète, vérifiable et irréversible de la péninsule coréenne.",
+        "Par ailleurs, la Russie a accusé l'Albanie, pourtant membre de l'OTAN, d'avoir aidé l'Ukraine dans une attaque menée contre des navires russes. Kyiv aurait orchestré une campagne de drones ayant coulé un navire de guerre du Kremlin et endommagé un second en Libye le mois dernier. Cette accusation marque une nouvelle tentative russe de pointer du doigt la responsabilité de pays de l'Alliance atlantique dans les opérations ukrainiennes menées loin du théâtre d'opérations habituel.",
+        "Position de la France : aucune réaction officielle française n'a été identifiée à ce stade sur cette accusation précise.",
+        "Enfin, le Royaume-Uni a annoncé l'arrestation de deux personnes suspectées d'avoir aidé les services de renseignement iraniens, le dernier épisode d'une série d'affaires similaires sur le sol britannique. En parallèle, des armateurs recourent à des transferts de pétrole en double pour éviter les menaces iraniennes dans le détroit d'Ormuz, séquelle persistante de la récente guerre entre l'Iran et ses adversaires.",
+        "Position de la France : aucune réaction officielle française n'a été identifiée spécifiquement à l'égard de ces arrestations britanniques. Le dossier iranien reste toutefois sensible pour Paris, qui avait expulsé en août deux agents de l'ambassade d'Iran en France en représailles à des actes d'intimidation visant des diplomates français à Téhéran, et qui a cosigné en octobre, avec le Royaume-Uni et d'autres partenaires, une déclaration conjointe condamnant le recours par l'Iran à des actions hybrides et violentes en Europe."
       ],
       "essentiel": [
-        "La corvette russe Merkury a chaviré le 22 novembre à Benghazi après une frappe de drones revendiquée par l'Ukraine.",
-        "Tripoli exige des explications de Kyiv ; l'ONU demande une enquête indépendante ; l'Italie redoute une extension du conflit à la Méditerranée.",
-        "L'accord Trump-Poutine sur le diesel russe semble dans l'impasse, des pétroliers rebroussant chemin faute d'acheteurs.",
-        "Aucune réaction officielle française identifiée sur ces deux dossiers ; Paris coprésidera le 4 décembre une conférence sur la « flotte fantôme » russe."
+        "Kim Jong-un effectue sa première visite d'État en Chine en quinze ans",
+        "La Russie accuse l'Albanie, membre de l'OTAN, d'avoir aidé une attaque ukrainienne de drones en Libye",
+        "Le Royaume-Uni annonce deux nouvelles arrestations liées au renseignement iranien",
+        "La France n'a pas réagi officiellement à ces trois dossiers, mais reste engagée sur le contentieux plus large avec Téhéran"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 3,
       "rubrique": "GEOECONOMIE",
-      "titre": "Trêve commerciale sino-américaine prolongée, flambée des prix de l'électricité en Europe",
-      "chapeau": "Washington et Pékin repoussent au 10 janvier 2027 l'échéance de leur trêve commerciale, tandis que le froid précoce fait grimper les prix de gros de l'électricité en Europe et que l'industrie automobile européenne réclame plus de temps pour se conformer aux règles « Fabriqué en Europe ».",
+      "titre": "Puces, pétrole et voitures électriques : les lignes de fracture de la guerre économique mondiale",
+      "chapeau": "Entre la rivalité technologique sino-américaine, la prudence des pétrolières américaines et les tensions sur les subventions européennes à l'automobile, la géoéconomie mondiale reste traversée de fractures profondes.",
       "dureeLectureMin": 5,
       "corpsArticle": [
-        "La trêve commerciale conclue entre Washington et Pékin lors du sommet de Busan, en Corée du Sud, à l'automne, a été prolongée jusqu'au 10 janvier 2027. La Chine a accepté de suspendre pour deux mois l'entrée en vigueur de nouveaux contrôles à l'exportation portant sur plusieurs terres rares supplémentaires, tandis que les Etats-Unis maintiennent la suspension de 178 exclusions tarifaires sur des produits chinois au titre de la section 301.",
-        "Le représentant américain au Commerce, Jamieson Greer, a néanmoins rappelé qu'il restait « important » que la Chine mette pleinement en œuvre ses engagements, en particulier sur les achats agricoles et l'accès aux terres rares et autres minerais critiques. Plusieurs analystes, dont le groupe Coface, qualifient cette trêve d'« accord tactique » donnant surtout du temps à Washington pour diversifier ses sources d'approvisionnement, plutôt que d'un changement stratégique durable dans la rivalité technologique sino-américaine.",
-        "En Europe, le froid précoce de la fin novembre a fait bondir les prix de gros de l'électricité : selon le baromètre professionnel Omnegy, le contrat de livraison pour décembre a grimpé de près de 15 % en une semaine, à environ 213 euros le mégawattheure, tiré par la hausse parallèle des prix du gaz. Le continent a abordé l'hiver avec des stocks de gaz inférieurs d'environ 10 % à leur niveau de l'an dernier à la même période, selon les données du secteur.",
-        "Sur le terrain industriel, une étude relayée par le Financial Times estime qu'environ 70 % des véhicules électriques vendus dans l'Union européenne ne rempliraient pas aujourd'hui les critères du futur dispositif de soutien « Fabriqué en Europe », destiné à favoriser les constructeurs locaux face à la concurrence chinoise. L'organisation professionnelle représentant les constructeurs automobiles européens demande un délai supplémentaire pour se mettre en conformité avec ces règles, dont l'entrée en vigueur doit contribuer à la souveraineté industrielle du secteur."
+        "Pékin a vivement réagi à un « avertissement commercial » américain, qu'il juge « malveillant », à l'approche d'une échéance clé dans la trêve commerciale sino-américaine. Dans le même temps, les accords chinois de l'entreprise Nscale font l'objet d'un examen approfondi alors que la Maison Blanche renforce ses restrictions sur l'accès aux puces américaines — un dossier qui fait écho à l'audition tendue, devant le Sénat américain, du patron de Nvidia Jensen Huang, contraint de reconnaître que des puces de son entreprise avaient été introduites illicitement en Chine.",
+        "Sur le front énergétique, Exxon et Chevron limitent volontairement leurs dépenses d'investissement en dépit de la manne financière tirée de la récente guerre en Iran, préférant rembourser leur dette et rémunérer leurs actionnaires plutôt qu'investir dans de nouvelles capacités — un choix qui en dit long sur la confiance limitée des grands groupes pétroliers dans la pérennité de ce choc de prix.",
+        "En Europe, environ 70 % des véhicules électriques vendus dans l'Union ne répondraient pas aux critères des subventions « Fabriqué en Europe » selon une étude récente, ce qui pousse les constructeurs automobiles à demander davantage de temps pour se conformer aux règles phares du bloc en matière industrielle et environnementale.",
+        "Par ailleurs, une vague de froid associée à de faibles vitesses de vent a poussé les prix de l'électricité en Europe à leur plus haut niveau depuis quatre ans, rappelant la vulnérabilité persistante du continent aux à-coups météorologiques sur ses marchés énergétiques, même après plusieurs années de diversification des approvisionnements.",
+        "Enfin, la chroniqueuse Chrystia Freeland, ancienne vice-première ministre du Canada, observe dans les colonnes du Financial Times que Donald Trump rend son mur tarifaire toujours plus difficile à démanteler pour ses successeurs, une analyse qui illustre combien les outils tarifaires américains, pensés comme des leviers de négociation temporaires, tendent à devenir des structures durables de la politique commerciale."
       ],
       "essentiel": [
-        "La trêve commerciale sino-américaine est prolongée jusqu'au 10 janvier 2027, avec une suspension chinoise de deux mois sur de nouveaux contrôles sur les terres rares.",
-        "Washington juge que Pékin doit encore pleinement appliquer ses engagements sur les achats agricoles et les minerais critiques.",
-        "Le froid précoce fait grimper les prix de gros de l'électricité en Europe d'environ 15 % en une semaine.",
-        "Environ 70 % des véhicules électriques vendus dans l'UE ne satisferaient pas aux futures règles « Fabriqué en Europe »."
+        "Pékin dénonce un « avertissement commercial » américain avant l'échéance de la trêve tarifaire",
+        "Exxon et Chevron privilégient le désendettement à l'investissement malgré la manne pétrolière issue de la guerre en Iran",
+        "70 % des véhicules électriques vendus dans l'UE ne répondraient pas aux critères « Fabriqué en Europe »",
+        "Les prix de l'électricité européens atteignent un pic de quatre ans sous l'effet du froid et de la faiblesse du vent"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 4,
       "rubrique": "FRANCE",
-      "titre": "Fonction publique et énergie : une rentrée sociale tendue, Free Mobile disparaît sans heurts",
-      "chapeau": "Entre mobilisation des agents publics, grève dans l'énergie et fusion discrète de Free Mobile dans sa maison mère, le début du mois de décembre mêle tensions sociales et ajustements techniques pour les Français.",
+      "titre": "Mobilisation sociale, mémoire de Verdun et fin de Free Mobile : l'actualité française du début de mois",
+      "chapeau": "Entre mobilisation syndicale contre l'austérité budgétaire, déplacement présidentiel dans la Meuse et une condamnation judiciaire qui ranime le débat sur la laïcité et l'immigration, retour sur les temps forts de l'actualité nationale de ces derniers jours.",
       "dureeLectureMin": 4,
       "corpsArticle": [
-        "Les huit organisations syndicales de la fonction publique ont appelé à une nouvelle journée de mobilisation le 1er décembre, réclamant notamment un dégel du point d'indice pour soutenir le pouvoir d'achat des agents publics. Un mot d'ordre de grève distinct, propre aux salariés d'EDF, d'Enedis et de RTE, court quant à lui jusqu'au 31 décembre, dans un contexte de tensions sur les prix de l'énergie.",
-        "Sur le dossier plus large de la réforme des retraites, le gouvernement doit recevoir à nouveau les organisations syndicales le 11 décembre. Des responsables du PCF et de LFI ont dénoncé par avance ce calendrier, qu'ils jugent destiné à décourager toute mobilisation pendant les fêtes de fin d'année.",
-        "Sur un registre plus technique, la société Free Mobile doit juridiquement disparaître le 1er décembre, absorbée par sa maison mère Free. Ses 15,8 millions d'abonnés ne devraient toutefois constater aucun changement sur leur forfait, leur numéro ou le prix de leur abonnement : seul le nom de l'entité facturante doit évoluer sur leurs prochains relevés bancaires. Les autorités mettent en garde contre des tentatives d'hameçonnage profitant de cette fusion pour réclamer frauduleusement des coordonnées bancaires."
+        "Un mouvement de grève et de mobilisation contre l'austérité budgétaire, appelé notamment par la CGT et la CFDT, a rassemblé des manifestants dans plus de 150 villes françaises le 1er décembre, avec plusieurs milliers de personnes attendues à Paris. Cette journée d'action s'inscrit dans un climat social tendu autour des choix budgétaires du gouvernement.",
+        "Le même jour, le chef de l'État s'est rendu dans la Meuse pour honorer la mémoire des combattants de Verdun, un déplacement mémoriel récurrent dans le calendrier présidentiel de fin d'année.",
+        "Sur le plan judiciaire, le maire de Béziers Robert Ménard a été condamné par le tribunal correctionnel de Montpellier pour avoir refusé de célébrer, en 2023, le mariage d'un ressortissant algérien faisant l'objet d'une obligation de quitter le territoire français. L'affaire a ranimé le débat sur les obligations des élus locaux en matière d'état civil et sur l'articulation entre statut administratif et droits civils.",
+        "Enfin, la marque Free Mobile a disparu le 1er décembre, absorbée par l'opérateur Free, une évolution qui concerne environ 15,8 millions de lignes selon les chiffres disponibles."
       ],
       "essentiel": [
-        "Les huit syndicats de la fonction publique appellent à mobilisation le 1er décembre pour le dégel du point d'indice.",
-        "Une grève distincte touche EDF, Enedis et RTE jusqu'au 31 décembre.",
-        "Le gouvernement doit recevoir les syndicats le 11 décembre sur la réforme des retraites, un calendrier contesté par le PCF et LFI.",
-        "Free Mobile disparaît juridiquement le 1er décembre, absorbée par Free, sans changement visible pour les 15,8 millions d'abonnés."
+        "Mobilisation CGT-CFDT contre l'austérité budgétaire dans plus de 150 villes le 1er décembre",
+        "Déplacement présidentiel dans la Meuse pour la mémoire des combattants de Verdun",
+        "Robert Ménard condamné à Montpellier pour refus de célébrer un mariage",
+        "La marque Free Mobile absorbée par Free, environ 15,8 millions de lignes concernées"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 5,
       "rubrique": "REGARD_DIPLOMATE",
-      "titre": "Ce que les puces, les pétroliers et les drones nous apprennent sur la diplomatie du contrôle",
-      "chapeau": "Trois dossiers sans rapport apparent, une même question : comment faire exécuter, dans les faits, des règles économiques coercitives édictées sur le papier.",
+      "titre": "Ce que les bilans comptables disent de la guerre",
       "dureeLectureMin": 3,
       "corpsArticle": [
-        "Trois dossiers du jour, en apparence sans rapport, racontent une même histoire : celle de la difficulté croissante, pour les grandes puissances, à faire respecter dans les faits des règles qu'elles édictent sur le papier. Les contrôles américains à l'exportation de puces vers la Chine, l'accord sur le diesel russe censé contourner les sanctions tout en les respectant, et la traque des navires de la « flotte fantôme » russe ont ceci de commun qu'ils reposent tous sur la bonne foi d'acteurs privés -- intermédiaires technologiques, armateurs, assureurs -- dont les intérêts ne coïncident pas toujours avec ceux des Etats qui édictent les normes.",
-        "C'est là, nous semble-t-il, une leçon classique mais toujours actuelle de l'analyse diplomatique : un instrument de coercition économique ne vaut que par sa capacité de vérification et d'exécution, non par sa seule proclamation. La conférence ministérielle que la France doit coprésider le 4 décembre sur la lutte contre le contournement des sanctions illustre d'ailleurs un déplacement progressif de l'effort occidental, des annonces spectaculaires vers un travail plus discret de traçabilité et de coopération entre services douaniers, maritimes et de renseignement. Il s'agit ici d'un point de vue éditorial, non d'un constat déjà validé par les faits à venir : il reviendra aux prochains mois de dire si cette bascule vers l'exécution produit des résultats tangibles."
+        "L'avertissement de Marco Rubio sur une possible « métastase » du conflit ukrainien a retenu l'attention, comme le font toujours les mises en garde solennelles prononcées devant l'OTAN. Mais ce sont peut-être les chiffres plus discrets — le coût du service de la dette russe dépassant les budgets sociaux, le marché de l'assurance maritime qui se tarit, les armateurs qui doublent leurs transferts pour éviter une menace — qui renseignent le mieux sur l'état réel d'un conflit. L'histoire diplomatique enseigne qu'un État en guerre ne s'effondre que rarement sur une seule défaite militaire spectaculaire ; il s'épuise plus souvent par l'accumulation de contraintes financières et assurantielles qui finissent par peser sur ses marges de manœuvre politiques. Lire une guerre par ses bilans comptables autant que par ses cartes militaires reste, de ce point de vue, un exercice utile pour qui veut en anticiper les tournants.",
+        "Un second enseignement, plus méthodologique, se dégage de cette revue : l'absence de réaction officielle française sur plusieurs dossiers — la visite de Kim Jong-un à Pékin, l'accusation russe contre l'Albanie — ne doit pas être interprétée trop vite. Le silence diplomatique peut signaler un désaccord non assumé, un arbitrage de priorités, ou simplement l'absence d'intérêt direct à commenter. C'est un point de vue éditorial, non un fait : dans la lecture diplomatique, ce qui n'est pas dit mérite d'être noté avec la même rigueur que ce qui est déclaré — à condition de résister à la tentation de lui prêter un sens qu'il n'a peut-être pas."
       ],
       "essentiel": [
-        "Les dossiers des puces Nvidia, du diesel russe et de la flotte fantôme illustrent la difficulté à faire exécuter des normes économiques coercitives.",
-        "La vérification et l'exécution comptent souvent plus que la proclamation d'une règle.",
-        "Point de vue éditorial : l'effort occidental semble se déplacer vers la traçabilité et la coopération technique plutôt que l'annonce."
+        "Les indicateurs financiers (dette, assurance) peuvent précéder les retournements militaires ou politiques",
+        "Le silence diplomatique est un signal à noter, mais à interpréter avec prudence"
       ],
       "signature": "L'éditorial du Diplomate"
     }
