@@ -1,0 +1,535 @@
+<title>Le Diplomate — 6 décembre</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* Layout: single broadsheet column, serif editorial, paper texture, sticky masthead with speech toggle */
+:root{
+  --paper:#f3ecdd;
+  --paper-2:#ece3d0;
+  --ink:#2a2420;
+  --ink-soft:#5a5048;
+  --rule:#c9bd9f;
+  --accent:#8a1f1f;
+  --accent-soft:#b8603f;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#1d1a16;
+    --paper-2:#242019;
+    --ink:#ece4d4;
+    --ink-soft:#b6ac9a;
+    --rule:#4a4237;
+    --accent:#d98b6a;
+    --accent-soft:#c96a4a;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#1d1a16;
+  --paper-2:#242019;
+  --ink:#ece4d4;
+  --ink-soft:#b6ac9a;
+  --rule:#4a4237;
+  --accent:#d98b6a;
+  --accent-soft:#c96a4a;
+  color-scheme: dark;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=JetBrains+Mono:wght@400;600&display=swap');
+
+*{box-sizing:border-box}
+body{
+  background:
+    radial-gradient(ellipse at 20% 0%, color-mix(in srgb, var(--paper) 92%, #000 8%) 0%, transparent 55%),
+    var(--paper);
+  color:var(--ink);
+  font-family:'Source Serif 4', Georgia, serif;
+  line-height:1.6;
+}
+.wrap{
+  max-width:720px;
+  margin:0 auto;
+  padding-left:max(18px, env(safe-area-inset-left,0px));
+  padding-right:max(18px, env(safe-area-inset-right,0px));
+  padding-bottom:3rem;
+}
+
+/* masthead */
+.masthead{
+  position:sticky;
+  top:env(safe-area-inset-top,0px);
+  z-index:10;
+  background:var(--paper);
+  border-bottom:2px solid var(--ink);
+  padding:.6rem 0 .5rem;
+  margin-bottom:.4rem;
+}
+body::before{
+  content:"";
+  position:fixed;
+  inset:0 0 auto;
+  height:env(safe-area-inset-top,0px);
+  z-index:9;
+  background:var(--paper);
+}
+.masthead-row{
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  gap:.75rem;
+  flex-wrap:wrap;
+}
+.wordmark{
+  font-family:'Fraunces', serif;
+  font-weight:900;
+  font-size:clamp(1.7rem, 7vw, 2.5rem);
+  letter-spacing:-.01em;
+  margin:0;
+  text-transform:uppercase;
+}
+.wordmark span{color:var(--accent)}
+.meta-line{
+  display:flex;
+  flex-wrap:wrap;
+  gap:.5rem 1rem;
+  font-family:'JetBrains Mono', monospace;
+  font-size:.68rem;
+  letter-spacing:.04em;
+  text-transform:uppercase;
+  color:var(--ink-soft);
+  margin-top:.35rem;
+  border-top:1px solid var(--rule);
+  padding-top:.35rem;
+}
+
+.listen-btn{
+  font-family:'JetBrains Mono', monospace;
+  font-size:.72rem;
+  letter-spacing:.03em;
+  text-transform:uppercase;
+  border:1.5px solid var(--ink);
+  background:transparent;
+  color:var(--ink);
+  padding:.45rem .8rem;
+  border-radius:999px;
+  cursor:pointer;
+  white-space:nowrap;
+  display:inline-flex;
+  align-items:center;
+  gap:.4rem;
+  transition:background .15s, color .15s;
+}
+.listen-btn:hover{background:var(--ink); color:var(--paper)}
+.listen-btn[data-playing="true"]{background:var(--accent); color:var(--paper); border-color:var(--accent)}
+.listen-btn .dot{width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.0}
+.listen-btn[data-playing="true"] .dot{opacity:1; animation:pulse 1s infinite ease-in-out}
+@keyframes pulse{0%,100%{opacity:.3}50%{opacity:1}}
+
+/* nav of sections */
+.toc{
+  display:flex;
+  flex-wrap:wrap;
+  gap:.4rem .6rem;
+  margin:.6rem 0 1.4rem;
+  font-family:'JetBrains Mono', monospace;
+  font-size:.66rem;
+  letter-spacing:.03em;
+  text-transform:uppercase;
+}
+.toc a{
+  color:var(--ink-soft);
+  text-decoration:none;
+  border-bottom:1px solid var(--rule);
+  padding-bottom:1px;
+}
+.toc a:hover{color:var(--accent); border-color:var(--accent)}
+
+/* sections */
+.section{
+  padding:1.6rem 0;
+  border-bottom:1px solid var(--rule);
+  scroll-margin-top:3.5rem;
+}
+.section:last-of-type{border-bottom:none}
+.kicker{
+  font-family:'JetBrains Mono', monospace;
+  font-size:.7rem;
+  font-weight:600;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--accent);
+  display:flex;
+  align-items:center;
+  gap:.5rem;
+  margin-bottom:.5rem;
+}
+.kicker::before{content:"";display:inline-block;width:1.1rem;height:1px;background:var(--accent)}
+h2.headline{
+  font-family:'Fraunces', serif;
+  font-weight:700;
+  font-size:clamp(1.35rem, 5vw, 1.85rem);
+  line-height:1.18;
+  margin:0 0 .5rem;
+  text-wrap:balance;
+}
+.chapeau{
+  font-style:italic;
+  color:var(--ink-soft);
+  font-size:1.02rem;
+  margin:0 0 .9rem;
+  text-wrap:balance;
+}
+.byline-row{
+  display:flex;
+  justify-content:space-between;
+  gap:1rem;
+  font-family:'JetBrains Mono', monospace;
+  font-size:.68rem;
+  letter-spacing:.03em;
+  text-transform:uppercase;
+  color:var(--ink-soft);
+  margin-bottom:1rem;
+  flex-wrap:wrap;
+}
+.corps p{
+  margin:0 0 1rem;
+  max-width:65ch;
+}
+.corps p:first-of-type::first-letter{
+  font-family:'Fraunces', serif;
+  font-weight:900;
+  font-size:2.6em;
+  float:left;
+  line-height:.85;
+  padding-right:.08em;
+  color:var(--accent);
+}
+
+.essentiel{
+  background:var(--paper-2);
+  border-left:3px solid var(--accent);
+  padding:.9rem 1rem;
+  margin-top:1.1rem;
+  border-radius:2px;
+}
+.essentiel-label{
+  font-family:'JetBrains Mono', monospace;
+  font-size:.66rem;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  color:var(--accent-soft);
+  margin:0 0 .5rem;
+  font-weight:600;
+}
+.essentiel ul{margin:0;padding-left:1.1rem}
+.essentiel li{margin-bottom:.35rem; font-size:.94rem}
+.essentiel li::marker{color:var(--accent)}
+
+footer{
+  text-align:center;
+  font-family:'JetBrains Mono', monospace;
+  font-size:.65rem;
+  letter-spacing:.04em;
+  text-transform:uppercase;
+  color:var(--ink-soft);
+  padding-top:1.6rem;
+}
+</style>
+
+<div class="wrap">
+  <header class="masthead">
+    <div class="masthead-row">
+      <h1 class="wordmark">Le <span>Diplomate</span></h1>
+      <button class="listen-btn" id="listenBtn" type="button" aria-pressed="false">
+        <span class="dot"></span><span id="listenLabel">🔊 Écouter</span>
+      </button>
+    </div>
+    <div class="meta-line">
+      <span id="metaDate">Dimanche 6 décembre 2026</span>
+      <span>·</span>
+      <span>N° 60</span>
+      <span>·</span>
+      <span>Généré à 07:55</span>
+    </div>
+  </header>
+
+  <nav class="toc">
+    <a href="#s1">Une</a>
+    <a href="#s2">Géopolitique</a>
+    <a href="#s6">Géoéconomie</a>
+    <a href="#s9">France</a>
+    <a href="#s10">Regard du Diplomate</a>
+  </nav>
+
+  <article class="section" id="s1">
+    <p class="kicker">Une</p>
+    <h2 class="headline">Au Pakistan, des séparatistes prennent en otage des employés du site minier géant de Reko Diq</h2>
+    <p class="chapeau">Des hommes armés ont attaqué un campement du projet cuivre-or de Reko Diq, au Baloutchistan, et pris en otage plusieurs employés, dont des ressortissants étrangers. L'armée pakistanaise a lancé une opération pour les libérer, dans une province où la contestation séparatiste s'attaque de plus en plus directement aux intérêts miniers étrangers.</p>
+    <div class="byline-row"><span>Par la rédaction du Diplomate</span><span>5 min de lecture</span></div>
+    <div class="corps">
+      <p>Des hommes armés ont attaqué vendredi un campement du projet minier de Reko Diq, dans la province pakistanaise du Baloutchistan, et pris en otage plusieurs personnes, dont des ressortissants étrangers, selon les autorités provinciales et l'agence Reuters. Le ministre en chef du Baloutchistan, Sarfraz Bugti, a confirmé la prise d'otages ; l'entreprise canadienne Barrick Mining, qui détient une participation majoritaire dans le projet, a confirmé l'attaque et indiqué travailler en lien étroit avec les autorités locales pour obtenir la libération des personnes retenues. Les forces de sécurité pakistanaises ont engagé une opération militaire sur place.</p>
+      <p>Reko Diq est l'un des plus importants gisements de cuivre et d'or non encore pleinement exploités au monde. Le projet, longtemps retardé par des différends juridiques et des tensions sécuritaires, avait déjà vu Barrick repousser une partie de son calendrier de développement vers le milieu de l'année 2027 en raison de la dégradation des conditions de sécurité dans la province.</p>
+      <p>La responsabilité de l'attaque n'est pas établie de façon certaine. Des responsables pakistanais ont évoqué la piste de l'Armée de libération du Baloutchistan (BLA), mouvement séparatiste qui multiplie depuis plusieurs années les attaques contre les intérêts économiques étrangers dans la province, notamment ceux liés à la Chine. Cette attribution n'a pas pu être confirmée de façon indépendante. Un précédent assaut contre un site minier de la région, en avril 2026, avait fait neuf morts.</p>
+      <p>Au-delà du drame humain pour les personnes retenues, l'épisode illustre la fragilité croissante des chaînes d'approvisionnement en métaux critiques : le Baloutchistan concentre à la fois des réserves minérales considérables, convoitées par des investisseurs internationaux, et l'un des foyers les plus actifs de contestation séparatiste armée d'Asie du Sud. Chaque incident de ce type pèse sur la volonté des entreprises occidentales de s'engager durablement dans la région, alors même que la demande mondiale de cuivre, matériau clé de la transition énergétique et des technologies numériques, continue de croître.</p>
+    </div>
+    <div class="essentiel">
+      <p class="essentiel-label">L'essentiel</p>
+      <ul>
+        <li>Attaque armée et prise d'otages sur le site minier de Reko Diq, au Baloutchistan pakistanais.</li>
+        <li>Des employés étrangers parmi les otages ; Barrick Mining confirme l'attaque, l'armée pakistanaise intervient.</li>
+        <li>Responsabilité non confirmée officiellement ; la piste de l'Armée de libération du Baloutchistan (BLA) est évoquée.</li>
+        <li>L'incident illustre la vulnérabilité des chaînes d'approvisionnement en métaux critiques face à la contestation séparatiste.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="section" id="s2">
+    <p class="kicker">Géopolitique</p>
+    <h2 class="headline">Marine Le Pen et Giorgia Meloni amorcent un rapprochement inédit à Rome</h2>
+    <p class="chapeau">La présidente du Rassemblement national était à Rome ce dimanche, invitée du festival Atreju organisé par le parti de Giorgia Meloni, pour une première rencontre entre les deux dirigeantes en près d'une décennie. Un signal politique fort à quelques mois de la présidentielle française, mais qui ne gomme pas leurs divergences, notamment sur la Russie.</p>
+    <div class="byline-row"><span>Par la rédaction du Diplomate</span><span>4 min de lecture</span></div>
+    <div class="corps">
+      <p>Marine Le Pen s'est rendue dimanche à Rome pour assister au festival Atreju, organisé par Fratelli d'Italia, le parti de la présidente du Conseil italien Giorgia Meloni, et y rencontrer cette dernière ainsi que le vice-Premier ministre Matteo Salvini. Selon la presse italienne, il s'agirait de la première rencontre entre les deux femmes depuis près de dix ans. Un responsable du Rassemblement national a présenté l'échange comme celui entre « une dirigeante qui a gagné et qui gouverne, et une dirigeante politique qui, nous l'espérons, gagnera et gouvernera », en référence à la présidentielle française de 2027.</p>
+      <p>Marine Le Pen avait pourtant indiqué ne pas vouloir se déplacer à l'étranger pendant la campagne ; son entourage explique ce changement par l'invitation personnelle de Giorgia Meloni. Le Rassemblement national a toutefois tenu à nuancer la portée du rapprochement : un porte-parole du parti a rappelé que Giorgia Meloni « n'est pas notre alliée en Italie » et que l'allié historique du RN demeure Matteo Salvini et la Ligue.</p>
+      <p>La rencontre intervient alors que les deux dirigeantes restent séparées par une ligne de clivage importante : Giorgia Meloni soutient l'Ukraine depuis le début de l'invasion russe, tandis que Marine Le Pen a par le passé exprimé son admiration pour Vladimir Poutine. En 2024 déjà, les deux responsables n'étaient pas parvenues à rapprocher leurs groupes au Parlement européen. Le symbole politique n'en demeure pas moins fort pour l'ensemble de la droite radicale européenne, à l'approche d'échéances électorales majeures en France.</p>
+      <p><em>Position de la France :</em> la rencontre concerne une responsable de l'opposition et non un acte de l'État français ; elle n'engage donc pas la diplomatie officielle de la France. Aucune réaction officielle de l'Élysée ou du Quai d'Orsay à cette rencontre n'a été identifiée à ce stade.</p>
+    </div>
+    <div class="essentiel">
+      <p class="essentiel-label">L'essentiel</p>
+      <ul>
+        <li>Marine Le Pen a rencontré Giorgia Meloni à Rome, une première depuis environ dix ans.</li>
+        <li>Le Rassemblement national relativise la portée de ce rapprochement, rappelant que son allié reste Matteo Salvini.</li>
+        <li>Divergence persistante entre les deux dirigeantes sur le soutien à l'Ukraine face à la Russie.</li>
+        <li>Position de la France : aucune réaction officielle identifiée, la rencontre n'engageant pas l'État.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="section" id="s3">
+    <p class="kicker">Géopolitique</p>
+    <h2 class="headline">Au Venezuela, de nouvelles violences visent l'opposante Maria Corina Machado</h2>
+    <p class="chapeau">Des partisans du pouvoir ont visé le cortège de la lauréate du prix Nobel de la paix, selon la presse, lui jetant des pierres et des projectiles alors qu'elle poursuit son combat pour l'organisation d'élections libres, dans un pays toujours en recomposition depuis le départ forcé de Nicolás Maduro.</p>
+    <div class="byline-row"><span>Par la rédaction du Diplomate</span><span>4 min de lecture</span></div>
+    <div class="corps">
+      <p>Selon des informations de presse, le cortège de Maria Corina Machado a été la cible de partisans du pouvoir qui lui ont jeté des pierres et des projectiles, y compris à l'intérieur d'une église, alors que l'opposante vénézuélienne, lauréate du prix Nobel de la paix 2025, poursuit ses efforts pour obtenir l'organisation d'élections libres dans le pays. Les détails précis de cet épisode restent, à ce stade, fragmentaires et n'ont pas pu être recoupés de façon indépendante par plusieurs sources.</p>
+      <p>Cet épisode s'inscrit dans un contexte vénézuélien toujours bouleversé par l'opération militaire américaine de janvier 2026 qui avait conduit à la capture de Nicolás Maduro et à son départ du pouvoir, laissant le pays dans une forme de vide politique. Maria Corina Machado, qui ne reconnaît pas l'autorité du gouvernement intérimaire actuellement en place, continue de réclamer la tenue d'élections présidentielles libres et la restauration d'institutions démocratiques pleinement légitimes.</p>
+      <p>La figure de l'opposante, popularisée par l'attribution du prix Nobel de la paix et par le soutien affiché de plusieurs chefs d'État occidentaux, reste une cible régulière de violences attribuées à des partisans de l'ancien pouvoir chaviste, qui conserve une influence significative dans certaines strates de l'appareil sécuritaire et social du pays.</p>
+      <p><em>Position de la France :</em> la France avait critiqué, par la voix du ministre de l'Europe et des Affaires étrangères Jean-Noël Barrot, la méthode employée par Washington pour renverser Nicolás Maduro, jugée contraire au principe de non-recours à la force en droit international, tandis qu'Emmanuel Macron avait salué plus directement la fin de la « dictature » de Nicolás Maduro. Le président français avait par ailleurs reçu Maria Corina Machado à l'Élysée et salué son « courage » après l'annonce de son prix Nobel. Aucune réaction officielle française spécifique à cet épisode de violence n'a toutefois été identifiée à ce stade.</p>
+    </div>
+    <div class="essentiel">
+      <p class="essentiel-label">L'essentiel</p>
+      <ul>
+        <li>Le cortège de Maria Corina Machado visé par des jets de pierres et de projectiles, selon la presse.</li>
+        <li>Contexte : vide politique persistant depuis la capture de Nicolás Maduro par les forces américaines en janvier 2026.</li>
+        <li>Machado ne reconnaît pas le gouvernement intérimaire et réclame des élections libres.</li>
+        <li>Position de la France : soutien affiché à Machado par le passé, mais aucune réaction officielle à cet épisode précis.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="section" id="s4">
+    <p class="kicker">Géopolitique</p>
+    <h2 class="headline">Le renseignement britannique alerte sur l'usage de l'intelligence artificielle par la Russie</h2>
+    <p class="chapeau">La cheffe du MI6, Blaise Metreweli, a mis en garde contre une Russie qui chercherait à « intimider, semer la peur et manipuler » les opinions occidentales, dans un monde qu'elle décrit comme situé « entre la paix et la guerre », où l'intelligence artificielle redessine les formes de la confrontation.</p>
+    <div class="byline-row"><span>Par la rédaction du Diplomate</span><span>3 min de lecture</span></div>
+    <div class="corps">
+      <p>Dans une prise de parole publique, la directrice du renseignement extérieur britannique (MI6), Blaise Metreweli, a estimé que le Royaume-Uni et ses alliés évoluent « dans un espace entre la paix et la guerre », où « la ligne de front est partout ». Elle a accusé Moscou de chercher à « intimider, semer la peur et manipuler » les opinions publiques occidentales, et averti que des robots de combat pilotés par intelligence artificielle ainsi que des algorithmes pourraient à l'avenir devenir « aussi puissants que des États ».</p>
+      <p>Ces propos font écho à ceux, plus anciens, de la directrice du renseignement électronique britannique (GCHQ), Anne Keast-Butler, qui avait qualifié l'intelligence artificielle de « force imparable » tout en soulignant l'intensification de « l'activité hybride quotidienne » de la Russie contre l'Occident, une guerre menée le plus souvent juste sous le seuil du conflit armé classique.</p>
+      <p>Ces mises en garde successives des services de renseignement occidentaux traduisent une inquiétude croissante face à l'instrumentalisation de l'intelligence artificielle dans des opérations d'influence et de déstabilisation, à mesure que les outils de génération de contenus et d'analyse automatisée se perfectionnent et se diffusent.</p>
+      <p><em>Position de la France :</em> aucune réaction officielle française à cette déclaration précise du chef du MI6 n'a été identifiée à ce stade.</p>
+    </div>
+    <div class="essentiel">
+      <p class="essentiel-label">L'essentiel</p>
+      <ul>
+        <li>La cheffe du MI6 décrit un monde « entre la paix et la guerre » marqué par la manipulation russe.</li>
+        <li>Avertissement sur la possible montée en puissance d'algorithmes et de robots de combat pilotés par IA.</li>
+        <li>Écho aux mises en garde du GCHQ sur l'intensification de la « guerre hybride » russe.</li>
+        <li>Position de la France : aucune réaction officielle identifiée à ce stade.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="section" id="s5">
+    <p class="kicker">Géopolitique</p>
+    <h2 class="headline">La Gambie aux urnes, test pour une jeune démocratie</h2>
+    <p class="chapeau">Le petit pays d'Afrique de l'Ouest était appelé aux urnes pour une élection présidentielle scrutée de près, le président sortant Adama Barrow, crédité d'avoir restauré les libertés civiques après la dictature de Yahya Jammeh, étant critiqué par ses opposants pour sa candidature à un troisième mandat.</p>
+    <div class="byline-row"><span>Par la rédaction du Diplomate</span><span>2 min de lecture</span></div>
+    <div class="corps">
+      <p>La Gambie se rendait aux urnes pour une élection présidentielle présentée comme un nouveau test pour la démocratie du petit pays d'Afrique de l'Ouest. Le président sortant, Adama Barrow, avait été crédité à son arrivée au pouvoir en 2017 d'avoir restauré des libertés civiques après plus de deux décennies de régime autoritaire sous Yahya Jammeh. Ses opposants estiment toutefois que sa candidature à un troisième mandat traduit une volonté d'enracinement au pouvoir plutôt qu'un attachement aux principes démocratiques qu'il affichait à ses débuts.</p>
+      <p><em>Position de la France :</em> aucune réaction officielle française spécifique à ce scrutin n'a été identifiée à ce stade.</p>
+    </div>
+    <div class="essentiel">
+      <p class="essentiel-label">L'essentiel</p>
+      <ul>
+        <li>La Gambie organise une élection présidentielle scrutée pour l'état de sa jeune démocratie.</li>
+        <li>Le président sortant Adama Barrow, crédité d'avoir restauré les libertés civiques, brigue un troisième mandat.</li>
+        <li>Position de la France : aucune réaction officielle identifiée à ce stade.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="section" id="s6">
+    <p class="kicker">Géoéconomie</p>
+    <h2 class="headline">Singapour multiplie les accords pour sécuriser son approvisionnement énergétique</h2>
+    <p class="chapeau">Cité-État presque entièrement dépendante des importations de combustibles, Singapour cherche à diversifier et sécuriser ses chaînes d'approvisionnement énergétique à mesure que la guerre au Moyen-Orient et le blocage persistant du détroit d'Ormuz font planer une incertitude durable sur les flux mondiaux d'hydrocarbures.</p>
+    <div class="byline-row"><span>Par la rédaction du Diplomate</span><span>3 min de lecture</span></div>
+    <div class="corps">
+      <p>Singapour, dont l'économie et l'approvisionnement électrique dépendent presque entièrement de combustibles importés, multiplie les démarches pour conclure de nouveaux accords de sécurité énergétique. Cette stratégie s'inscrit dans le contexte de la guerre qui oppose depuis plusieurs mois les États-Unis à l'Iran et qui a provoqué un blocage quasi permanent du détroit d'Ormuz, point de passage d'environ un cinquième du pétrole mondial, par lequel transitent une part significative des approvisionnements énergétiques de l'Asie.</p>
+      <p>La démarche de la cité-État illustre une tendance plus large observée chez les grands importateurs d'énergie d'Asie, qui cherchent à réduire leur dépendance à un petit nombre de routes maritimes vulnérables aux tensions géopolitiques, en diversifiant à la fois leurs fournisseurs et leurs itinéraires d'approvisionnement, au prix souvent d'un surcoût logistique significatif.</p>
+    </div>
+    <div class="essentiel">
+      <p class="essentiel-label">L'essentiel</p>
+      <ul>
+        <li>Singapour cherche à sécuriser ses approvisionnements énergétiques face à la guerre Iran-États-Unis.</li>
+        <li>Le blocage persistant du détroit d'Ormuz pèse sur un cinquième environ du commerce pétrolier mondial.</li>
+        <li>Une tendance plus large à la diversification des routes d'approvisionnement énergétique en Asie.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="section" id="s7">
+    <p class="kicker">Géoéconomie</p>
+    <h2 class="headline">Le dollar au plus haut depuis 2025, pendant que les fonds de pension mondiaux se détournent des actifs américains</h2>
+    <p class="chapeau">Le billet vert a enregistré une hausse de près de 10&nbsp;% qui le porte à son plus haut niveau face à un panier de devises depuis mars 2025, tandis que de grands investisseurs institutionnels mondiaux réduisent, dans le même temps, leur exposition aux actifs américains, un paradoxe qui révèle les tensions à l'œuvre dans le système financier international.</p>
+    <div class="byline-row"><span>Par la rédaction du Diplomate</span><span>3 min de lecture</span></div>
+    <div class="corps">
+      <p>Le dollar américain a atteint son niveau le plus élevé depuis mars 2025 face à un panier de devises de référence, porté par ce que des analystes qualifient de « suprématie du rendement » du billet vert, après une hausse de près de 10&nbsp;% sur les derniers mois. Ce rebond intervient alors que plusieurs grands fonds de pension à travers le monde réduisent leur exposition aux actifs américains, orientant une part croissante de leurs investissements vers l'Europe et les marchés émergents.</p>
+      <p>Ce mouvement de rééquilibrage des portefeuilles institutionnels mondiaux est attribué à la fois aux politiques de l'administration Trump, jugées imprévisibles par de nombreux investisseurs internationaux, et aux risques de concentration excessive des marchés financiers américains, dominés par un nombre restreint de grandes valeurs technologiques. Le paradoxe apparent entre un dollar fort et une désaffection relative pour les actifs américains illustre la complexité des arbitrages financiers mondiaux à un moment où la confiance dans la prévisibilité de la politique économique américaine est questionnée par une partie des investisseurs institutionnels, sans que cela ne se traduise, pour l'instant, par un affaiblissement de la monnaie américaine elle-même.</p>
+    </div>
+    <div class="essentiel">
+      <p class="essentiel-label">L'essentiel</p>
+      <ul>
+        <li>Le dollar au plus haut depuis mars 2025 face à un panier de devises, après une hausse de près de 10&nbsp;%.</li>
+        <li>Dans le même temps, les grands fonds de pension mondiaux réduisent leur exposition aux actifs américains.</li>
+        <li>Les politiques de l'administration Trump et la concentration des marchés américains en cause.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="section" id="s8">
+    <p class="kicker">Géoéconomie</p>
+    <h2 class="headline">L'industrie automobile allemande cède du terrain face à la concurrence chinoise</h2>
+    <p class="chapeau">Les salariés de Mercedes-Benz ont accepté un allongement de leur temps de travail pour éviter la fermeture de sites allemands, tandis que la percée des véhicules électriques chinois continue d'affaiblir les syndicats historiques du secteur et que Ford annonce un retrait partiel d'un siècle de production automobile américaine, deux signes supplémentaires des fractures du modèle industriel occidental.</p>
+    <div class="byline-row"><span>Par la rédaction du Diplomate</span><span>4 min de lecture</span></div>
+    <div class="corps">
+      <p>Les salariés de Mercedes-Benz ont accepté un allongement de leur temps de travail afin d'éviter la fermeture de certains sites allemands d'assemblage et de production de composants, alors que le constructeur prévoit d'investir sept milliards d'euros dans ses usines. Cet accord social, obtenu dans un contexte de tensions, illustre la pression exercée sur l'industrie automobile allemande par la concurrence des constructeurs chinois de véhicules électriques, dont la percée commerciale continue d'affaiblir des syndicats historiquement puissants dans le secteur.</p>
+      <p>Aux États-Unis, le constructeur Ford a de son côté annoncé un retrait partiel d'un siècle de production automobile traditionnelle, un recul qui, selon plusieurs analystes, aggrave les fractures déjà visibles du modèle industriel américain face à la transition vers l'électrique et à la concurrence internationale.</p>
+      <p>Ces deux évolutions, en Allemagne et aux États-Unis, illustrent la rapidité avec laquelle la transition vers le véhicule électrique redessine les rapports de force industriels mondiaux, au bénéfice des constructeurs chinois, et les tensions sociales et politiques que ce basculement fait peser sur les bastions industriels traditionnels de l'automobile occidentale.</p>
+    </div>
+    <div class="essentiel">
+      <p class="essentiel-label">L'essentiel</p>
+      <ul>
+        <li>Les salariés de Mercedes-Benz acceptent un temps de travail allongé pour éviter des fermetures de sites en Allemagne.</li>
+        <li>La percée des véhicules électriques chinois continue d'affaiblir les syndicats automobiles allemands.</li>
+        <li>Ford annonce un retrait partiel d'un siècle de production automobile américaine traditionnelle.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="section" id="s9">
+    <p class="kicker">France</p>
+    <h2 class="headline">Campagne présidentielle, Téléthon et record pour Isack Hadjar : l'actualité du week-end</h2>
+    <p class="chapeau">À quelques mois de la présidentielle de 2027, la campagne électorale française s'anime avec la candidature de Raphaël Glucksmann, pendant que le Téléthon célèbre sa 40e édition et que le pilote français Isack Hadjar décroche la première pole position de sa carrière en Formule 1.</p>
+    <div class="byline-row"><span>Par la rédaction du Diplomate</span><span>3 min de lecture</span></div>
+    <div class="corps">
+      <p>La campagne pour l'élection présidentielle de 2027 continue de s'organiser à gauche comme à droite. Raphaël Glucksmann, désigné à l'issue d'une primaire fermée à l'automne comme candidat soutenu par le Parti socialiste et porté par son mouvement Place publique, poursuit la structuration de sa campagne, dans un paysage où la gauche reste divisée entre plusieurs candidatures concurrentes. Le même week-end a vu Marine Le Pen se rendre à Rome pour rencontrer Giorgia Meloni (voir notre rubrique Géopolitique), signe que la campagne présidentielle française prend déjà, plusieurs mois avant le scrutin, une dimension européenne.</p>
+      <p>Le Téléthon, qui fête cette année sa 40e édition, a recueilli 83,8 millions d'euros de promesses de dons, en progression par rapport à l'édition précédente, confirmant la mobilisation continue du public autour de cet événement caritatif consacré à la recherche sur les maladies rares et génétiques.</p>
+      <p>Sur les circuits, le pilote français Isack Hadjar a décroché dimanche la première pole position de sa carrière en Formule 1, lors des qualifications du Grand Prix d'Abou Dabi, dernière manche de la saison. Il s'élancera en tête de la grille de départ du dernier Grand Prix de l'année.</p>
+    </div>
+    <div class="essentiel">
+      <p class="essentiel-label">L'essentiel</p>
+      <ul>
+        <li>Raphaël Glucksmann poursuit la structuration de sa campagne pour la présidentielle de 2027.</li>
+        <li>La campagne présidentielle française prend déjà une dimension européenne, avec le déplacement de Marine Le Pen à Rome.</li>
+        <li>Le Téléthon fête sa 40e édition avec 83,8 millions d'euros de promesses de dons.</li>
+        <li>Isack Hadjar décroche la première pole position de sa carrière en Formule 1 à Abou Dabi.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="section" id="s10">
+    <p class="kicker">Regard du Diplomate</p>
+    <h2 class="headline">La sécurité des ressources, nouvelle grammaire de la souveraineté</h2>
+    <div class="byline-row"><span>L'éditorial du Diplomate</span><span>3 min de lecture</span></div>
+    <div class="corps">
+      <p>Trois informations de cette édition, en apparence sans lien, dessinent pourtant un même fil : l'attaque séparatiste contre le site minier de Reko Diq au Pakistan, la quête de Singapour pour sécuriser ses approvisionnements énergétiques, et le mouvement des fonds de pension mondiaux qui se détournent des actifs américains. Dans les trois cas, ce qui se joue n'est plus seulement une affaire économique mais une question de sécurité nationale au sens le plus classique : qui contrôle les flux de matières premières, d'énergie et de capitaux contrôle, de plus en plus, sa marge de manœuvre diplomatique. La leçon, pour qui lit l'actualité internationale avec des lunettes diplomatiques, est qu'il devient difficile de séparer nettement la géopolitique de la géoéconomie : une mine de cuivre au Baloutchistan, un détroit fermé au Moyen-Orient ou un mouvement de capitaux à Wall Street relèvent désormais du même registre d'analyse que les rapports de force militaires classiques.</p>
+      <p>Cette porosité croissante entre sécurité et économie invite à une forme d'humilité analytique : les grilles de lecture héritées de la guerre froide, qui séparaient nettement les blocs militaires des échanges commerciaux, rendent de moins en moins bien compte d'un monde où une entreprise minière canadienne au Pakistan, une banque centrale asiatique ou un fonds de pension européen deviennent des acteurs à part entière des rapports de force internationaux. Ce n'est, bien sûr, qu'un point de vue éditorial parmi d'autres — mais c'est une des leçons que le Diplomate retient, jour après jour, de l'actualité qu'il met en forme pour ses lecteurs.</p>
+    </div>
+    <div class="essentiel">
+      <p class="essentiel-label">L'essentiel</p>
+      <ul>
+        <li>Reko Diq, Singapour et les fonds de pension mondiaux illustrent la fusion croissante entre géopolitique et géoéconomie.</li>
+        <li>La sécurité des ressources devient un enjeu de souveraineté à part entière.</li>
+        <li>Un point de vue éditorial, non un constat établi, sur une tendance de fond du système international.</li>
+      </ul>
+    </div>
+  </article>
+
+  <footer>Le Diplomate — édition générée automatiquement — 6 décembre 2026</footer>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var btn = document.getElementById('listenBtn');
+  var label = document.getElementById('listenLabel');
+  var synth = window.speechSynthesis;
+  var utter = null;
+
+  function collectText(){
+    var parts = [];
+    document.querySelectorAll('.section').forEach(function(sec){
+      var kicker = sec.querySelector('.kicker');
+      var h = sec.querySelector('.headline');
+      var chap = sec.querySelector('.chapeau');
+      var paras = sec.querySelectorAll('.corps p');
+      var ess = sec.querySelectorAll('.essentiel li');
+      if(kicker) parts.push(kicker.textContent + '.');
+      if(h) parts.push(h.textContent + '.');
+      if(chap) parts.push(chap.textContent);
+      paras.forEach(function(p){ parts.push(p.textContent); });
+      if(ess.length){
+        parts.push("L'essentiel :");
+        ess.forEach(function(li){ parts.push(li.textContent); });
+      }
+    });
+    return parts.join(' ... ');
+  }
+
+  function stop(){
+    if(synth) synth.cancel();
+    utter = null;
+    btn.dataset.playing = "false";
+    btn.setAttribute('aria-pressed','false');
+    label.textContent = "🔊 Écouter";
+  }
+
+  function play(){
+    if(!synth){
+      label.textContent = "Indisponible";
+      return;
+    }
+    synth.cancel();
+    var text = collectText();
+    utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'fr-FR';
+    utter.rate = 0.98;
+    utter.onend = stop;
+    utter.onerror = stop;
+    synth.speak(utter);
+    btn.dataset.playing = "true";
+    btn.setAttribute('aria-pressed','true');
+    label.textContent = "⏸ Arrêter";
+  }
+
+  btn.addEventListener('click', function(){
+    if(btn.dataset.playing === "true"){
+      stop();
+    } else {
+      play();
+    }
+  });
+
+  window.addEventListener('beforeunload', function(){ if(synth) synth.cancel(); });
+})();
+</script>
