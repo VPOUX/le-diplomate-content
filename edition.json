@@ -1,172 +1,189 @@
 {
-  "date": "2026-12-05",
-  "numero": 59,
-  "heureGeneration": "07:36",
+  "date": "2026-12-06",
+  "numero": 60,
+  "heureGeneration": "07:55",
   "sections": [
     {
       "ordre": 1,
       "rubrique": "UNE",
-      "titre": "Un F-16 américain abattu près du détroit d'Ormuz, le pilote secouru",
-      "chapeau": "Un chasseur F-16 de l'US Air Force s'est abîmé vendredi près du détroit d'Ormuz. Le pilote a été récupéré sain et sauf, mais la cause de l'incident reste disputée entre Washington et Téhéran, dans un contexte de guerre ouverte entre les deux pays depuis mars 2026.",
-      "dureeLectureMin": 4,
+      "titre": "Au Pakistan, des séparatistes prennent en otage des employés du site minier géant de Reko Diq",
+      "chapeau": "Des hommes armés ont attaqué un campement du projet cuivre-or de Reko Diq, au Baloutchistan, et pris en otage plusieurs employés, dont des ressortissants étrangers. L'armée pakistanaise a lancé une opération pour les libérer, dans une province où la contestation séparatiste s'attaque de plus en plus directement aux intérêts miniers étrangers.",
+      "dureeLectureMin": 5,
       "corpsArticle": [
-        "Un avion de combat F-16 de l'armée de l'air américaine a été perdu vendredi près du détroit d'Ormuz, l'un des points de passage maritime les plus stratégiques au monde pour le transport du pétrole. Le pilote a pu s'éjecter et a été récupéré par un véhicule de surface sans pilote de la marine américaine au large des côtes d'Oman, avant d'être transféré à une équipe de recherche et sauvetage de l'armée de l'air. Donald Trump a confirmé l'incident, affirmant que le pilote se trouvait \"en excellente forme\".",
-        "La cause de la perte de l'appareil demeure incertaine. Selon des informations de presse américaines, le Pentagone considère comme probable un tir iranien, tandis que d'autres responsables affirment que l'enquête sur les circonstances exactes est toujours en cours. Donald Trump lui-même a reconnu que \"personne ne sait exactement ce qui est arrivé à l'appareil\".",
-        "Cet incident survient dans le prolongement du conflit ouvert entre les États-Unis et l'Iran depuis mars 2026, marqué par des frappes américano-israéliennes contre des installations iraniennes puis par une période de blocage du détroit d'Ormuz par Téhéran. Un premier appareil américain, un F-15E, avait déjà été abattu en avril dernier au-dessus du territoire iranien, son équipage ayant également été récupéré après plusieurs jours de recherches.",
-        "Le détroit d'Ormuz concentre environ un cinquième du trafic pétrolier mondial. Toute nouvelle perte d'appareil dans cette zone ravive les craintes d'une escalade susceptible de perturber durablement l'approvisionnement énergétique mondial, à un moment où les marchés surveillent de près chaque signal en provenance du Golfe."
+        "Des hommes armés ont attaqué vendredi un campement du projet minier de Reko Diq, dans la province pakistanaise du Baloutchistan, et pris en otage plusieurs personnes, dont des ressortissants étrangers, selon les autorités provinciales et l'agence Reuters. Le ministre en chef du Baloutchistan, Sarfraz Bugti, a confirmé la prise d'otages ; l'entreprise canadienne Barrick Mining, qui détient une participation majoritaire dans le projet, a confirmé l'attaque et indiqué travailler en lien étroit avec les autorités locales pour obtenir la libération des personnes retenues. Les forces de sécurité pakistanaises ont engagé une opération militaire sur place.",
+        "Reko Diq est l'un des plus importants gisements de cuivre et d'or non encore pleinement exploités au monde. Le projet, longtemps retardé par des différends juridiques et des tensions sécuritaires, avait déjà vu Barrick repousser une partie de son calendrier de développement vers le milieu de l'année 2027 en raison de la dégradation des conditions de sécurité dans la province.",
+        "La responsabilité de l'attaque n'est pas établie de façon certaine. Des responsables pakistanais ont évoqué la piste de l'Armée de libération du Baloutchistan (BLA), mouvement séparatiste qui multiplie depuis plusieurs années les attaques contre les intérêts économiques étrangers dans la province, notamment ceux liés à la Chine. Cette attribution n'a pas pu être confirmée de façon indépendante. Un précédent assaut contre un site minier de la région, en avril 2026, avait fait neuf morts.",
+        "Au-delà du drame humain pour les personnes retenues, l'épisode illustre la fragilité croissante des chaînes d'approvisionnement en métaux critiques : le Baloutchistan concentre à la fois des réserves minérales considérables, convoitées par des investisseurs internationaux, et l'un des foyers les plus actifs de contestation séparatiste armée d'Asie du Sud. Chaque incident de ce type pèse sur la volonté des entreprises occidentales de s'engager durablement dans la région, alors même que la demande mondiale de cuivre, matériau clé de la transition énergétique et des technologies numériques, continue de croître."
       ],
       "essentiel": [
-        "Un F-16 américain perdu près du détroit d'Ormuz, pilote récupéré vivant",
-        "Cause de l'incident disputée : tir iranien jugé probable par le Pentagone, enquête toujours en cours selon d'autres sources",
-        "Deuxième appareil américain perdu dans la zone depuis le début du conflit avec l'Iran en mars 2026",
-        "Le détroit d'Ormuz reste un point de passage critique pour environ un cinquième du pétrole mondial"
+        "Attaque armée et prise d'otages sur le site minier de Reko Diq, au Baloutchistan pakistanais",
+        "Des employés étrangers parmi les otages ; Barrick Mining confirme l'attaque, l'armée pakistanaise intervient",
+        "Responsabilité non confirmée officiellement ; la piste de l'Armée de libération du Baloutchistan (BLA) est évoquée",
+        "L'incident illustre la vulnérabilité des chaînes d'approvisionnement en métaux critiques face à la contestation séparatiste"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 2,
       "rubrique": "GEOPOLITIQUE",
-      "titre": "Une fausse transcription Macron-Burnham embrase les relations avec Moscou",
-      "chapeau": "La Russie a convoqué les ambassadeurs britannique et français après la diffusion d'un faux compte rendu d'un appel entre Emmanuel Macron et le Premier ministre britannique Andy Burnham. Paris et Londres dénoncent une manipulation grossière.",
-      "dureeLectureMin": 3,
+      "titre": "Marine Le Pen et Giorgia Meloni amorcent un rapprochement inédit à Rome",
+      "chapeau": "La présidente du Rassemblement national était à Rome ce dimanche, invitée du festival Atreju organisé par le parti de Giorgia Meloni, pour une première rencontre entre les deux dirigeantes en près d'une décennie. Un signal politique fort à quelques mois de la présidentielle française, mais qui ne gomme pas leurs divergences, notamment sur la Russie.",
+      "dureeLectureMin": 4,
       "corpsArticle": [
-        "Le ministère russe des Affaires étrangères a convoqué cette semaine les ambassadeurs britannique et français à Moscou au sujet d'une prétendue transcription d'un appel téléphonique entre Emmanuel Macron et le Premier ministre britannique Andy Burnham. Le document, qui circule depuis le 30 novembre, prétend montrer les deux dirigeants évoquant un prolongement de la guerre en Ukraine \"au moins jusqu'en 2029\" et exprimant l'espoir que la Russie perde la Crimée et l'exclave de Kaliningrad.",
-        "Le texte, truffé de fautes grammaticales et d'abord publié en japonais sur une plateforme de blog avant d'être repris sur Medium puis par des canaux Telegram proches du Kremlin, est qualifié de \"faux grossier\" par Paris et Londres. Le porte-parole du Kremlin, Dmitri Peskov, a pourtant affirmé que Moscou ne doutait \"pas de l'authenticité\" du document.",
-        "Position de la France : l'ambassadeur de France à Moscou, Nicolas de Rivière, a qualifié la transcription de fausse. Le ministre français de l'Europe et des Affaires étrangères, Jean-Noël Barrot, a jugé que cet épisode visait à détourner l'attention des difficultés russes en Ukraine. La France a, de son côté, convoqué le chargé d'affaires russe à Paris — fonction qui fait suite à l'absence d'ambassadeur russe actuellement en poste en France."
+        "Marine Le Pen s'est rendue dimanche à Rome pour assister au festival Atreju, organisé par Fratelli d'Italia, le parti de la présidente du Conseil italien Giorgia Meloni, et y rencontrer cette dernière ainsi que le vice-Premier ministre Matteo Salvini. Selon la presse italienne, il s'agirait de la première rencontre entre les deux femmes depuis près de dix ans. Un responsable du Rassemblement national a présenté l'échange comme celui entre « une dirigeante qui a gagné et qui gouverne, et une dirigeante politique qui, nous l'espérons, gagnera et gouvernera », en référence à la présidentielle française de 2027.",
+        "Marine Le Pen avait pourtant indiqué ne pas vouloir se déplacer à l'étranger pendant la campagne ; son entourage explique ce changement par l'invitation personnelle de Giorgia Meloni. Le Rassemblement national a toutefois tenu à nuancer la portée du rapprochement : un porte-parole du parti a rappelé que Giorgia Meloni « n'est pas notre alliée en Italie » et que l'allié historique du RN demeure Matteo Salvini et la Ligue.",
+        "La rencontre intervient alors que les deux dirigeantes restent séparées par une ligne de clivage importante : Giorgia Meloni soutient l'Ukraine depuis le début de l'invasion russe, tandis que Marine Le Pen a par le passé exprimé son admiration pour Vladimir Poutine. En 2024 déjà, les deux responsables n'étaient pas parvenues à rapprocher leurs groupes au Parlement européen. Le symbole politique n'en demeure pas moins fort pour l'ensemble de la droite radicale européenne, à l'approche d'échéances électorales majeures en France.",
+        "Position de la France : la rencontre concerne une responsable de l'opposition et non un acte de l'État français ; elle n'engage donc pas la diplomatie officielle de la France. Aucune réaction officielle de l'Élysée ou du Quai d'Orsay à cette rencontre n'a été identifiée à ce stade."
       ],
       "essentiel": [
-        "Moscou convoque les ambassadeurs britannique et français pour un faux compte rendu d'appel Macron-Burnham",
-        "Le document, diffusé via des canaux pro-Kremlin, est dénoncé comme une fabrication par Paris et Londres",
-        "Position de la France : transcription qualifiée de fausse, convocation du chargé d'affaires russe à Paris"
+        "Marine Le Pen a rencontré Giorgia Meloni à Rome, une première depuis environ dix ans",
+        "Le Rassemblement national relativise la portée de ce rapprochement, rappelant que son allié reste Matteo Salvini",
+        "Divergence persistante entre les deux dirigeantes sur le soutien à l'Ukraine face à la Russie",
+        "Position de la France : aucune réaction officielle identifiée, la rencontre n'engageant pas l'État"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 3,
       "rubrique": "GEOPOLITIQUE",
-      "titre": "Explosion meurtrière dans un centre nucléaire militaire russe",
-      "dureeLectureMin": 2,
+      "titre": "Au Venezuela, de nouvelles violences visent l'opposante Maria Corina Machado",
+      "chapeau": "Des partisans du pouvoir ont visé le cortège de la lauréate du prix Nobel de la paix, selon la presse, lui jetant des pierres et des projectiles alors qu'elle poursuit son combat pour l'organisation d'élections libres, dans un pays toujours en recomposition depuis le départ forcé de Nicolás Maduro.",
+      "dureeLectureMin": 4,
       "corpsArticle": [
-        "Une explosion survenue dans un centre de recherche nucléaire militaire russe de l'époque soviétique a fait cinq morts cette semaine. Selon les autorités russes, l'incident serait dû à la détonation d'un propergol et n'aurait pas affecté de matières fissiles. L'épisode rappelle l'explosion de 2019 survenue sur un site de lancement du nord de la Russie, qui avait également coûté la vie à cinq employés de l'agence nucléaire russe Rosatom lors d'un essai lié à un projet d'arme à propulsion nucléaire.",
-        "Position de la France : aucune réaction officielle française n'est identifiable à ce stade sur cet incident précis."
+        "Selon des informations de presse, le cortège de Maria Corina Machado a été la cible de partisans du pouvoir qui lui ont jeté des pierres et des projectiles, y compris à l'intérieur d'une église, alors que l'opposante vénézuélienne, lauréate du prix Nobel de la paix 2025, poursuit ses efforts pour obtenir l'organisation d'élections libres dans le pays. Les détails précis de cet épisode restent, à ce stade, fragmentaires et n'ont pas pu être recoupés de façon indépendante par plusieurs sources.",
+        "Cet épisode s'inscrit dans un contexte vénézuélien toujours bouleversé par l'opération militaire américaine de janvier 2026 qui avait conduit à la capture de Nicolás Maduro et à son départ du pouvoir, laissant le pays dans une forme de vide politique. Maria Corina Machado, qui ne reconnaît pas l'autorité du gouvernement intérimaire actuellement en place, continue de réclamer la tenue d'élections présidentielles libres et la restauration d'institutions démocratiques pleinement légitimes.",
+        "La figure de l'opposante, popularisée par l'attribution du prix Nobel de la paix et par le soutien affiché de plusieurs chefs d'État occidentaux, reste une cible régulière de violences attribuées à des partisans de l'ancien pouvoir chaviste, qui conserve une influence significative dans certaines strates de l'appareil sécuritaire et social du pays.",
+        "Position de la France : la France avait critiqué, par la voix du ministre de l'Europe et des Affaires étrangères Jean-Noël Barrot, la méthode employée par Washington pour renverser Nicolás Maduro, jugée contraire au principe de non-recours à la force en droit international, tandis qu'Emmanuel Macron avait salué plus directement la fin de la « dictature » de Nicolás Maduro. Le président français avait par ailleurs reçu Maria Corina Machado à l'Élysée et salué son « courage » après l'annonce de son prix Nobel. Aucune réaction officielle française spécifique à cet épisode de violence n'a toutefois été identifiée à ce stade."
       ],
       "essentiel": [
-        "Cinq morts dans l'explosion d'un centre nucléaire militaire russe hérité de l'ère soviétique",
-        "Les autorités russes évoquent un propergol, sans matière fissile affectée",
-        "Position de la France : aucune réaction officielle française identifiée à ce stade"
+        "Le cortège de Maria Corina Machado visé par des jets de pierres et de projectiles, selon la presse",
+        "Contexte : vide politique persistant depuis la capture de Nicolás Maduro par les forces américaines en janvier 2026",
+        "Machado ne reconnaît pas le gouvernement intérimaire et réclame des élections libres",
+        "Position de la France : soutien affiché à Machado par le passé, mais aucune réaction officielle à cet épisode précis"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 4,
       "rubrique": "GEOPOLITIQUE",
-      "titre": "Liban : les partisans du Hezbollah protestent contre le désarmement",
-      "dureeLectureMin": 2,
+      "titre": "Le renseignement britannique alerte sur l'usage de l'intelligence artificielle par la Russie",
+      "chapeau": "La cheffe du MI6, Blaise Metreweli, a mis en garde contre une Russie qui chercherait à « intimider, semer la peur et manipuler » les opinions occidentales, dans un monde qu'elle décrit comme situé « entre la paix et la guerre », où l'intelligence artificielle redessine les formes de la confrontation.",
+      "dureeLectureMin": 3,
       "corpsArticle": [
-        "De nouvelles manifestations de partisans du Hezbollah ont eu lieu à Beyrouth après que le gouvernement libanais a renvoyé devant le Conseil judiciaire un dossier lié à des explosifs saisis appartenant au mouvement chiite, une première dans ce contentieux. Des routes ont été bloquées et des pneus brûlés dans la banlieue sud de la capitale, à majorité chiite, dans un climat de tension croissante autour du calendrier de désarmement du Hezbollah prévu par un cadre appuyé par Washington signé en juin.",
-        "Le mouvement conditionne tout désarmement à un retrait complet des forces israéliennes du territoire libanais et à l'arrêt des frappes israéliennes, tandis que l'armée libanaise affirme avoir déjà repris le contrôle de centaines de sites et dépôts d'armes liés au Hezbollah.",
-        "Position de la France : aucune réaction officielle française spécifique à cet épisode n'a pu être identifiée à ce stade ; Paris reste traditionnellement engagé dans les efforts de stabilisation au Liban."
+        "Dans une prise de parole publique, la directrice du renseignement extérieur britannique (MI6), Blaise Metreweli, a estimé que le Royaume-Uni et ses alliés évoluent « dans un espace entre la paix et la guerre », où « la ligne de front est partout ». Elle a accusé Moscou de chercher à « intimider, semer la peur et manipuler » les opinions publiques occidentales, et averti que des robots de combat pilotés par intelligence artificielle ainsi que des algorithmes pourraient à l'avenir devenir « aussi puissants que des États ».",
+        "Ces propos font écho à ceux, plus anciens, de la directrice du renseignement électronique britannique (GCHQ), Anne Keast-Butler, qui avait qualifié l'intelligence artificielle de « force imparable » tout en soulignant l'intensification de « l'activité hybride quotidienne » de la Russie contre l'Occident, une guerre menée le plus souvent juste sous le seuil du conflit armé classique.",
+        "Ces mises en garde successives des services de renseignement occidentaux traduisent une inquiétude croissante face à l'instrumentalisation de l'intelligence artificielle dans des opérations d'influence et de déstabilisation, à mesure que les outils de génération de contenus et d'analyse automatisée se perfectionnent et se diffusent.",
+        "Position de la France : aucune réaction officielle française à cette déclaration précise du chef du MI6 n'a été identifiée à ce stade."
       ],
       "essentiel": [
-        "Nouvelles manifestations pro-Hezbollah à Beyrouth après le renvoi d'un dossier d'explosifs devant la justice",
-        "Le désarmement du Hezbollah reste conditionné, pour le mouvement, à un retrait israélien complet",
-        "Position de la France : aucune réaction officielle spécifique identifiée à ce stade"
+        "La cheffe du MI6 décrit un monde « entre la paix et la guerre » marqué par la manipulation russe",
+        "Avertissement sur la possible montée en puissance d'algorithmes et de robots de combat pilotés par IA",
+        "Echo aux mises en garde du GCHQ sur l'intensification de la « guerre hybride » russe",
+        "Position de la France : aucune réaction officielle identifiée à ce stade"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 5,
-      "rubrique": "GEOECONOMIE",
-      "titre": "Taxe carbone mondiale sur le transport maritime : nouvelles négociations dans l'impasse",
-      "chapeau": "Les discussions à l'Organisation maritime internationale sur une taxe carbone mondiale pour le fret maritime se sont à nouveau achevées sans accord, Washington maintenant la pression sur les États favorables au projet.",
-      "dureeLectureMin": 3,
+      "rubrique": "GEOPOLITIQUE",
+      "titre": "La Gambie aux urnes, test pour une jeune démocratie",
+      "chapeau": "Le petit pays d'Afrique de l'Ouest était appelé aux urnes pour une élection présidentielle scrutée de près, le président sortant Adama Barrow, crédité d'avoir restauré les libertés civiques après la dictature de Yahya Jammeh, étant critiqué par ses opposants pour sa candidature à un troisième mandat.",
+      "dureeLectureMin": 2,
       "corpsArticle": [
-        "Les négociations menées sous l'égide de l'Organisation maritime internationale (OMI) sur un mécanisme mondial de tarification du carbone pour le transport maritime se sont à nouveau conclues sans résolution. Washington, qui s'était déjà retiré des discussions en 2025 en menaçant de sanctions les pays soutenant le projet — restrictions de visas, surtaxes portuaires, voire interdiction d'escale pour certains navires —, continue de peser sur l'issue des pourparlers.",
-        "Le projet est porté par l'Union européenne, le Brésil et plusieurs petits États insulaires comme Vanuatu, particulièrement exposés au changement climatique, face à l'opposition de pays producteurs d'hydrocarbures dont les États-Unis et l'Arabie saoudite. Le blocage prolongé illustre la difficulté à faire émerger une règle multilatérale sur le climat dès lors qu'elle touche à des intérêts économiques stratégiques comme le fret maritime, qui assure environ 90 % du commerce mondial de marchandises."
+        "La Gambie se rendait aux urnes pour une élection présidentielle présentée comme un nouveau test pour la démocratie du petit pays d'Afrique de l'Ouest. Le président sortant, Adama Barrow, avait été crédité à son arrivée au pouvoir en 2017 d'avoir restauré des libertés civiques après plus de deux décennies de régime autoritaire sous Yahya Jammeh. Ses opposants estiment toutefois que sa candidature à un troisième mandat traduit une volonté d'enracinement au pouvoir plutôt qu'un attachement aux principes démocratiques qu'il affichait à ses débuts.",
+        "Position de la France : aucune réaction officielle française spécifique à ce scrutin n'a été identifiée à ce stade."
       ],
       "essentiel": [
-        "Nouvel échec des négociations à l'OMI sur une taxe carbone mondiale pour le transport maritime",
-        "Les États-Unis maintiennent leurs menaces de rétorsion contre les pays soutenant le projet",
-        "UE, Brésil et petits États insulaires en faveur ; États-Unis et Arabie saoudite en opposition"
+        "La Gambie organise une élection présidentielle scrutée pour l'état de sa jeune démocratie",
+        "Le président sortant Adama Barrow, crédité d'avoir restauré les libertés civiques, brigue un troisième mandat",
+        "Position de la France : aucune réaction officielle identifiée à ce stade"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 6,
       "rubrique": "GEOECONOMIE",
-      "titre": "Puces, IA et sécurité : Washington resserre l'étau sur Nvidia et les géants de l'IA",
+      "titre": "Singapour multiplie les accords pour sécuriser son approvisionnement énergétique",
+      "chapeau": "Cité-État presque entièrement dépendante des importations de combustibles, Singapour cherche à diversifier et sécuriser ses chaînes d'approvisionnement énergétique à mesure que la guerre au Moyen-Orient et le blocage persistant du détroit d'Ormuz font planer une incertitude durable sur les flux mondiaux d'hydrocarbures.",
       "dureeLectureMin": 3,
       "corpsArticle": [
-        "Le patron de Nvidia, Jensen Huang, a été entendu à huis clos début décembre par les commissions des Affaires étrangères et sur la Chine de la Chambre des représentants, sur la question sensible des ventes de puces d'intelligence artificielle à la Chine. Il a défendu l'idée qu'une vente encadrée de puces à la Chine, plutôt qu'un embargo total, servirait mieux les intérêts américains en consolidant la domination de Nvidia sur l'infrastructure mondiale de l'IA. Parallèlement, l'entreprise a annoncé avoir identifié des \"faiblesses significatives\" dans ses contrôles de reporting financier, retardant la publication de son rapport trimestriel, alors qu'une enquête de son conseil d'administration sur son directeur général s'élargit.",
-        "Ce climat de tension s'inscrit dans un contexte plus large de course technologique sino-américaine : des évaluations de sécurité ont révélé que les systèmes d'Anthropic et d'OpenAI restaient vulnérables face à des cyberattaques sophistiquées attribuées à des acteurs étatiques chinois, visant notamment le vol des poids de modèles d'intelligence artificielle. Cette fragilité nourrit le débat à Washington sur l'équilibre entre ouverture commerciale et protection d'une technologie désormais considérée comme un actif stratégique national."
+        "Singapour, dont l'économie et l'approvisionnement électrique dépendent presque entièrement de combustibles importés, multiplie les démarches pour conclure de nouveaux accords de sécurité énergétique. Cette stratégie s'inscrit dans le contexte de la guerre qui oppose depuis plusieurs mois les États-Unis à l'Iran et qui a provoqué un blocage quasi permanent du détroit d'Ormuz, point de passage d'environ un cinquième du pétrole mondial, par lequel transitent une part significative des approvisionnements énergétiques de l'Asie.",
+        "La démarche de la cité-État illustre une tendance plus large observée chez les grands importateurs d'énergie d'Asie, qui cherchent à réduire leur dépendance à un petit nombre de routes maritimes vulnérables aux tensions géopolitiques, en diversifiant à la fois leurs fournisseurs et leurs itinéraires d'approvisionnement, au prix souvent d'un surcoût logistique significatif."
       ],
       "essentiel": [
-        "Jensen Huang auditionné à huis clos au Congrès sur les ventes de puces IA à la Chine",
-        "Nvidia retarde son rapport trimestriel après la découverte de faiblesses dans ses contrôles financiers",
-        "Anthropic et OpenAI jugés vulnérables à des cyberattaques d'État chinoises visant leurs modèles"
+        "Singapour cherche à sécuriser ses approvisionnements énergétiques face à la guerre Iran-États-Unis",
+        "Le blocage persistant du détroit d'Ormuz pèse sur un cinquième environ du commerce pétrolier mondial",
+        "Une tendance plus large à la diversification des routes d'approvisionnement énergétique en Asie"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 7,
       "rubrique": "GEOECONOMIE",
-      "titre": "Golfe : la facture de l'assurance s'envole avec le risque géopolitique",
-      "dureeLectureMin": 2,
+      "titre": "Le dollar atteint ses plus hauts niveaux depuis 2025, pendant que les fonds de pension mondiaux se détournent des actifs américains",
+      "chapeau": "Le billet vert a enregistré une hausse de près de 10 % qui le porte à son plus haut niveau face à un panier de devises depuis mars 2025, tandis que de grands investisseurs institutionnels mondiaux réduisent, dans le même temps, leur exposition aux actifs américains, un paradoxe qui révèle les tensions à l'œuvre dans le système financier international.",
+      "dureeLectureMin": 3,
       "corpsArticle": [
-        "Les tensions persistantes dans le Golfe pèsent désormais directement sur le coût du capital et des infrastructures dans la région. Les primes d'assurance explosent, les factures de réparation liées aux dommages de conflit étant désormais estimées à plus de 200 milliards de dollars pour l'ensemble des pays du Golfe. Signe de cette nouvelle donne, Google a souscrit une couverture spécifique contre le risque de violence politique pour ses centres de données implantés en Arabie saoudite, illustrant la manière dont les investisseurs technologiques internalisent désormais le risque géopolitique régional dans leurs décisions d'implantation."
+        "Le dollar américain a atteint son niveau le plus élevé depuis mars 2025 face à un panier de devises de référence, porté par ce que des analystes qualifient de « suprématie du rendement » du billet vert, après une hausse de près de 10 % sur les derniers mois. Ce rebond intervient alors que plusieurs grands fonds de pension à travers le monde réduisent leur exposition aux actifs américains, orientant une part croissante de leurs investissements vers l'Europe et les marchés émergents.",
+        "Ce mouvement de rééquilibrage des portefeuilles institutionnels mondiaux est attribué à la fois aux politiques de l'administration Trump, jugées imprévisibles par de nombreux investisseurs internationaux, et aux risques de concentration excessive des marchés financiers américains, dominés par un nombre restreint de grandes valeurs technologiques. Le paradoxe apparent entre un dollar fort et une désaffection relative pour les actifs américains illustre la complexité des arbitrages financiers mondiaux à un moment où la confiance dans la prévisibilité de la politique économique américaine est questionnée par une partie des investisseurs institutionnels, sans que cela ne se traduise, pour l'instant, par un affaiblissement de la monnaie américaine elle-même."
       ],
       "essentiel": [
-        "Explosion des primes d'assurance dans le Golfe, factures de réparation estimées à plus de 200 milliards de dollars",
-        "Google souscrit une assurance contre le risque de violence politique pour ses centres de données en Arabie saoudite"
+        "Le dollar au plus haut depuis mars 2025 face à un panier de devises, après une hausse de près de 10 %",
+        "Dans le même temps, les grands fonds de pension mondiaux réduisent leur exposition aux actifs américains",
+        "Les politiques de l'administration Trump et la concentration des marchés américains en cause"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 8,
-      "rubrique": "FRANCE",
-      "titre": "Nicolas Sarkozy reconnu coupable en appel dans l'affaire du financement libyen",
-      "chapeau": "La cour d'appel de Paris a condamné l'ancien président à cinq ans de prison ferme pour association de malfaiteurs, tout en le relaxant des accusations de corruption passive et de financement illégal de campagne.",
-      "dureeLectureMin": 3,
+      "rubrique": "GEOECONOMIE",
+      "titre": "L'industrie automobile allemande cède du terrain face à la concurrence chinoise",
+      "chapeau": "Les salariés de Mercedes-Benz ont accepté un allongement de leur temps de travail pour éviter la fermeture de sites allemands, tandis que la perçée des véhicules électriques chinois continue d'affaiblir les syndicats historiques du secteur et que Ford annonce un retrait partiel d'un siècle de production automobile américaine, deux signes supplémentaires des fractures du modèle industriel occidental.",
+      "dureeLectureMin": 4,
       "corpsArticle": [
-        "La cour d'appel de Paris a condamné le 30 novembre Nicolas Sarkozy à cinq ans de prison ferme, 100 000 euros d'amende et cinq ans d'inéligibilité, le reconnaissant coupable d'association de malfaiteurs dans le dossier du financement libyen présumé de sa campagne présidentielle de 2007. La cour l'a en revanche relaxé des chefs de corruption passive et de financement illégal de campagne électorale. Contrairement au jugement de première instance, la décision ne s'accompagne pas d'une exécution provisoire de la peine : l'ancien président n'a pas été renvoyé immédiatement en détention.",
-        "Deux de ses anciens ministres, Claude Guéant et Brice Hortefeux, ont également été reconnus coupables d'association de malfaiteurs, tandis qu'Éric Woerth a été condamné à six mois de prison avec sursis. Nicolas Sarkozy a réaffirmé son innocence à la sortie de l'audience et devrait se pourvoir en cassation. Un autre volet du dossier libyen doit encore être jugé séparément à la fin de l'année 2027.",
-        "Ce verdict ravive un débat politique déjà vif en France sur l'indépendance de la justice et son traitement des anciens chefs d'État, une partie de la droite dénonçant un acharnement judiciaire tandis que d'autres y voient la confirmation de l'égalité devant la loi."
+        "Les salariés de Mercedes-Benz ont accepté un allongement de leur temps de travail afin d'éviter la fermeture de certains sites allemands d'assemblage et de production de composants, alors que le constructeur prévoit d'investir sept milliards d'euros dans ses usines. Cet accord social, obtenu dans un contexte de tensions, illustre la pression exercée sur l'industrie automobile allemande par la concurrence des constructeurs chinois de véhicules électriques, dont la perçée commerciale continue d'affaiblir des syndicats historiquement puissants dans le secteur.",
+        "Aux États-Unis, le constructeur Ford a de son côté annoncé un retrait partiel d'un siècle de production automobile traditionnelle, un recul qui, selon plusieurs analystes, aggrave les fractures déjà visibles du modèle industriel américain face à la transition vers l'électrique et à la concurrence internationale.",
+        "Ces deux évolutions, en Allemagne et aux États-Unis, illustrent la rapidité avec laquelle la transition vers le véhicule électrique redessine les rapports de force industriels mondiaux, au bénéfice des constructeurs chinois, et les tensions sociales et politiques que ce basculement fait peser sur les bastions industriels traditionnels de l'automobile occidentale."
       ],
       "essentiel": [
-        "Nicolas Sarkozy condamné en appel à cinq ans de prison pour association de malfaiteurs",
-        "Relaxe sur les chefs de corruption passive et de financement illégal de campagne",
-        "Guéant et Hortefeux également condamnés ; Woerth condamné à du sursis",
-        "Pas de renvoi immédiat en détention ; pourvoi en cassation attendu"
+        "Les salariés de Mercedes-Benz acceptent un temps de travail allongé pour éviter des fermetures de sites en Allemagne",
+        "La perçée des véhicules électriques chinois continue d'affaiblir les syndicats automobiles allemands",
+        "Ford annonce un retrait partiel d'un siècle de production automobile américaine traditionnelle"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 9,
       "rubrique": "FRANCE",
-      "titre": "Budget et pouvoir d'achat : la mobilisation sociale continue",
-      "dureeLectureMin": 2,
+      "titre": "Campagne présidentielle, Téléthon et record pour Isack Hadjar : l'actualité du week-end",
+      "chapeau": "À quelques mois de la présidentielle de 2027, la campagne électorale française s'anime avec la candidature de Raphaël Glucksmann, pendant que le Téléthon célèbre sa 40e édition et que le pilote français Isack Hadjar décroche la première pole position de sa carrière en Formule 1.",
+      "dureeLectureMin": 3,
       "corpsArticle": [
-        "La mobilisation sociale engagée début décembre autour du projet de budget 2027 et du pouvoir d'achat se poursuit. Après la journée de grève du 1er décembre, qui a rassemblé des cortèges dans plus de 150 villes à l'appel de syndicats du public comme du privé, le gouvernement doit recevoir à nouveau les organisations syndicales le 11 décembre. Plusieurs mouvements sectoriels se prolongent en parallèle, notamment chez les agents d'EDF, d'Enedis et de RTE, ainsi que dans le secteur ferroviaire. Les élections professionnelles dans la fonction publique se déroulent par ailleurs du 3 au 10 décembre."
+        "La campagne pour l'élection présidentielle de 2027 continue de s'organiser à gauche comme à droite. Raphaël Glucksmann, désigné à l'issue d'une primaire fermée à l'automne comme candidat soutenu par le Parti socialiste et porté par son mouvement Place publique, poursuit la structuration de sa campagne, dans un paysage où la gauche reste divisée entre plusieurs candidatures concurrentes. Le même week-end a vu Marine Le Pen se rendre à Rome pour rencontrer Giorgia Meloni (voir notre rubrique Géopolitique), signe que la campagne présidentielle française prend déjà, plusieurs mois avant le scrutin, une dimension européenne.",
+        "Le Téléthon, qui fête cette année sa 40e édition, a recueilli 83,8 millions d'euros de promesses de dons, en progression par rapport à l'édition précédente, confirmant la mobilisation continue du public autour de cet événement caritatif consacré à la recherche sur les maladies rares et génétiques.",
+        "Sur les circuits, le pilote français Isack Hadjar a décroché dimanche la première pole position de sa carrière en Formule 1, lors des qualifications du Grand Prix d'Abou Dabi, dernière manche de la saison. Il s'élancera en tête de la grille de départ du dernier Grand Prix de l'année."
       ],
       "essentiel": [
-        "Poursuite de la mobilisation sociale après la grève nationale du 1er décembre",
-        "Nouvelle rencontre gouvernement-syndicats prévue le 11 décembre",
-        "Élections professionnelles dans la fonction publique du 3 au 10 décembre"
+        "Raphaël Glucksmann poursuit la structuration de sa campagne pour la présidentielle de 2027",
+        "La campagne présidentielle française prend déjà une dimension européenne, avec le déplacement de Marine Le Pen à Rome",
+        "Le Téléthon fête sa 40e édition avec 83,8 millions d'euros de promesses de dons",
+        "Isack Hadjar décroche la première pole position de sa carrière en Formule 1 à Abou Dabi"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 10,
       "rubrique": "REGARD_DIPLOMATE",
-      "titre": "Deux fronts, une même diplomatie : le champ de bataille et le champ de l'information",
-      "dureeLectureMin": 2,
+      "titre": "La sécurité des ressources, nouvelle grammaire de la souveraineté",
+      "dureeLectureMin": 3,
       "corpsArticle": [
-        "La même semaine aura vu un avion de combat américain se perdre au-dessus d'un des points de passage les plus stratégiques de la planète, et une fausse transcription téléphonique, truffée de fautes grammaticales et née sur un obscur blog, provoquer une convocation d'ambassadeurs à Moscou. Ce rapprochement n'est pas anecdotique : il illustre la manière dont la diplomatie contemporaine se joue désormais simultanément sur deux terrains — celui, classique, de la force et des chokepoints physiques, et celui, plus récent, de la fabrication narrative et de sa diffusion virale. Dans les deux cas, l'enjeu pour les chancelleries est le même : établir des faits vérifiés avant que l'émotion ou la propagande n'imposent leur propre version des événements.",
-        "La réponse française dans l'affaire du faux compte rendu Macron-Burnham — qualifier calmement le document de faux et convoquer un chargé d'affaires plutôt que de se livrer à une escalade rhétorique — illustre un principe de lecture diplomatique utile au-delà de ce seul épisode : face à une manipulation informationnelle, la proportionnalité de la réponse compte autant que sa fermeté. C'est un point de vue éditorial, non un constat factuel, mais il mérite d'être gardé à l'esprit à mesure que ce type d'incident, mêlant désinformation et tension réelle, se multiplie dans les relations entre puissances rivales."
+        "Trois informations de cette édition, en apparence sans lien, dessinent pourtant un même fil : l'attaque séparatiste contre le site minier de Reko Diq au Pakistan, la quête de Singapour pour sécuriser ses approvisionnements énergétiques, et le mouvement des fonds de pension mondiaux qui se détournent des actifs américains. Dans les trois cas, ce qui se joue n'est plus seulement une affaire économique mais une question de sécurité nationale au sens le plus classique : qui contrôle les flux de matières premières, d'énergie et de capitaux contrôle, de plus en plus, sa marge de manœuvre diplomatique. La leçon, pour qui lit l'actualité internationale avec des lunettes diplomatiques, est qu'il devient difficile de séparer nettement la géopolitique de la géoéconomie : une mine de cuivre au Baloutchistan, un détroit fermé au Moyen-Orient ou un mouvement de capitaux à Wall Street relèvent désormais du même registre d'analyse que les rapports de force militaires classiques.",
+        "Cette porosité croissante entre sécurité et économie invite à une forme d'humilité analytique : les grilles de lecture héritées de la guerre froide, qui séparaient nettement les blocs militaires des échanges commerciaux, rendent de moins en moins bien compte d'un monde où une entreprise minière canadienne au Pakistan, une banque centrale asiatique ou un fonds de pension européen deviennent des acteurs à part entière des rapports de force internationaux. Ce n'est, bien sûr, qu'un point de vue éditorial parmi d'autres — mais c'est une des leçons que le Diplomate retient, jour après jour, de l'actualité qu'il met en forme pour ses lecteurs."
       ],
       "essentiel": [
-        "La diplomatie se joue désormais à la fois sur le terrain physique et sur le terrain informationnel",
-        "Point de vue éditorial : la proportionnalité de la réponse à une manipulation compte autant que sa fermeté"
+        "Reko Diq, Singapour et les fonds de pension mondiaux illustrent la fusion croissante entre géopolitique et géoéconomie",
+        "La sécurité des ressources devient un enjeu de souveraineté à part entière",
+        "Un point de vue éditorial, non un constat établi, sur une tendance de fond du système international"
       ],
       "signature": "L'éditorial du Diplomate"
     }
