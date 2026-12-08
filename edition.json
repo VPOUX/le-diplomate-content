@@ -1,210 +1,104 @@
 {
-  "date": "2026-12-07",
-  "numero": 61,
-  "heureGeneration": "07:40",
+  "date": "2026-12-08",
+  "numero": 62,
+  "heureGeneration": "07:35",
   "sections": [
     {
       "ordre": 1,
       "rubrique": "UNE",
-      "titre": "En Israël, Gadi Eisenkot annonce pouvoir former un gouvernement, vers la fin possible de l'ère Netanyahou",
-      "chapeau": "L'ancien chef d'état-major Gadi Eisenkot a annoncé dimanche soir être parvenu à assembler une coalition « d'urgence » à la Knesset, quelques heures avant l'expiration de son mandat pour former un gouvernement. Le vote d'investiture, attendu dans les prochains jours, pourrait mettre fin à l'un des plus longs mandats de Premier ministre de l'histoire d'Israël.",
+      "titre": "Trump menace l'aide militaire à l'Ukraine en pleine crise budgétaire à Washington",
+      "chapeau": "Le président américain lie désormais le sort du soutien militaire à Kyiv aux tractations budgétaires au Congrès, alors que les stocks de missiles Patriot promis à l'Ukraine s'amenuisent et que Moscou intensifie ses frappes.",
       "dureeLectureMin": 5,
       "corpsArticle": [
-        "Dans un appel téléphonique tardif au président Isaac Herzog, quelques heures avant un délai fixé à minuit dimanche, Gadi Eisenkot a affirmé avoir « réussi » à former un nouveau gouvernement et qu'il engageait la procédure du vote d'investiture à la Knesset, que la loi impose de tenir dans la semaine qui suit. Si le vote passe, la coalition d'Eisenkot remplacerait le gouvernement d'extrême droite de Benjamin Netanyahou par un attelage hétérogène de partis de gauche, du centre et de droite, conduit par un général entré en politique il y a seulement quatre ans.",
-        "Ce dénouement intervient après des élections législatives d'octobre qui n'avaient donné de majorité à personne : le bloc de Benjamin Netanyahou avait obtenu 53 des 120 sièges de la Knesset, celui d'Eisenkot 48, et les partis arabes 19. Le président Herzog avait chargé Eisenkot de former un gouvernement, avec un délai initial de 28 jours, prorogeable de 14 jours supplémentaires et expirant précisément ce dimanche 6 décembre.",
-        "La solidité de cette majorité reste toutefois incertaine : la coalition envisagée devrait composer avec des partis ultra-orthodoxes et arabes israéliens, une perspective que certains partenaires d'Eisenkot rechignent à endosser publiquement. Une tentative de dernière minute d'un partenaire pour faire capoter l'accord a échoué la semaine passée, et l'ancien Premier ministre Yaïr Lapid a publiquement apporté son soutien à un gouvernement dirigé par Eisenkot. Benjamin Netanyahou et le ministre des Finances Bezalel Smotrich avaient appelé à manifester contre ce projet après l'échec de négociations d'union nationale ; le bloc d'Eisenkot avait déjà fait élire l'un des siens, Matan Kahana, à la présidence de la Knesset, par 66 voix contre 52, un vote dénoncé par le Likoud.",
-        "Au-delà de la mécanique parlementaire, l'enjeu est historique : une transition de ce type mettrait fin à la plus longue tenure ininterrompue d'un Premier ministre israélien, sans qu'aucun programme de gouvernement détaillé n'ait encore été rendu public, notamment sur la conduite de la guerre à Gaza ou la diplomatie régionale.",
-        "Position de la France : il s'agit d'un processus parlementaire interne à l'État d'Israël. Aucune réaction officielle de l'Élysée ou du Quai d'Orsay à l'annonce de Gadi Eisenkot n'a été identifiée à ce stade."
+        "Donald Trump a averti qu'il pourrait réduire l'aide militaire américaine à l'Ukraine et retirer des troupes stationnées à l'étranger si le Congrès ne parvient pas à adopter, avant la fin de la semaine, les textes de crédits nécessaires pour éviter une fermeture partielle de l'administration fédérale (« shutdown »). Le président américain a explicitement lié le sort du soutien à Kyiv aux tractations budgétaires internes à Washington, une sortie qui a surpris jusque dans son propre camp républicain.",
+        "Le Congrès, où les républicains ne disposent que d'une majorité étroite, doit encore voter plusieurs textes de crédits avant la date butoir de fin de semaine. L'absence d'accord entraînerait une fermeture partielle des services fédéraux, un scénario déjà survenu à plusieurs reprises depuis le retour de Donald Trump à la Maison Blanche.",
+        "Cette menace intervient alors que les livraisons de missiles Patriot promises à l'Ukraine se raréfient, au moment où la Russie intensifie ses frappes sur Kyiv et d'autres villes ukrainiennes. Pour compenser une partie de ce manque, le chef du gouvernement britannique Andy Burnham a promis de nouveaux missiles à l'Ukraine à l'occasion d'une visite du président Volodymyr Zelensky à Londres.",
+        "Des experts cités par la presse américaine avaient déjà averti, lors de précédents épisodes de blocage budgétaire, qu'une interruption de l'aide dépassant une semaine à dix jours commencerait à produire des effets concrets sur le terrain ukrainien. Le risque d'un nouvel arrêt, même partiel et temporaire, inquiète donc autant les alliés européens de Kyiv que les démocrates américains, qui ont promis de chercher à mettre fin au soutien de Trump à certains théâtres extérieurs une fois qu'ils contrôleront le Congrès en janvier.",
+        "En toile de fond, le secrétaire général de l'OTAN Mark Rutte a par ailleurs averti que l'intelligence artificielle pourrait permettre de percer, plus vite que prévu, les systèmes de chiffrement protégeant les secrets militaires de l'Alliance - une inquiétude qui recoupe les doutes plus larges sur la fiabilité, à moyen terme, du parapluie de sécurité américain pour l'Europe."
       ],
       "essentiel": [
-        "Gadi Eisenkot annonce avoir réussi à former une coalition « d'urgence » avant l'expiration de son mandat",
-        "Vote d'investiture à la Knesset attendu dans les prochains jours",
-        "Majorité fragile, dépendante du soutien de partis ultra-orthodoxes et arabes israéliens",
-        "Position de la France : aucune réaction officielle identifiée à ce stade"
+        "Trump menace de réduire l'aide militaire à l'Ukraine si le Congrès ne vote pas le budget avant la fin de la semaine.",
+        "Risque de « shutdown » fédéral alors que les stocks de missiles Patriot pour l'Ukraine s'amenuisent.",
+        "Londres promet de nouveaux missiles à Kyiv pour combler une partie du manque.",
+        "L'OTAN s'inquiète d'une IA capable de percer son chiffrement militaire plus vite que prévu."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 2,
       "rubrique": "GEOPOLITIQUE",
-      "titre": "Au Baloutchistan, l'attaque du site minier de Reko Diq fait au moins huit morts parmi les otages",
-      "chapeau": "Des hommes armés ont attaqué vendredi un campement du gigantesque projet cuivre-or de Reko Diq, détenu en partie par le groupe canadien Barrick Mining, et pris plusieurs employés en otage. Au moins huit d'entre eux, dont un Australien et deux Sud-Africains, ont été tués, selon la presse économique, alors que l'armée pakistanaise poursuit une opération pour libérer les survivants.",
-      "dureeLectureMin": 4,
+      "titre": "Israël : la fin annoncée du long règne de Netanyahou, et l'inquiétude de l'OTAN face à l'IA",
+      "chapeau": "À Jérusalem, Gadi Eisenkot affirme être en mesure de former un gouvernement sans Benjamin Netanyahu. À Bruxelles, l'Alliance atlantique s'inquiète d'une intelligence artificielle capable de percer ses secrets.",
+      "dureeLectureMin": 7,
       "corpsArticle": [
-        "L'attaque a visé vendredi un campement du projet de Reko Diq, dans la province pakistanaise du Baloutchistan. Le ministre en chef de la province a confirmé la prise d'otages, dont des ressortissants étrangers, et Barrick Mining a confirmé l'attaque, indiquant travailler en lien étroit avec les autorités locales. Les forces de sécurité pakistanaises ont engagé une opération militaire pour libérer les personnes retenues. Selon les informations les plus récentes, au moins huit otages ont été tués, parmi lesquels un Australien et deux Sud-Africains.",
-        "La responsabilité de l'attaque n'est pas établie avec certitude. Des responsables pakistanais ont évoqué la piste de l'Armée de libération du Baloutchistan (BLA), mouvement séparatiste qui multiplie depuis plusieurs années les attaques contre des intérêts économiques étrangers dans la province. Des voix côté pakistanais accusent régulièrement l'Inde de soutenir ces groupes, une accusation que New Delhi dément systématiquement et qui n'a pas été confirmée de manière indépendante.",
-        "Reko Diq est l'un des plus importants gisements de cuivre et d'or non encore pleinement exploités au monde. Barrick avait déjà repoussé une partie de son calendrier de développement vers le milieu de l'année 2027, en raison de la dégradation des conditions de sécurité dans la région ; un précédent assaut contre un site minier du Baloutchistan, en avril 2026, avait déjà fait plusieurs morts.",
-        "Au-delà du drame humain, l'épisode illustre la fragilité des chaînes d'approvisionnement en métaux critiques, alors que la demande mondiale de cuivre — matériau clé de la transition énergétique et des technologies numériques — continue de croître, et que la contestation armée dans la province pèse sur la volonté des investisseurs étrangers de s'y engager durablement.",
-        "Position de la France : aucune réaction officielle française à cette attaque n'a été identifiée à ce stade ; aucune source consultée ne mentionne de ressortissant français parmi les personnes visées."
+        "En Israël, l'ancien chef d'état-major Gadi Eisenkot, chargé par le président Isaac Herzog de former un gouvernement, a annoncé avoir « réussi » à bâtir une coalition de partis de gauche, du centre et de droite susceptible de remplacer l'administration de Benjamin Netanyahu. Un vote d'investiture est attendu dans les prochains jours à la Knesset. Si elle se confirme, cette alternance marquerait un tournant majeur pour un pays où Benjamin Netanyahu a dominé la vie politique pendant une vingtaine d'années au total.",
+        "L'issue reste toutefois incertaine : le bloc d'Eisenkot ne dispose pas d'une majorité claire des 61 sièges nécessaires sur 120, et des tractations se poursuivent pour éviter des défections vers le camp Netanyahu, qui a lui-même proposé, en vain, un partage du pouvoir par rotation. Eisenkot a par ailleurs écarté l'idée de s'appuyer sur les partis arabes israéliens, ce qui complique la recherche d'une majorité stable.",
+        "Position de la France : avant même l'issue de ces tractations, le ministre de l'Europe et des Affaires étrangères Jean-Noël Barrot avait indiqué que « la diplomatie française gardera son cap » quel que soit le gouvernement qui émergerait en Israël, réaffirmant le soutien de Paris à la sécurité israélienne et à la solution à deux États. À ce stade, aucune réaction officielle française spécifique à l'annonce de M. Eisenkot n'a été identifiée, la composition définitive du futur gouvernement n'étant pas encore arrêtée.",
+        "Par ailleurs, le secrétaire général de l'OTAN Mark Rutte a averti que l'intelligence artificielle pourrait permettre de casser plus rapidement que prévu les systèmes de chiffrement protégeant les communications militaires de l'Alliance, qualifiant la menace de prise « très au sérieux ». Cet avertissement s'ajoute à une inquiétude plus large, déjà exprimée par des entreprises américaines de cybersécurité, sur la vitesse à laquelle des avancées en IA pourraient fragiliser des infrastructures de sécurité jusque-là considérées comme robustes.",
+        "Position de la France : aucune réaction officielle française spécifique à l'avertissement de Mark Rutte n'a été identifiée à ce stade. Paris a toutefois annoncé, le 3 décembre, un renforcement de sa coopération avec le Danemark en matière de dissuasion avancée, dans un contexte où plusieurs alliés européens cherchent à muscler leurs propres capacités face aux incertitudes qui pèsent sur l'engagement américain en Europe."
       ],
       "essentiel": [
-        "Attaque séparatiste meurtrière contre le site minier de Reko Diq, au Baloutchistan pakistanais",
-        "Au moins huit otages tués, dont un Australien et deux Sud-Africains",
-        "Responsabilité non confirmée ; la piste de l'Armée de libération du Baloutchistan (BLA) évoquée par Islamabad",
-        "Position de la France : aucune réaction officielle identifiée à ce stade"
+        "Gadi Eisenkot affirme pouvoir former un gouvernement israélien sans Netanyahu, vote d'investiture attendu à la Knesset.",
+        "La coalition manque toutefois d'une majorité claire ; l'issue reste incertaine.",
+        "Jean-Noël Barrot avait promis que la diplomatie française garderait son cap, quel que soit le résultat ; pas de réaction spécifique à ce jour.",
+        "Mark Rutte (OTAN) alerte sur le risque qu'une IA perce le chiffrement militaire de l'Alliance plus vite que prévu."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 3,
-      "rubrique": "GEOPOLITIQUE",
-      "titre": "Un F-16 américain abattu par erreur par un tir ami près du détroit d'Ormuz",
-      "chapeau": "Un chasseur F-16 de l'US Air Force s'est abîmé le 4 décembre près du détroit d'Ormuz ; l'armée américaine a fini par confirmer qu'il s'agissait d'un tir ami. Le pilote, récupéré par un navire-drone américain, est indemne. L'incident intervient alors que les démocrates, qui prendront le contrôle du Congrès en janvier, promettent de couper les financements de la guerre menée par Donald Trump contre l'Iran.",
-      "dureeLectureMin": 4,
+      "rubrique": "GEOECONOMIE",
+      "titre": "Puces IA, or russe et métaux stratégiques : la guerre économique s'intensifie",
+      "chapeau": "Des réseaux de contournement font transiter des puces américaines vers la Chine via l'Europe, Moscou tente d'échanger de l'or contre du pétrole pour contourner les sanctions, et Washington cherche à réduire sa dépendance aux métaux chinois.",
+      "dureeLectureMin": 6,
       "corpsArticle": [
-        "Le F-16 s'est abîmé le 4 décembre à proximité du détroit d'Ormuz ; son pilote a été récupéré par un navire-drone américain et se trouve en bon état. Les premières versions se sont contredites : l'Iran a d'abord affirmé que ses défenses antiaériennes avaient touché l'appareil, ce que le commandement central américain (CENTCOM) avait catégoriquement démenti, avant que l'armée américaine ne reconnaisse elle-même qu'il s'agissait d'un cas de tir ami, provoqué par un autre appareil américain.",
-        "L'épisode s'inscrit dans le contexte plus large de l'engagement militaire américain contre l'Iran, engagé sous l'administration Trump. Les démocrates, qui prendront le contrôle du Congrès en janvier, ont promis de tenter de mettre fin à ce qu'ils qualifient de guerre « désastreuse » et « illégale » du président américain, en bloquant les financements nécessaires à sa poursuite — une échéance politique qui met Donald Trump sous pression de temps.",
-        "La région connaît par ailleurs d'autres signes de tension : une frappe de drone attribuée aux houthistes a touché la tour Al Faisaliah, dans le quartier d'affaires de Riyad, un gratte-ciel emblématique de la capitale saoudienne, illustrant l'extension du conflit au territoire d'alliés du Golfe.",
-        "Position de la France : aucune réaction officielle française à cet incident précis n'a été identifiée à ce stade. Paris maintient par ailleurs, depuis plusieurs mois, une posture de prudence dans le détroit d'Ormuz, limitée à des missions de déminage et de sécurité maritime, le Quai d'Orsay ayant par le passé exclu tout rôle de l'OTAN dans ce dossier et le président Macron ayant écarté toute participation française à une opération de combat tant que la situation ne serait pas « plus calme »."
+        "Selon plusieurs sources évoquées par la presse économique, des réseaux de contrebande font désormais transiter des puces d'intelligence artificielle américaines (Nvidia) vers la Chine en passant par l'Europe - notamment le Royaume-Uni, la France, l'Allemagne et le Danemark - avant de les réexpédier vers Hong Kong puis la Chine continentale. Ce nouveau circuit serait apparu après le durcissement des contrôles américains sur les routes historiques d'Asie du Sud-Est, les acheteurs européens faisant face à un contrôle moins strict que leurs homologues asiatiques.",
+        "Cette affaire intervient alors que le responsable juridique de Nvidia a rejeté devant la presse l'idée qu'il porterait une « responsabilité ultime » dans le respect des contrôles à l'exportation américains, renvoyant cette responsabilité vers les équipes commerciales du groupe. Aucune action spécifique des douanes françaises visant ce circuit n'a pu être identifiée à ce stade ; les autorités françaises rappellent toutefois de manière générale aux exportateurs leur obligation de vérifier si leurs produits relèvent de la réglementation sur les biens à double usage.",
+        "Sur le volet sanctions, des responsables du groupe de paiements A7, lié au Kremlin et dirigé par l'oligarque moldave en fuite Ilan Shor, ont rencontré des hauts responsables ghanéens - dont le ministre des Finances et le gouverneur de la banque centrale - pour discuter d'un dispositif d'échange d'or contre du pétrole russe. L'objectif affiché serait de transformer le Ghana, premier producteur d'or d'Afrique, en « plateforme de paiement » régionale permettant à Moscou de contourner les sanctions occidentales et de défier la domination financière occidentale.",
+        "Le 4 décembre, la France s'était associée au Royaume-Uni pour une déclaration conjointe visant spécifiquement la « flotte fantôme » de pétroliers utilisée par la Russie pour contourner les sanctions sur ses exportations d'hydrocarbures, dans le cadre d'une conférence ministérielle dédiée à ce sujet. Aucune réaction officielle française distincte, ciblant précisément l'épisode ghanéen rapporté aujourd'hui, n'a cependant été identifiée à ce stade.",
+        "Sur le front commercial, les exportations chinoises ont bondi d'un tiers malgré les pressions de l'Union européenne et des États-Unis, un rapport soulignant que les nouveaux droits de douane américains frapperont Pékin plus durement que d'autres partenaires commerciaux. Dans le même temps, l'industrie textile européenne traverserait une « crise silencieuse », les vêtements chinois détournés du marché américain par les tarifs douaniers inondant désormais le marché européen et provoquant des pertes d'emplois. Enfin, Washington négocierait avec les groupes miniers Glencore et First Quantum la construction d'une fonderie de cuivre sur le sol américain, afin de réduire sa dépendance aux capacités de raffinage chinoises sur les métaux stratégiques."
       ],
       "essentiel": [
-        "Un F-16 américain s'abîme près du détroit d'Ormuz ; Washington confirme finalement un tir ami, pilote indemne",
-        "Les démocrates, qui prendront le Congrès en janvier, promettent de couper les financements de la guerre en Iran",
-        "Une frappe de drone houthi touche un gratte-ciel du quartier d'affaires de Riyad",
-        "Position de la France : aucune réaction officielle identifiée à cet incident précis ; Paris maintient sa posture de prudence dans le détroit"
+        "Des puces IA américaines transiteraient par l'Europe (dont la France) pour rejoindre la Chine via Hong Kong, contournant les contrôles.",
+        "Le réseau de paiements lié au Kremlin (A7, Ilan Shor) négocie avec le Ghana un échange or-contre-pétrole pour contourner les sanctions.",
+        "La France et le Royaume-Uni avaient visé, le 4 décembre, la « flotte fantôme » russe lors d'une conférence ministérielle dédiée.",
+        "Exportations chinoises en hausse malgré les tarifs ; Washington cherche à relocaliser le raffinage du cuivre."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 4,
-      "rubrique": "GEOPOLITIQUE",
-      "titre": "Adama Barrow réélu pour un troisième mandat en Gambie",
-      "chapeau": "Le président gambien Adama Barrow a été réélu pour un troisième mandat, dans un scrutin présenté comme un test pour la jeune démocratie du pays, marqué par une crise du coût de la vie, des coupures d'électricité récurrentes et une émigration élevée.",
-      "dureeLectureMin": 3,
+      "rubrique": "FRANCE",
+      "titre": "Procès Bolloré, tensions budgétaires et mobilisations sociales de fin d'année",
+      "chapeau": "Alors que le procès pour corruption de Vincent Bolloré s'est ouvert à Paris dans la tension, le gouvernement doit encore composer avec un budget 2027 contesté et un calendrier social chargé en décembre.",
+      "dureeLectureMin": 4,
       "corpsArticle": [
-        "Adama Barrow, crédité d'avoir restauré les libertés civiques après des années de régime autoritaire sous Yahya Jammeh, a obtenu un troisième mandat présidentiel. Ses détracteurs estiment que cette nouvelle candidature vise avant tout à consolider son pouvoir, dans un pays confronté à une crise du coût de la vie, à des coupures d'électricité régulières et à une émigration élevée vers l'Europe.",
-        "La France avait suivi de près les précédentes transitions politiques gambiennes : en 2016, Paris avait jugé « indiscutables » les résultats ayant conduit à la défaite de Yahya Jammeh et appelé à une transmission pacifique du pouvoir ; elle avait ensuite salué, dans un communiqué conjoint, l'attachement de la Gambie au respect du choix du peuple gambien. La diplomatie française avait également condamné une tentative de coup de force contre le président Barrow.",
-        "Position de la France : à ce stade, aucune déclaration officielle française spécifique à l'élection de décembre 2026 n'a été identifiée ; le scrutin est trop récent pour qu'une réaction ait été rendue publique au moment de la rédaction de cette édition."
+        "Le milliardaire français Vincent Bolloré, figure des médias conservateurs, a été frappé par un ancien rival alors qu'il arrivait au tribunal de Paris pour son procès pour corruption. L'audience, ouverte le 7 décembre, concerne des faits anciens (2009-2011) de corruption présumée d'agents publics étrangers liés à l'attribution de concessions portuaires au Togo (Lomé) et en Guinée (Conakry). Vincent Bolloré et ses avocats ont déjà contesté l'impartialité du tribunal parisien, portant le dossier devant la Cour de cassation et la Cour européenne des droits de l'homme ; un co-prévenu, Gilles Alix, est également renvoyé pour des faits similaires au Togo.",
+        "Sur le plan budgétaire, le projet de loi de finances pour 2027, qui visait à contenir le déficit public à 5 % du PIB, a été rejeté en première lecture par l'Assemblée nationale début novembre, son volet recettes ayant été repoussé à l'unanimité. Le budget de fin de gestion 2026 a, lui, été adopté après un compromis en commission mixte, avec un déficit finalement maintenu à 5,4 % du PIB contre un objectif initial de 5 %.",
+        "Le calendrier social de décembre s'annonce chargé : une grève nationale de la fonction publique a eu lieu le 1er décembre pour réclamer de meilleurs salaires, avec un rendez-vous fixé au 11 décembre avec le gouvernement. Un préavis de grève a également été déposé à Aéroports de Paris pour la période du 17 au 20 décembre, en plein début des vacances scolaires, tandis qu'un préavis couvrant EDF, Enedis et RTE resterait actif jusqu'au 31 décembre. Le PCF et La France insoumise ont par ailleurs dénoncé un « chantage » du gouvernement à l'approche d'une réforme devant être présentée le 11 décembre, dont le contenu précis reste à confirmer."
       ],
       "essentiel": [
-        "Adama Barrow obtient un troisième mandat à la présidence de la Gambie",
-        "Scrutin marqué par la crise du coût de la vie, des coupures d'électricité et une forte émigration",
-        "Position de la France : aucune réaction officielle identifiée à ce stade"
+        "Vincent Bolloré agressé à son arrivée au tribunal de Paris pour son procès sur des faits de corruption au Togo et en Guinée.",
+        "Le volet recettes du budget 2027 a été rejeté par l'Assemblée nationale en première lecture.",
+        "Grève de la fonction publique le 1er décembre, rendez-vous gouvernemental le 11 décembre.",
+        "Préavis de grève à Aéroports de Paris (17-20 décembre) et dans l'énergie (jusqu'au 31 décembre)."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 5,
-      "rubrique": "GEOPOLITIQUE",
-      "titre": "La Cour suprême brésilienne ouvre la voie à une possible réduction de peine pour Jair Bolsonaro",
-      "chapeau": "Les juges de la Cour suprême ont validé une loi relative aux tentatives de coup d'État qui pourrait réduire de plusieurs années les peines de l'ancien président et de plusieurs de ses soutiens, condamnés pour leur rôle dans la tentative de renverser le résultat de l'élection de 2022.",
-      "dureeLectureMin": 3,
-      "corpsArticle": [
-        "La Cour suprême brésilienne a confirmé la validité d'une loi susceptible d'alléger les peines de prison de Jair Bolsonaro et de plusieurs de ses soutiens, condamnés pour leur implication dans la tentative de renverser l'issue de l'élection présidentielle de 2022.",
-        "Cette décision judiciaire interne s'inscrit dans un contexte de tensions persistantes autour de la solidité des institutions démocratiques brésiliennes, deux ans après les événements qui avaient vu des partisans de l'ancien président prendre d'assaut les bâtiments du pouvoir à Brasilia.",
-        "Position de la France : il s'agit d'une affaire judiciaire relevant de l'ordre interne brésilien ; aucune réaction officielle française n'a été identifiée à ce stade."
-      ],
-      "essentiel": [
-        "La Cour suprême brésilienne valide une loi pouvant réduire la peine de Jair Bolsonaro",
-        "La mesure concerne aussi plusieurs soutiens condamnés pour la tentative de coup de 2022",
-        "Position de la France : aucune réaction officielle identifiée à ce stade"
-      ],
-      "signature": "Par la rédaction du Diplomate"
-    },
-    {
-      "ordre": 6,
-      "rubrique": "GEOECONOMIE",
-      "titre": "Entre Fed, « shutdown » et dollar : la semaine à haut risque de Washington",
-      "chapeau": "La Réserve fédérale américaine ouvre mercredi son dernier cycle de décisions monétaires de l'année, avec une hausse de 25 points de base largement anticipée, tandis qu'un nouvel arrêt budgétaire menace Washington vendredi si aucun accord de financement n'est trouvé.",
-      "dureeLectureMin": 4,
-      "corpsArticle": [
-        "La Fed doit annoncer mercredi sa dernière décision de taux de l'année, avec une hausse attendue de 25 points de base, portant la fourchette cible entre 4 % et 4,25 %. La question centrale, selon les analystes, est de savoir si son président Kevin Warsh juge sage de continuer à relever les taux alors que la Bourse reste volatile et que le marché du travail s'affaiblit.",
-        "Washington est en outre confronté à un nouvel ultimatum budgétaire : vendredi est la date limite pour adopter un financement fédéral, faute de quoi s'ouvrirait le quatrième arrêt des administrations fédérales (« shutdown ») du second mandat de Donald Trump.",
-        "Sur les marchés des changes, le dollar a entamé, depuis un creux de quatre ans atteint en janvier, une remontée spectaculaire de près de 10 % face à un panier de devises de référence, effaçant plus que ses pertes consécutives aux droits de douane du « jour de la libération » de l'an dernier — une évolution qui a surpris de nombreux investisseurs qui misaient sur une poursuite de la baisse.",
-        "Cette combinaison de resserrement monétaire, de risque budgétaire et de dollar fort redessine les flux de capitaux mondiaux à un moment où plusieurs grands fonds de pension internationaux réduisent déjà leur exposition aux actifs américains, invoquant les risques de concentration des marchés et l'incertitude des politiques de l'administration Trump."
-      ],
-      "essentiel": [
-        "La Fed doit annoncer mercredi une probable hausse de 25 points de base, sa dernière décision de l'année",
-        "Vendredi, Washington risque un quatrième « shutdown » du second mandat de Trump faute d'accord budgétaire",
-        "Le dollar a repris près de 10 % face à un panier de devises depuis son creux de janvier",
-        "Des fonds de pension mondiaux réduisent déjà leur exposition aux actifs américains"
-      ],
-      "signature": "Par la rédaction du Diplomate"
-    },
-    {
-      "ordre": 7,
-      "rubrique": "GEOECONOMIE",
-      "titre": "Singapour multiplie les accords bilatéraux pour sécuriser son approvisionnement énergétique",
-      "chapeau": "Confronté à la guerre au Moyen-Orient et à sa dépendance totale aux importations d'énergie, Singapour cherche à conclure des accords bilatéraux de chaînes d'approvisionnement pour renforcer sa résilience face aux chocs mondiaux.",
-      "dureeLectureMin": 3,
-      "corpsArticle": [
-        "Singapour, cité-État qui importe l'intégralité de son énergie, cherche des pays partenaires avec lesquels signer des accords bilatéraux de chaînes d'approvisionnement, afin de renforcer sa sécurité énergétique face aux risques de chocs mondiaux, notamment ceux liés à la guerre au Moyen-Orient et aux tensions autour du détroit d'Ormuz.",
-        "Cette démarche illustre une tendance plus large chez les économies de petite taille très ouvertes au commerce international : face à l'incertitude croissante sur les routes énergétiques mondiales, elles cherchent à diversifier leurs partenariats bilatéraux plutôt que de s'en remettre uniquement aux marchés ouverts, dans une logique de sécurisation plus que de pure optimisation économique."
-      ],
-      "essentiel": [
-        "Singapour recherche des accords bilatéraux de sécurité énergétique et de chaînes d'approvisionnement",
-        "La cité-État, totalement dépendante des importations d'énergie, veut se prémunir contre les chocs liés à la guerre au Moyen-Orient"
-      ],
-      "signature": "Par la rédaction du Diplomate"
-    },
-    {
-      "ordre": 8,
-      "rubrique": "GEOECONOMIE",
-      "titre": "Chez Mercedes, un accord rompt avec des décennies de négociation collective face à la concurrence chinoise",
-      "chapeau": "Un accord conclu chez Mercedes-Benz pour suspendre la semaine de 35 heures pourrait servir de modèle à l'ensemble de l'industrie allemande, confrontée à la percée des véhicules électriques chinois et au retrait de Ford d'un siècle de construction automobile dans le pays.",
-      "dureeLectureMin": 3,
-      "corpsArticle": [
-        "Mercedes-Benz a conclu un accord suspendant la semaine de travail de 35 heures, une rupture avec des décennies de négociation collective sur les conditions de travail dans l'industrie allemande.",
-        "Cet accord intervient alors que la percée des véhicules électriques chinois fragilise des syndicats industriels allemands longtemps considérés comme parmi les plus puissants d'Europe, et que le retrait progressif de Ford, après un siècle de production automobile en Allemagne, aggrave les fissures apparues dans le modèle industriel du pays.",
-        "Sur le plan géoéconomique, cette évolution illustre la manière dont la compétitivité chinoise dans des secteurs stratégiques comme le véhicule électrique contraint les industriels européens à renégocier des structures de coût du travail qui avaient longtemps fondé le compromis social de l'Allemagne d'après-guerre."
-      ],
-      "essentiel": [
-        "Mercedes conclut un accord suspendant la semaine de 35 heures, une rupture avec des décennies de négociation collective",
-        "La percée des véhicules électriques chinois fragilise les syndicats industriels allemands",
-        "Le retrait de Ford illustre les fissures du modèle industriel allemand"
-      ],
-      "signature": "Par la rédaction du Diplomate"
-    },
-    {
-      "ordre": 9,
-      "rubrique": "FRANCE",
-      "titre": "Affaire libyenne : Nicolas Sarkozy condamné en appel, nouveau pourvoi en cassation",
-      "chapeau": "La cour d'appel de Paris a jugé le 30 novembre Nicolas Sarkozy coupable d'association de malfaiteurs dans l'affaire du financement libyen de sa campagne de 2007, tout en l'acquittant de corruption passive et de financement illégal de campagne. L'ancien président s'est pourvu en cassation.",
-      "dureeLectureMin": 4,
-      "corpsArticle": [
-        "La cour d'appel de Paris a condamné le 30 novembre Nicolas Sarkozy pour association de malfaiteurs dans l'affaire du financement libyen de sa campagne présidentielle de 2007, à une peine de cinq ans de prison. Les juges l'ont en revanche acquitté des chefs de corruption passive et de financement illégal de campagne.",
-        "À la différence du jugement de première instance rendu en 2025, la cour d'appel a estimé que l'ancien président avait joué un rôle actif dans la conclusion d'un « pacte de corruption » avec le régime de Mouammar Kadhafi, le désignant comme l'unique bénéficiaire d'un arrangement destiné à financer sa campagne de 2007.",
-        "La cour n'a pas prononcé de mandat de dépôt : Nicolas Sarkozy ne retournera donc pas en prison avant que la décision ne devienne définitive. Il s'est pourvu en cassation, son dernier recours, une juridiction qui ne se prononce que sur l'application du droit et non sur les faits.",
-        "Dans une déclaration du 4 décembre, l'ancien président a affirmé qu'il n'accepterait « jamais » d'être accusé d'avoir « trahi » les Français."
-      ],
-      "essentiel": [
-        "La cour d'appel de Paris condamne Nicolas Sarkozy pour association de malfaiteurs dans l'affaire libyenne",
-        "Il est acquitté de corruption passive et de financement illégal de campagne",
-        "L'ancien président se pourvoit en cassation ; aucun mandat de dépôt n'a été prononcé"
-      ],
-      "signature": "Par la rédaction du Diplomate"
-    },
-    {
-      "ordre": 10,
-      "rubrique": "FRANCE",
-      "titre": "Fonction publique, aéroports, énergie : la France sous tension sociale à l'approche de Noël",
-      "chapeau": "Après une journée de grève unitaire le 1er décembre, les syndicats de la fonction publique doivent de nouveau rencontrer le gouvernement le 11 décembre, tandis que des préavis de grève pèsent sur les aéroports parisiens et le secteur de l'énergie pendant les fêtes.",
-      "dureeLectureMin": 3,
-      "corpsArticle": [
-        "Huit syndicats de la fonction publique ont appelé à une journée de grève et de rassemblements le 1er décembre, jugeant insuffisantes les annonces salariales du 13 novembre. Le mouvement portait sur le pouvoir d'achat et le dégel du point d'indice ; des cortèges du secteur privé s'y sont également joints. Le gouvernement doit recevoir à nouveau les syndicats le 11 décembre.",
-        "D'autres fronts sociaux s'annoncent pendant la période des fêtes : les syndicats CGT et FO d'Aéroports de Paris ont déposé un préavis de grève allant du jeudi 17 décembre à 5 heures au dimanche 20 décembre à minuit, soit au tout début des vacances de Noël. Un préavis de grève touchant le secteur de l'énergie (EDF, Enedis, RTE) reste par ailleurs en vigueur jusqu'au 31 décembre.",
-        "Cette accumulation de tensions sociales s'ajoute aux contraintes budgétaires qui pèsent déjà sur le gouvernement à l'approche des fêtes, avec un risque de perturbations pour les voyageurs et, potentiellement, pour l'approvisionnement électrique en période de forte demande hivernale."
-      ],
-      "essentiel": [
-        "Grève unitaire de la fonction publique le 1er décembre, nouvelle rencontre avec le gouvernement prévue le 11",
-        "Préavis de grève à Aéroports de Paris du 17 au 20 décembre, en plein début des vacances de Noël",
-        "Préavis de grève dans l'énergie (EDF, Enedis, RTE) en vigueur jusqu'au 31 décembre"
-      ],
-      "signature": "Par la rédaction du Diplomate"
-    },
-    {
-      "ordre": 11,
       "rubrique": "REGARD_DIPLOMATE",
-      "titre": "L'art de lire les interrègnes",
+      "titre": "Quand la politique intérieure devient la première variable de la diplomatie",
+      "chapeau": "Un regard réflexif sur les textes du jour.",
       "dureeLectureMin": 3,
       "corpsArticle": [
-        "Deux histoires du jour, en apparence sans rapport, illustrent la même leçon de lecture diplomatique. En Israël, un novice entré en politique il y a quatre ans affirme être parvenu à former un gouvernement — mais cette annonce de « succès » dissimule à quel point cette majorité dépend d'arrangements tacites avec des partis que ses propres alliés rechignent parfois à endosser publiquement. Près du détroit d'Ormuz, un F-16 américain s'abîme : l'Iran revendique un tir réussi, Washington dément, puis reconnaît finalement un tir ami. Trois versions successives en moins de quarante-huit heures. Dans les deux cas, la lecture diplomatique récompense qui résiste à la tentation de se fixer sur le premier récit disponible.",
-        "Cette prudence n'est pas seulement une forme de modestie intellectuelle : c'est une méthode. Une chancellerie qui s'engage trop tôt sur une interprétation, pour des raisons de communication intérieure ou de calendrier politique, risque de s'en trouver prisonnière lorsque les faits évoluent. C'est un point de vue, non une loi universelle, mais il mérite d'être rappelé à une époque où l'information circule plus vite qu'elle ne peut être vérifiée : la patience n'est pas de la lenteur, c'est une protection contre la tentation de croire son propre premier jet."
+        "Le fil le plus frappant de cette journée n'est pas un seul événement, mais une même mécanique qui se répète d'un continent à l'autre : la politique extérieure se décide de plus en plus dans les coulisses de la politique intérieure. Que Donald Trump suspende, menace ou conditionne l'aide à l'Ukraine à l'issue d'un bras de fer budgétaire à Washington, ou que la France, empêtrée dans le rejet de son propre budget et une séquence sociale tendue, doive articuler ses positions diplomatiques avec une fragilité politique interne, le constat est le même : la crédibilité extérieure d'un État se mesure de moins en moins à ses seules intentions déclarées, et de plus en plus à sa capacité à tenir ses engagements malgré ses propres blocages domestiques. Pour qui lit l'actualité internationale, cela invite à toujours chercher, derrière une annonce diplomatique ou une promesse de soutien militaire, le rapport de forces budgétaire ou parlementaire qui la rend crédible - ou fragile.",
+        "La seconde leçon tient aux limites de la contrainte économique comme instrument de diplomatie. Les sanctions, les contrôles à l'exportation et les embargos ne sont jamais des murs étanches : ce sont des dispositifs qui génèrent, presque mécaniquement, leurs propres circuits de contournement - des puces américaines qui transitent par l'Europe pour rejoindre la Chine, de l'or africain échangé contre du pétrole russe sanctionné. Cette course perpétuelle entre le contrôle et le contournement ne signifie pas que les sanctions sont inutiles : elle rappelle plutôt qu'elles doivent être lues comme un rapport de force dynamique, sans cesse renégocié, plutôt que comme une solution définitive. C'est un point de vue éditorial, non un constat définitif : l'histoire des sanctions économiques montre autant d'exemples de contournements réussis que de cas où l'usure, à long terme, a fini par peser sur le camp sanctionné."
       ],
       "essentiel": [
-        "À lire comme un point de vue éditorial, non comme une analyse factuelle supplémentaire",
-        "Deux histoires du jour (Israël, détroit d'Ormuz) illustrent la difficulté de lire les moments de transition et de confusion initiale",
-        "Principe proposé : résister à la tentation de figer une interprétation avant confirmation des faits"
+        "La politique intérieure (budget américain, budget français) pèse de plus en plus directement sur la crédibilité diplomatique extérieure.",
+        "Sanctions et contrôles à l'exportation génèrent mécaniquement leurs propres circuits de contournement.",
+        "Point de vue éditorial : lire la diplomatie du jour suppose de regarder le rapport de force interne qui la sous-tend."
       ],
       "signature": "L'éditorial du Diplomate"
     }
