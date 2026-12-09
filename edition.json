@@ -1,104 +1,106 @@
 {
-  "date": "2026-12-08",
-  "numero": 62,
-  "heureGeneration": "07:35",
+  "date": "2026-12-09",
+  "numero": 63,
+  "heureGeneration": "07:50",
   "sections": [
     {
       "ordre": 1,
       "rubrique": "UNE",
-      "titre": "Trump menace l'aide militaire à l'Ukraine en pleine crise budgétaire à Washington",
-      "chapeau": "Le président américain lie désormais le sort du soutien militaire à Kyiv aux tractations budgétaires au Congrès, alors que les stocks de missiles Patriot promis à l'Ukraine s'amenuisent et que Moscou intensifie ses frappes.",
-      "dureeLectureMin": 5,
+      "titre": "Pakistan et Afghanistan échangent des frappes après l'attaque de la mine de Reko Diq, Islamabad accuse les talibans afghans",
+      "chapeau": "Après l'attaque meurtrière revendiquée par des séparatistes baloutches contre le gigantesque projet minier de Reko Diq, le Pakistan accuse Kaboul d'en avoir couvert les auteurs et déclenche des frappes transfrontalières qui ont fait plusieurs dizaines de morts.",
+      "dureeLectureMin": 6,
       "corpsArticle": [
-        "Donald Trump a averti qu'il pourrait réduire l'aide militaire américaine à l'Ukraine et retirer des troupes stationnées à l'étranger si le Congrès ne parvient pas à adopter, avant la fin de la semaine, les textes de crédits nécessaires pour éviter une fermeture partielle de l'administration fédérale (« shutdown »). Le président américain a explicitement lié le sort du soutien à Kyiv aux tractations budgétaires internes à Washington, une sortie qui a surpris jusque dans son propre camp républicain.",
-        "Le Congrès, où les républicains ne disposent que d'une majorité étroite, doit encore voter plusieurs textes de crédits avant la date butoir de fin de semaine. L'absence d'accord entraînerait une fermeture partielle des services fédéraux, un scénario déjà survenu à plusieurs reprises depuis le retour de Donald Trump à la Maison Blanche.",
-        "Cette menace intervient alors que les livraisons de missiles Patriot promises à l'Ukraine se raréfient, au moment où la Russie intensifie ses frappes sur Kyiv et d'autres villes ukrainiennes. Pour compenser une partie de ce manque, le chef du gouvernement britannique Andy Burnham a promis de nouveaux missiles à l'Ukraine à l'occasion d'une visite du président Volodymyr Zelensky à Londres.",
-        "Des experts cités par la presse américaine avaient déjà averti, lors de précédents épisodes de blocage budgétaire, qu'une interruption de l'aide dépassant une semaine à dix jours commencerait à produire des effets concrets sur le terrain ukrainien. Le risque d'un nouvel arrêt, même partiel et temporaire, inquiète donc autant les alliés européens de Kyiv que les démocrates américains, qui ont promis de chercher à mettre fin au soutien de Trump à certains théâtres extérieurs une fois qu'ils contrôleront le Congrès en janvier.",
-        "En toile de fond, le secrétaire général de l'OTAN Mark Rutte a par ailleurs averti que l'intelligence artificielle pourrait permettre de percer, plus vite que prévu, les systèmes de chiffrement protégeant les secrets militaires de l'Alliance - une inquiétude qui recoupe les doutes plus larges sur la fiabilité, à moyen terme, du parapluie de sécurité américain pour l'Europe."
+        "Le 4 décembre, des hommes armés ont attaqué le camp du gigantesque projet minier de cuivre et d'or de Reko Diq, dans le district de Chagai, au Baloutchistan pakistanais, près des frontières afghane et iranienne. L'attaque a été revendiquée par le Front de libération du Baloutchistan (BLF), tandis que les autorités provinciales ont d'abord attribué le raid à l'Armée de libération du Baloutchistan (BLA). Les bilans varient selon les sources, entre cinq et huit morts, dont plusieurs étrangers, et des dizaines de personnes prises en otage avant qu'une opération de sécurité ne permette l'évacuation de près de 950 personnes. L'opérateur Barrick Mining a suspendu l'ensemble de ses activités sur le site.",
+        "Dans les jours qui ont suivi, Islamabad a franchi un pas supplémentaire en accusant les autorités talibanes afghanes d'avoir couvert, voire facilité, les auteurs de l'attaque. Cette accusation a déclenché une série de frappes transfrontalières entre les deux pays, qui se sont mutuellement visés par des tirs d'artillerie et des raids aériens. Selon la presse internationale, ces échanges ont fait plusieurs dizaines de morts de part et d'autre de la frontière. Kaboul rejette toute responsabilité dans l'attaque de Reko Diq, qui reste revendiquée par des groupes séparatistes baloutches et non par les talibans afghans.",
+        "Cette flambée s'inscrit dans une dégradation bien plus ancienne des relations entre les deux pays, engagée depuis l'automne 2025 : fermeture quasi totale de leur frontière commune, effondrement d'environ 95 % du commerce bilatéral sur l'exercice 2026 par rapport à l'année précédente, et plusieurs centaines de morts civils recensés par la mission des Nations unies en Afghanistan depuis octobre 2025. Islamabad accuse régulièrement Kaboul d'héberger des combattants du Tehrik-i-Taliban Pakistan (TTP), ce que les autorités afghanes démentent systématiquement.",
+        "L'enjeu dépasse la seule sécurité régionale : Reko Diq est l'un des plus grands gisements de cuivre et d'or non exploités au monde, un projet dans lequel des investisseurs américains, dont certains proches de l'administration Trump, ont des intérêts directs. La paralysie du site, conjuguée à l'escalade militaire, fragilise un pan des chaînes d'approvisionnement mondiales en matières premières critiques, ajoutant une dimension économique à une crise avant tout sécuritaire.",
+        "Position de la France : aucune réaction officielle française n'a été identifiée à ce stade concernant cette nouvelle escalade de frappes transfrontalières entre le Pakistan et l'Afghanistan."
       ],
       "essentiel": [
-        "Trump menace de réduire l'aide militaire à l'Ukraine si le Congrès ne vote pas le budget avant la fin de la semaine.",
-        "Risque de « shutdown » fédéral alors que les stocks de missiles Patriot pour l'Ukraine s'amenuisent.",
-        "Londres promet de nouveaux missiles à Kyiv pour combler une partie du manque.",
-        "L'OTAN s'inquiète d'une IA capable de percer son chiffrement militaire plus vite que prévu."
+        "Attaque séparatiste baloutche contre le mega-projet minier de Reko Diq le 4 décembre ; Barrick Mining suspend ses opérations.",
+        "Islamabad accuse les talibans afghans d'avoir couvert les assaillants, déclenchant des frappes transfrontalières ayant fait plusieurs dizaines de morts.",
+        "Dégradation continue depuis l'automne 2025 : frontière fermée, commerce bilatéral effondré, centaines de morts civils.",
+        "Aucune réaction officielle française identifiée à ce stade."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 2,
       "rubrique": "GEOPOLITIQUE",
-      "titre": "Israël : la fin annoncée du long règne de Netanyahou, et l'inquiétude de l'OTAN face à l'IA",
-      "chapeau": "À Jérusalem, Gadi Eisenkot affirme être en mesure de former un gouvernement sans Benjamin Netanyahu. À Bruxelles, l'Alliance atlantique s'inquiète d'une intelligence artificielle capable de percer ses secrets.",
-      "dureeLectureMin": 7,
+      "titre": "Yémen, Baltique, Ukraine : trois foyers de tension sous le regard de Paris",
+      "chapeau": "Une nouvelle frappe houthie sur Riyad, la fermeture de la frontière russo-estonienne et la poursuite des pourparlers de Berlin sur l'Ukraine dessinent une semaine chargée pour la diplomatie française.",
+      "dureeLectureMin": 8,
       "corpsArticle": [
-        "En Israël, l'ancien chef d'état-major Gadi Eisenkot, chargé par le président Isaac Herzog de former un gouvernement, a annoncé avoir « réussi » à bâtir une coalition de partis de gauche, du centre et de droite susceptible de remplacer l'administration de Benjamin Netanyahu. Un vote d'investiture est attendu dans les prochains jours à la Knesset. Si elle se confirme, cette alternance marquerait un tournant majeur pour un pays où Benjamin Netanyahu a dominé la vie politique pendant une vingtaine d'années au total.",
-        "L'issue reste toutefois incertaine : le bloc d'Eisenkot ne dispose pas d'une majorité claire des 61 sièges nécessaires sur 120, et des tractations se poursuivent pour éviter des défections vers le camp Netanyahu, qui a lui-même proposé, en vain, un partage du pouvoir par rotation. Eisenkot a par ailleurs écarté l'idée de s'appuyer sur les partis arabes israéliens, ce qui complique la recherche d'une majorité stable.",
-        "Position de la France : avant même l'issue de ces tractations, le ministre de l'Europe et des Affaires étrangères Jean-Noël Barrot avait indiqué que « la diplomatie française gardera son cap » quel que soit le gouvernement qui émergerait en Israël, réaffirmant le soutien de Paris à la sécurité israélienne et à la solution à deux États. À ce stade, aucune réaction officielle française spécifique à l'annonce de M. Eisenkot n'a été identifiée, la composition définitive du futur gouvernement n'étant pas encore arrêtée.",
-        "Par ailleurs, le secrétaire général de l'OTAN Mark Rutte a averti que l'intelligence artificielle pourrait permettre de casser plus rapidement que prévu les systèmes de chiffrement protégeant les communications militaires de l'Alliance, qualifiant la menace de prise « très au sérieux ». Cet avertissement s'ajoute à une inquiétude plus large, déjà exprimée par des entreprises américaines de cybersécurité, sur la vitesse à laquelle des avancées en IA pourraient fragiliser des infrastructures de sécurité jusque-là considérées comme robustes.",
-        "Position de la France : aucune réaction officielle française spécifique à l'avertissement de Mark Rutte n'a été identifiée à ce stade. Paris a toutefois annoncé, le 3 décembre, un renforcement de sa coopération avec le Danemark en matière de dissuasion avancée, dans un contexte où plusieurs alliés européens cherchent à muscler leurs propres capacités face aux incertitudes qui pèsent sur l'engagement américain en Europe."
+        "En Arabie saoudite, un drone houthi a frappé le 6 décembre la tour Al-Faisaliah, en plein centre de Riyad, un immeuble emblématique du quartier d'affaires de la capitale. Il s'agit de la cinquième frappe houthie visant une tour de bureaux de Riyad depuis novembre, après celles contre le siège de l'Aramco puis contre la tour du Fonds public d'investissement (PIF) le 24 novembre, cette dernière ayant blessé onze personnes. Les Houthis affirment avoir visé la tour en réponse à des menaces saoudiennes de frappes sur Sanaa, la capitale tenue par le mouvement au Yémen.",
+        "Position de la France : la déclaration la plus récente identifiée du Quai d'Orsay sur ce dossier date du 26 novembre, lorsque Paris a « fermement condamné » les attaques répétées des Houthis contre l'Arabie saoudite, notamment contre des infrastructures civiles à Riyad, et appelé l'ensemble des parties à la retenue. Aucune déclaration spécifique à la frappe du 6 décembre contre la tour Al-Faisaliah n'a été identifiée à ce stade.",
+        "Dans la Baltique, l'Estonie a fermé depuis le 1er décembre, pour au moins six mois, ses points de passage terrestres avec la Russie, après avoir évoqué une tentative d'incendie criminel qu'elle attribue à des intérêts liés au Kremlin. Moscou a dénoncé des « actions hostiles » de Tallinn et évoqué la perspective d'une « guerre ouverte » en cas d'escalade, tandis que des responsables estoniens reconnaissent que l'OTAN n'est pas encore pleinement prête à faire face à un scénario de confrontation de grande ampleur dans la région.",
+        "Position de la France : la réaction française a ici été concrète. Le ministre de l'Europe et des Affaires étrangères, Jean-Noël Barrot, s'est rendu début décembre à Narva, à la frontière russo-estonienne, pour afficher le soutien de Paris à Tallinn. Le 4 décembre, le chargé d'affaires de l'ambassade de Russie à Paris a été convoqué au Quai d'Orsay. Le 6 décembre, Jean-Noël Barrot a annoncé que la France allait diviser par deux le nombre de visas touristiques délivrés aux ressortissants russes.",
+        "Sur le dossier ukrainien, les pourparlers se poursuivent à Berlin entre le président Volodymyr Zelensky et les émissaires américains Steve Witkoff et Jared Kushner. La France, le Royaume-Uni, l'Allemagne, l'Italie et la Pologne, aux côtés de Kyiv, de l'Union européenne et de l'OTAN, ont appelé la Russie à engager des discussions au niveau des envoyés spéciaux. Le Kremlin a jugé « problématique » cette participation européenne aux négociations, et a diffusé une prétendue transcription d'un échange entre Emmanuel Macron et le Premier ministre britannique Andy Burnham, que Paris et Londres ont dénoncée comme un faux document fabriqué par Moscou.",
+        "Position de la France : dans une déclaration commune du 4 décembre, l'Élysée et Downing Street ont réclamé la fin des attaques russes contre les populations civiles ukrainiennes. Le gouvernement français affirme avoir « l'assurance totale » que la transcription diffusée par Moscou est falsifiée. Paris table sur la tenue d'une prochaine session de pourparlers à Abou Dhabi, sans date encore arrêtée."
       ],
       "essentiel": [
-        "Gadi Eisenkot affirme pouvoir former un gouvernement israélien sans Netanyahu, vote d'investiture attendu à la Knesset.",
-        "La coalition manque toutefois d'une majorité claire ; l'issue reste incertaine.",
-        "Jean-Noël Barrot avait promis que la diplomatie française garderait son cap, quel que soit le résultat ; pas de réaction spécifique à ce jour.",
-        "Mark Rutte (OTAN) alerte sur le risque qu'une IA perce le chiffrement militaire de l'Alliance plus vite que prévu."
+        "Les Houthis frappent une tour de Riyad pour la cinquième fois depuis novembre ; la dernière condamnation française connue sur ce dossier date du 26 novembre.",
+        "L'Estonie ferme sa frontière avec la Russie : Jean-Noël Barrot se rend à Narva, convoque l'ambassade russe et réduit de moitié les visas touristiques russes.",
+        "Pourparlers Zelensky-émissaires américains à Berlin ; Paris et Londres dénoncent une fausse transcription Macron-Burnham diffusée par Moscou.",
+        "Prochaine session de négociations sur l'Ukraine attendue à Abou Dhabi, sans date fixée."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 3,
       "rubrique": "GEOECONOMIE",
-      "titre": "Puces IA, or russe et métaux stratégiques : la guerre économique s'intensifie",
-      "chapeau": "Des réseaux de contournement font transiter des puces américaines vers la Chine via l'Europe, Moscou tente d'échanger de l'or contre du pétrole pour contourner les sanctions, et Washington cherche à réduire sa dépendance aux métaux chinois.",
+      "titre": "La Fed sous tension, le pétrole sous le choc de la guerre en Iran",
+      "chapeau": "Entre une Réserve fédérale américaine jugée « hawkish » à la veille de sa réunion, des prix du diesel durablement tirés vers le haut par la guerre en Iran et une Banque de Corée qui persiste dans la hausse des taux, la semaine illustre combien la géopolitique continue de façonner les grands équilibres économiques.",
       "dureeLectureMin": 6,
       "corpsArticle": [
-        "Selon plusieurs sources évoquées par la presse économique, des réseaux de contrebande font désormais transiter des puces d'intelligence artificielle américaines (Nvidia) vers la Chine en passant par l'Europe - notamment le Royaume-Uni, la France, l'Allemagne et le Danemark - avant de les réexpédier vers Hong Kong puis la Chine continentale. Ce nouveau circuit serait apparu après le durcissement des contrôles américains sur les routes historiques d'Asie du Sud-Est, les acheteurs européens faisant face à un contrôle moins strict que leurs homologues asiatiques.",
-        "Cette affaire intervient alors que le responsable juridique de Nvidia a rejeté devant la presse l'idée qu'il porterait une « responsabilité ultime » dans le respect des contrôles à l'exportation américains, renvoyant cette responsabilité vers les équipes commerciales du groupe. Aucune action spécifique des douanes françaises visant ce circuit n'a pu être identifiée à ce stade ; les autorités françaises rappellent toutefois de manière générale aux exportateurs leur obligation de vérifier si leurs produits relèvent de la réglementation sur les biens à double usage.",
-        "Sur le volet sanctions, des responsables du groupe de paiements A7, lié au Kremlin et dirigé par l'oligarque moldave en fuite Ilan Shor, ont rencontré des hauts responsables ghanéens - dont le ministre des Finances et le gouverneur de la banque centrale - pour discuter d'un dispositif d'échange d'or contre du pétrole russe. L'objectif affiché serait de transformer le Ghana, premier producteur d'or d'Afrique, en « plateforme de paiement » régionale permettant à Moscou de contourner les sanctions occidentales et de défier la domination financière occidentale.",
-        "Le 4 décembre, la France s'était associée au Royaume-Uni pour une déclaration conjointe visant spécifiquement la « flotte fantôme » de pétroliers utilisée par la Russie pour contourner les sanctions sur ses exportations d'hydrocarbures, dans le cadre d'une conférence ministérielle dédiée à ce sujet. Aucune réaction officielle française distincte, ciblant précisément l'épisode ghanéen rapporté aujourd'hui, n'a cependant été identifiée à ce stade.",
-        "Sur le front commercial, les exportations chinoises ont bondi d'un tiers malgré les pressions de l'Union européenne et des États-Unis, un rapport soulignant que les nouveaux droits de douane américains frapperont Pékin plus durement que d'autres partenaires commerciaux. Dans le même temps, l'industrie textile européenne traverserait une « crise silencieuse », les vêtements chinois détournés du marché américain par les tarifs douaniers inondant désormais le marché européen et provoquant des pertes d'emplois. Enfin, Washington négocierait avec les groupes miniers Glencore et First Quantum la construction d'une fonderie de cuivre sur le sol américain, afin de réduire sa dépendance aux capacités de raffinage chinoises sur les métaux stratégiques."
+        "La Réserve fédérale américaine (Fed) se réunit les 9 et 10 décembre dans un climat jugé « hawkish » par les marchés, qui anticipent un ton plus restrictif sur la trajectoire des taux. Cette perspective a fait grimper le dollar, pesant sur les opérations de portage (« carry trades ») ainsi que sur les devises des pays émergents et exportateurs de matières premières, dont l'attractivité relative diminue à mesure que le billet vert se renforce.",
+        "Sur le marché de l'énergie, les prix du diesel aux Etats-Unis devraient rester élevés en 2027, à plus de 25 % au-dessus de leur niveau d'avant-guerre, les répercussions du conflit avec l'Iran continuant de se faire sentir sur les marchés pétroliers. Le secteur aérien mondial anticipe à ce titre une facture carburant record de 440 milliards de dollars en 2027, tandis que ses profits combinés devraient chuter de plus d'un tiers, à environ 14 milliards de dollars, sous l'effet de cette même crise.",
+        "En Asie, le gouverneur de la Banque de Corée a défendu la poursuite de la hausse des taux d'intérêt - la troisième depuis juillet - malgré l'essor du secteur de l'intelligence artificielle, affirmant vouloir répartir plus largement dans l'économie les gains tirés du boom des semi-conducteurs. Cet arbitrage illustre la difficulté croissante, pour les banques centrales d'Asie du Nord-Est, de concilier stabilité financière et accompagnement d'une croissance tirée par l'IA.",
+        "En Europe, les Etats membres de l'Union européenne s'apprêtent à abandonner un projet de taxe carbone visant les vols au départ du territoire européen, face à l'opposition des compagnies aériennes et de nombreux Etats membres. Ce recul illustre les limites politiques persistantes de la fiscalité climatique appliquée au secteur aérien, alors même que les coûts énergétiques de ce secteur atteignent des niveaux inédits."
       ],
       "essentiel": [
-        "Des puces IA américaines transiteraient par l'Europe (dont la France) pour rejoindre la Chine via Hong Kong, contournant les contrôles.",
-        "Le réseau de paiements lié au Kremlin (A7, Ilan Shor) négocie avec le Ghana un échange or-contre-pétrole pour contourner les sanctions.",
-        "La France et le Royaume-Uni avaient visé, le 4 décembre, la « flotte fantôme » russe lors d'une conférence ministérielle dédiée.",
-        "Exportations chinoises en hausse malgré les tarifs ; Washington cherche à relocaliser le raffinage du cuivre."
+        "La Fed se réunit les 9 et 10 décembre dans un climat jugé hawkish ; le dollar grimpe et pèse sur les devises émergentes.",
+        "Les prix du diesel resteront élevés en 2027 ; facture carburant aérienne mondiale record de 440 milliards de dollars sous l'effet de la guerre en Iran.",
+        "La Banque de Corée poursuit la hausse de ses taux pour répartir les gains du boom de l'IA.",
+        "Les Etats membres de l'UE s'apprêtent à abandonner leur projet de taxe carbone sur les vols."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 4,
       "rubrique": "FRANCE",
-      "titre": "Procès Bolloré, tensions budgétaires et mobilisations sociales de fin d'année",
-      "chapeau": "Alors que le procès pour corruption de Vincent Bolloré s'est ouvert à Paris dans la tension, le gouvernement doit encore composer avec un budget 2027 contesté et un calendrier social chargé en décembre.",
-      "dureeLectureMin": 4,
+      "titre": "Budget 2027, Smic, grèves : l'actualité sociale et politique française",
+      "chapeau": "Entre revalorisation anticipée du Smic, mobilisations syndicales, premières négociations budgétaires tendues et inauguration des nouveaux vitraux de Notre-Dame, la semaine a été dense sur le plan intérieur.",
+      "dureeLectureMin": 5,
       "corpsArticle": [
-        "Le milliardaire français Vincent Bolloré, figure des médias conservateurs, a été frappé par un ancien rival alors qu'il arrivait au tribunal de Paris pour son procès pour corruption. L'audience, ouverte le 7 décembre, concerne des faits anciens (2009-2011) de corruption présumée d'agents publics étrangers liés à l'attribution de concessions portuaires au Togo (Lomé) et en Guinée (Conakry). Vincent Bolloré et ses avocats ont déjà contesté l'impartialité du tribunal parisien, portant le dossier devant la Cour de cassation et la Cour européenne des droits de l'homme ; un co-prévenu, Gilles Alix, est également renvoyé pour des faits similaires au Togo.",
-        "Sur le plan budgétaire, le projet de loi de finances pour 2027, qui visait à contenir le déficit public à 5 % du PIB, a été rejeté en première lecture par l'Assemblée nationale début novembre, son volet recettes ayant été repoussé à l'unanimité. Le budget de fin de gestion 2026 a, lui, été adopté après un compromis en commission mixte, avec un déficit finalement maintenu à 5,4 % du PIB contre un objectif initial de 5 %.",
-        "Le calendrier social de décembre s'annonce chargé : une grève nationale de la fonction publique a eu lieu le 1er décembre pour réclamer de meilleurs salaires, avec un rendez-vous fixé au 11 décembre avec le gouvernement. Un préavis de grève a également été déposé à Aéroports de Paris pour la période du 17 au 20 décembre, en plein début des vacances scolaires, tandis qu'un préavis couvrant EDF, Enedis et RTE resterait actif jusqu'au 31 décembre. Le PCF et La France insoumise ont par ailleurs dénoncé un « chantage » du gouvernement à l'approche d'une réforme devant être présentée le 11 décembre, dont le contenu précis reste à confirmer."
+        "Le gouvernement a procédé, au 1er décembre, à une revalorisation anticipée de 1,6 % du Smic, portant le salaire minimum à 1 502 euros net par mois. Cette mesure est intervenue le même jour que des mobilisations syndicales, à l'appel notamment de la CGT et de la CFDT, organisées dans plus de 150 villes françaises.",
+        "Sur le plan budgétaire, le Premier ministre Sébastien Lecornu a engagé un premier round de négociations avec les groupes parlementaires sur le budget 2027, dans un climat tendu, les parlementaires socialistes se disant notamment insatisfaits de l'état des discussions à ce stade.",
+        "Au Sénat, un amendement allongeant à trois jours le délai de carence dans la fonction publique a été adopté le 1er décembre, suscitant les critiques de la gauche. Une niche parlementaire du groupe RN-UDR est par ailleurs prévue le 10 décembre.",
+        "Plusieurs échéances sociales sont également attendues dans les prochains jours : la prime de Noël 2026 doit être versée le 15 décembre, à l'exception de certains allocataires qui la recevront en janvier. La même date, le 15 décembre, marquera par ailleurs la fin programmée du réseau 2G en France, avec un risque identifié pour le fonctionnement des appels d'urgence automatiques de certains véhicules.",
+        "Sur un plan plus patrimonial, les nouveaux vitraux de Notre-Dame de Paris ont été inaugurés le 7 décembre, marquant une nouvelle étape dans la restauration de la cathédrale après l'incendie de 2019."
       ],
       "essentiel": [
-        "Vincent Bolloré agressé à son arrivée au tribunal de Paris pour son procès sur des faits de corruption au Togo et en Guinée.",
-        "Le volet recettes du budget 2027 a été rejeté par l'Assemblée nationale en première lecture.",
-        "Grève de la fonction publique le 1er décembre, rendez-vous gouvernemental le 11 décembre.",
-        "Préavis de grève à Aéroports de Paris (17-20 décembre) et dans l'énergie (jusqu'au 31 décembre)."
+        "Le Smic est revalorisé par anticipation à 1 502 euros net au 1er décembre ; mobilisations syndicales dans plus de 150 villes le même jour.",
+        "Budget 2027 : premier round de négociations tendu entre Sébastien Lecornu et les groupes parlementaires.",
+        "Niche parlementaire RN-UDR au Sénat le 10 décembre ; prime de Noël versée le 15 décembre.",
+        "Inauguration des nouveaux vitraux de Notre-Dame de Paris le 7 décembre."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 5,
       "rubrique": "REGARD_DIPLOMATE",
-      "titre": "Quand la politique intérieure devient la première variable de la diplomatie",
-      "chapeau": "Un regard réflexif sur les textes du jour.",
-      "dureeLectureMin": 3,
+      "titre": "L'art de distinguer l'acte de son commanditaire",
+      "chapeau": "Entre l'escalade pakistano-afghane, les frappes houthies sur Riyad et la fausse transcription diffusée par Moscou, la journée illustre une même difficulté diplomatique : établir qui répond de quoi, dans un monde saturé d'acteurs déniables.",
+      "dureeLectureMin": 4,
       "corpsArticle": [
-        "Le fil le plus frappant de cette journée n'est pas un seul événement, mais une même mécanique qui se répète d'un continent à l'autre : la politique extérieure se décide de plus en plus dans les coulisses de la politique intérieure. Que Donald Trump suspende, menace ou conditionne l'aide à l'Ukraine à l'issue d'un bras de fer budgétaire à Washington, ou que la France, empêtrée dans le rejet de son propre budget et une séquence sociale tendue, doive articuler ses positions diplomatiques avec une fragilité politique interne, le constat est le même : la crédibilité extérieure d'un État se mesure de moins en moins à ses seules intentions déclarées, et de plus en plus à sa capacité à tenir ses engagements malgré ses propres blocages domestiques. Pour qui lit l'actualité internationale, cela invite à toujours chercher, derrière une annonce diplomatique ou une promesse de soutien militaire, le rapport de forces budgétaire ou parlementaire qui la rend crédible - ou fragile.",
-        "La seconde leçon tient aux limites de la contrainte économique comme instrument de diplomatie. Les sanctions, les contrôles à l'exportation et les embargos ne sont jamais des murs étanches : ce sont des dispositifs qui génèrent, presque mécaniquement, leurs propres circuits de contournement - des puces américaines qui transitent par l'Europe pour rejoindre la Chine, de l'or africain échangé contre du pétrole russe sanctionné. Cette course perpétuelle entre le contrôle et le contournement ne signifie pas que les sanctions sont inutiles : elle rappelle plutôt qu'elles doivent être lues comme un rapport de force dynamique, sans cesse renégocié, plutôt que comme une solution définitive. C'est un point de vue éditorial, non un constat définitif : l'histoire des sanctions économiques montre autant d'exemples de contournements réussis que de cas où l'usure, à long terme, a fini par peser sur le camp sanctionné."
+        "Trois dossiers du jour, en apparence sans lien, partagent une même structure : un acte de violence ou de désinformation est commis par un acteur qui s'en dit non responsable, ou que l'on peine à identifier avec certitude. Au Baloutchistan, c'est un groupe séparatiste qui revendique l'attaque de Reko Diq, tandis qu'Islamabad en tire argument pour frapper un Etat voisin, les talibans afghans, qui démentent toute implication. A Riyad, c'est un mouvement non étatique, les Houthis, qui frappe directement une capitale régionale depuis un territoire qu'il ne contrôle que partiellement. A Paris et à Londres, c'est une puissance qui diffuse un faux document pour semer le doute sur la solidité d'une coalition adverse. Dans les trois cas, la tentation est la même : traiter l'acte déniable comme s'il engageait directement un Etat, au risque de transformer une crise localisée en confrontation interétatique.",
+        "Face à cette difficulté, une leçon de méthode diplomatique garde, à notre sens, toute sa valeur : séparer la vérification des faits de la réponse qu'ils appellent, et calibrer cette dernière à la mesure de ce qui est établi, plutôt qu'à la mesure de l'émotion suscitée. La France semble avoir choisi, dans le dossier estonien, cette voie intermédiaire - déplacement ministériel à Narva, convocation diplomatique, réduction de visas - plutôt qu'une escalade verbale immédiate. Ce n'est là qu'un point de vue éditorial, mais il nous semble que cette discipline de la réponse proportionnée et vérifiable, plus qu'un signe de prudence excessive, reste l'un des outils les plus sûrs pour empêcher qu'un acte déniable ne devienne, par la seule force de la riposte, un acte de guerre pleinement assumé."
       ],
       "essentiel": [
-        "La politique intérieure (budget américain, budget français) pèse de plus en plus directement sur la crédibilité diplomatique extérieure.",
-        "Sanctions et contrôles à l'exportation génèrent mécaniquement leurs propres circuits de contournement.",
-        "Point de vue éditorial : lire la diplomatie du jour suppose de regarder le rapport de force interne qui la sous-tend."
+        "Reko Diq, les frappes houthies et la fausse transcription Macron-Burnham posent la même question : qui répond d'un acte que son auteur présumé nie avoir commandité ?",
+        "La tentation de traiter l'acte déniable comme un acte d'Etat risque de transformer une crise localisée en confrontation interétatique.",
+        "Point de vue éditorial : la réponse proportionnée et vérifiée, plutôt que l'escalade immédiate, reste un outil clé pour contenir ce type de crise."
       ],
       "signature": "L'éditorial du Diplomate"
     }
