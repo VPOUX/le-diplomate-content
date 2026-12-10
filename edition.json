@@ -1,106 +1,98 @@
 {
-  "date": "2026-12-09",
-  "numero": 63,
-  "heureGeneration": "07:50",
+  "date": "2026-12-10",
+  "numero": 64,
+  "heureGeneration": "07:34",
   "sections": [
     {
       "ordre": 1,
       "rubrique": "UNE",
-      "titre": "Pakistan et Afghanistan échangent des frappes après l'attaque de la mine de Reko Diq, Islamabad accuse les talibans afghans",
-      "chapeau": "Après l'attaque meurtrière revendiquée par des séparatistes baloutches contre le gigantesque projet minier de Reko Diq, le Pakistan accuse Kaboul d'en avoir couvert les auteurs et déclenche des frappes transfrontalières qui ont fait plusieurs dizaines de morts.",
-      "dureeLectureMin": 6,
+      "titre": "Guerre en Ukraine : Washington referme la porte à une paix rapide",
+      "chapeau": "Le secrétaire d'État américain Marco Rubio a qualifié Volodymyr Zelensky d'« ingrat » et douté d'un règlement rapide du conflit, quelques jours seulement après la visite du directeur du FBI à Moscou.",
+      "dureeLectureMin": 5,
       "corpsArticle": [
-        "Le 4 décembre, des hommes armés ont attaqué le camp du gigantesque projet minier de cuivre et d'or de Reko Diq, dans le district de Chagai, au Baloutchistan pakistanais, près des frontières afghane et iranienne. L'attaque a été revendiquée par le Front de libération du Baloutchistan (BLF), tandis que les autorités provinciales ont d'abord attribué le raid à l'Armée de libération du Baloutchistan (BLA). Les bilans varient selon les sources, entre cinq et huit morts, dont plusieurs étrangers, et des dizaines de personnes prises en otage avant qu'une opération de sécurité ne permette l'évacuation de près de 950 personnes. L'opérateur Barrick Mining a suspendu l'ensemble de ses activités sur le site.",
-        "Dans les jours qui ont suivi, Islamabad a franchi un pas supplémentaire en accusant les autorités talibanes afghanes d'avoir couvert, voire facilité, les auteurs de l'attaque. Cette accusation a déclenché une série de frappes transfrontalières entre les deux pays, qui se sont mutuellement visés par des tirs d'artillerie et des raids aériens. Selon la presse internationale, ces échanges ont fait plusieurs dizaines de morts de part et d'autre de la frontière. Kaboul rejette toute responsabilité dans l'attaque de Reko Diq, qui reste revendiquée par des groupes séparatistes baloutches et non par les talibans afghans.",
-        "Cette flambée s'inscrit dans une dégradation bien plus ancienne des relations entre les deux pays, engagée depuis l'automne 2025 : fermeture quasi totale de leur frontière commune, effondrement d'environ 95 % du commerce bilatéral sur l'exercice 2026 par rapport à l'année précédente, et plusieurs centaines de morts civils recensés par la mission des Nations unies en Afghanistan depuis octobre 2025. Islamabad accuse régulièrement Kaboul d'héberger des combattants du Tehrik-i-Taliban Pakistan (TTP), ce que les autorités afghanes démentent systématiquement.",
-        "L'enjeu dépasse la seule sécurité régionale : Reko Diq est l'un des plus grands gisements de cuivre et d'or non exploités au monde, un projet dans lequel des investisseurs américains, dont certains proches de l'administration Trump, ont des intérêts directs. La paralysie du site, conjuguée à l'escalade militaire, fragilise un pan des chaînes d'approvisionnement mondiales en matières premières critiques, ajoutant une dimension économique à une crise avant tout sécuritaire.",
-        "Position de la France : aucune réaction officielle française n'a été identifiée à ce stade concernant cette nouvelle escalade de frappes transfrontalières entre le Pakistan et l'Afghanistan."
+        "Après plusieurs semaines d'optimisme affiché par l'administration américaine autour d'un plan de paix en vingt points, le ton a brutalement changé. Marco Rubio a qualifié le président ukrainien Volodymyr Zelensky d'« ingrat » et minimisé les chances d'un règlement rapide de la guerre que mène la Russie contre l'Ukraine depuis près de quatre ans. Ces propos interviennent quelques jours après une visite à Moscou du directeur du FBI, signe que les canaux de discussion avec le Kremlin restent actifs en parallèle des négociations avec Kyiv.",
+        "Ce raidissement tranche avec les annonces de « progrès significatifs » faites par Kyiv début décembre sur plusieurs volets du plan de paix négocié avec les émissaires américains Steve Witkoff et Jared Kushner, notamment sur la reconstruction. Le point le plus sensible demeure celui des garanties de sécurité et des questions territoriales, sur lesquelles aucun consensus n'a pour l'instant été trouvé entre Washington, Kyiv et Moscou.",
+        "Selon des sources rapportées par Reuters, Marco Rubio aurait par ailleurs indiqué à des alliés de l'OTAN réunis à Bruxelles que la Russie ne semblait pas sérieusement engagée dans la recherche d'un accord, en contradiction apparente avec les déclarations plus optimistes du président Donald Trump et de ses négociateurs. Ce double discours illustre les tensions internes à l'administration américaine sur la meilleure stratégie à adopter face au Kremlin.",
+        "Sur le terrain, le chef d'état-major ukrainien évoque une ligne de front qui se serait « stabilisée », sans que cela ne traduise un apaisement : les frappes russes, notamment sur la région de Zaporijjia, se poursuivent.",
+        "Position de la France : dans une déclaration conjointe du 6 décembre avec l'Estonie, la Lettonie et la Lituanie, Paris a réaffirmé le droit fondamental de l'Ukraine à se défendre face à « la guerre d'agression illégale de la Russie », insisté sur la nécessité de garanties de sécurité solides adossées à la Coalition des volontaires, et appelé au financement des besoins urgents de Kyiv. Le ministère de l'Europe et des Affaires étrangères avait également convoqué le chargé d'affaires de l'ambassade de Russie à Paris le 4 décembre. Aucune réaction officielle française spécifique aux propos de Marco Rubio sur Volodymyr Zelensky n'a été identifiée à ce stade."
       ],
       "essentiel": [
-        "Attaque séparatiste baloutche contre le mega-projet minier de Reko Diq le 4 décembre ; Barrick Mining suspend ses opérations.",
-        "Islamabad accuse les talibans afghans d'avoir couvert les assaillants, déclenchant des frappes transfrontalières ayant fait plusieurs dizaines de morts.",
-        "Dégradation continue depuis l'automne 2025 : frontière fermée, commerce bilatéral effondré, centaines de morts civils.",
-        "Aucune réaction officielle française identifiée à ce stade."
+        "Marco Rubio juge Zelensky « ingrat » et doute d'une paix rapide",
+        "La visite du directeur du FBI à Moscou brouille la lecture des négociations",
+        "Garanties de sécurité et questions territoriales restent sans consensus",
+        "La France réaffirme son soutien à l'Ukraine dans une déclaration avec les pays baltes"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 2,
       "rubrique": "GEOPOLITIQUE",
-      "titre": "Yémen, Baltique, Ukraine : trois foyers de tension sous le regard de Paris",
-      "chapeau": "Une nouvelle frappe houthie sur Riyad, la fermeture de la frontière russo-estonienne et la poursuite des pourparlers de Berlin sur l'Ukraine dessinent une semaine chargée pour la diplomatie française.",
-      "dureeLectureMin": 8,
+      "titre": "Allemagne, Colombie, détroit d'Ormuz : les autres fronts de la semaine",
+      "dureeLectureMin": 6,
       "corpsArticle": [
-        "En Arabie saoudite, un drone houthi a frappé le 6 décembre la tour Al-Faisaliah, en plein centre de Riyad, un immeuble emblématique du quartier d'affaires de la capitale. Il s'agit de la cinquième frappe houthie visant une tour de bureaux de Riyad depuis novembre, après celles contre le siège de l'Aramco puis contre la tour du Fonds public d'investissement (PIF) le 24 novembre, cette dernière ayant blessé onze personnes. Les Houthis affirment avoir visé la tour en réponse à des menaces saoudiennes de frappes sur Sanaa, la capitale tenue par le mouvement au Yémen.",
-        "Position de la France : la déclaration la plus récente identifiée du Quai d'Orsay sur ce dossier date du 26 novembre, lorsque Paris a « fermement condamné » les attaques répétées des Houthis contre l'Arabie saoudite, notamment contre des infrastructures civiles à Riyad, et appelé l'ensemble des parties à la retenue. Aucune déclaration spécifique à la frappe du 6 décembre contre la tour Al-Faisaliah n'a été identifiée à ce stade.",
-        "Dans la Baltique, l'Estonie a fermé depuis le 1er décembre, pour au moins six mois, ses points de passage terrestres avec la Russie, après avoir évoqué une tentative d'incendie criminel qu'elle attribue à des intérêts liés au Kremlin. Moscou a dénoncé des « actions hostiles » de Tallinn et évoqué la perspective d'une « guerre ouverte » en cas d'escalade, tandis que des responsables estoniens reconnaissent que l'OTAN n'est pas encore pleinement prête à faire face à un scénario de confrontation de grande ampleur dans la région.",
-        "Position de la France : la réaction française a ici été concrète. Le ministre de l'Europe et des Affaires étrangères, Jean-Noël Barrot, s'est rendu début décembre à Narva, à la frontière russo-estonienne, pour afficher le soutien de Paris à Tallinn. Le 4 décembre, le chargé d'affaires de l'ambassade de Russie à Paris a été convoqué au Quai d'Orsay. Le 6 décembre, Jean-Noël Barrot a annoncé que la France allait diviser par deux le nombre de visas touristiques délivrés aux ressortissants russes.",
-        "Sur le dossier ukrainien, les pourparlers se poursuivent à Berlin entre le président Volodymyr Zelensky et les émissaires américains Steve Witkoff et Jared Kushner. La France, le Royaume-Uni, l'Allemagne, l'Italie et la Pologne, aux côtés de Kyiv, de l'Union européenne et de l'OTAN, ont appelé la Russie à engager des discussions au niveau des envoyés spéciaux. Le Kremlin a jugé « problématique » cette participation européenne aux négociations, et a diffusé une prétendue transcription d'un échange entre Emmanuel Macron et le Premier ministre britannique Andy Burnham, que Paris et Londres ont dénoncée comme un faux document fabriqué par Moscou.",
-        "Position de la France : dans une déclaration commune du 4 décembre, l'Élysée et Downing Street ont réclamé la fin des attaques russes contre les populations civiles ukrainiennes. Le gouvernement français affirme avoir « l'assurance totale » que la transcription diffusée par Moscou est falsifiée. Paris table sur la tenue d'une prochaine session de pourparlers à Abou Dhabi, sans date encore arrêtée."
+        "En Allemagne, Ulrich Siegmund, chef de la branche locale de l'AfD, a été élu ministre-président de Saxe-Anhalt par le parlement régional, devenant le premier responsable d'extrême droite à diriger un Land depuis la chute du régime nazi. Ce scrutin interne confirme la victoire électorale du parti obtenue en septembre avec 44 % des voix, et plusieurs commentaires qualifient l'événement de « point de bascule alarmant » pour la démocratie d'après-guerre. Le chancelier Friedrich Merz est appelé à démontrer, par l'action gouvernementale fédérale, que les partis traditionnels peuvent encore apporter des résultats concrets face à la progression de l'extrême droite.",
+        "Position de la France : au moment de la victoire électorale de l'AfD en septembre, le ministre délégué chargé de l'Europe, Benjamin Haddad, avait évoqué un « moment grave pour l'Europe ». Aucune réaction officielle française spécifique à l'élection d'Ulrich Siegmund comme ministre-président n'a été identifiée à ce stade.",
+        "En Colombie, le président Abelardo de la Espriella affirme avoir été la cible d'une attaque de drone qu'il qualifie de « narco-terroriste » et a déployé 300 militaires supplémentaires dans la ville de Pasto, dans le sud du pays, en réponse. Cet épisode s'inscrit dans une forte intensification des attaques de drones attribuées à des groupes armés (ELN notamment) depuis l'arrivée au pouvoir du président, dont la politique de fermeté — bombardements aériens, ruptures diplomatiques avec Cuba et le Nicaragua — suscite des critiques jusque dans les rangs d'anciens diplomates colombiens.",
+        "Position de la France : aucune réaction officielle française n'a été identifiée à ce stade concernant cette attaque ni la politique de sécurité du président colombien.",
+        "Au Moyen-Orient, les autorités américaines ont demandé aux armateurs internationaux de prendre davantage de risques pour continuer à acheminer du pétrole brut à travers le détroit d'Ormuz, malgré la persistance des attaques iraniennes contre la navigation commerciale. La France avait, plus tôt dans l'année, porté une ligne constante sur ce dossier : rejet de tout blocus, de tout chantage et de tout péage sur un détroit international, rappel du droit de la mer, et proposition — avec le Royaume-Uni — d'une mission défensive destinée à protéger la navigation marchande et à conduire des opérations de déminage, sans rechercher d'affrontement direct avec Téhéran.",
+        "Position de la France : en l'absence de déclaration plus récente, cette position défendue par le ministre de l'Europe et des Affaires étrangères Jean-Noël Barrot au cours de l'année demeure la référence ; aucune réaction officielle française spécifique à l'appel américain lancé aux armateurs n'a été identifiée à ce stade."
       ],
       "essentiel": [
-        "Les Houthis frappent une tour de Riyad pour la cinquième fois depuis novembre ; la dernière condamnation française connue sur ce dossier date du 26 novembre.",
-        "L'Estonie ferme sa frontière avec la Russie : Jean-Noël Barrot se rend à Narva, convoque l'ambassade russe et réduit de moitié les visas touristiques russes.",
-        "Pourparlers Zelensky-émissaires américains à Berlin ; Paris et Londres dénoncent une fausse transcription Macron-Burnham diffusée par Moscou.",
-        "Prochaine session de négociations sur l'Ukraine attendue à Abou Dhabi, sans date fixée."
+        "Ulrich Siegmund (AfD) élu ministre-président de Saxe-Anhalt, une première depuis 1945",
+        "Le président colombien de la Espriella dit avoir été visé par un drone, renforce la présence militaire à Pasto",
+        "Washington presse les armateurs de braver le risque iranien dans le détroit d'Ormuz",
+        "Sur les trois dossiers, aucune réaction officielle française récente et spécifique n'a été identifiée"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 3,
       "rubrique": "GEOECONOMIE",
-      "titre": "La Fed sous tension, le pétrole sous le choc de la guerre en Iran",
-      "chapeau": "Entre une Réserve fédérale américaine jugée « hawkish » à la veille de sa réunion, des prix du diesel durablement tirés vers le haut par la guerre en Iran et une Banque de Corée qui persiste dans la hausse des taux, la semaine illustre combien la géopolitique continue de façonner les grands équilibres économiques.",
-      "dureeLectureMin": 6,
+      "titre": "Fed restrictive, chips sous surveillance et risque de « shutdown » à Washington",
+      "dureeLectureMin": 5,
       "corpsArticle": [
-        "La Réserve fédérale américaine (Fed) se réunit les 9 et 10 décembre dans un climat jugé « hawkish » par les marchés, qui anticipent un ton plus restrictif sur la trajectoire des taux. Cette perspective a fait grimper le dollar, pesant sur les opérations de portage (« carry trades ») ainsi que sur les devises des pays émergents et exportateurs de matières premières, dont l'attractivité relative diminue à mesure que le billet vert se renforce.",
-        "Sur le marché de l'énergie, les prix du diesel aux Etats-Unis devraient rester élevés en 2027, à plus de 25 % au-dessus de leur niveau d'avant-guerre, les répercussions du conflit avec l'Iran continuant de se faire sentir sur les marchés pétroliers. Le secteur aérien mondial anticipe à ce titre une facture carburant record de 440 milliards de dollars en 2027, tandis que ses profits combinés devraient chuter de plus d'un tiers, à environ 14 milliards de dollars, sous l'effet de cette même crise.",
-        "En Asie, le gouverneur de la Banque de Corée a défendu la poursuite de la hausse des taux d'intérêt - la troisième depuis juillet - malgré l'essor du secteur de l'intelligence artificielle, affirmant vouloir répartir plus largement dans l'économie les gains tirés du boom des semi-conducteurs. Cet arbitrage illustre la difficulté croissante, pour les banques centrales d'Asie du Nord-Est, de concilier stabilité financière et accompagnement d'une croissance tirée par l'IA.",
-        "En Europe, les Etats membres de l'Union européenne s'apprêtent à abandonner un projet de taxe carbone visant les vols au départ du territoire européen, face à l'opposition des compagnies aériennes et de nombreux Etats membres. Ce recul illustre les limites politiques persistantes de la fiscalité climatique appliquée au secteur aérien, alors même que les coûts énergétiques de ce secteur atteignent des niveaux inédits."
+        "Aux États-Unis, la perspective d'une fermeture partielle de l'administration fédérale (« shutdown ») se précise, le Sénat campant sur l'exigence d'un accord de financement global avant d'éviter la rupture budgétaire. Ce bras de fer budgétaire s'ajoute à un climat déjà marqué par la prudence des marchés après la dernière décision de la Réserve fédérale, jugée restrictive malgré une baisse de taux, les projections des gouverneurs pour 2027 limitant les anticipations de nouvel assouplissement. La chute des cryptomonnaies qui a suivi — illustrée par le pari de 2,5 milliards de dollars sur le bitcoin du groupe média de Donald Trump, aujourd'hui en difficulté — accentue la nervosité sur les marchés financiers mondiaux.",
+        "Sur le front des technologies stratégiques, le Department of Justice américain a inculpé un homme d'affaires chinois accusé d'avoir participé, avec un cofondateur de Super Micro, à la contrebande de puces avancées Nvidia vers la Chine au profit de la société singapourienne Megaspeed. L'acte d'accusation évoque des liens avec une entreprise chinoise fabriquant des composants pour des systèmes de missiles et de radars, ainsi qu'avec un conglomérat technologique lié à l'armée chinoise. Washington affirme par ailleurs que des acteurs étrangers « ciblent activement » les grandes entreprises d'intelligence artificielle américaines, dans un climat de compétition technologique qui structure de plus en plus les relations entre grandes puissances.",
+        "Dans l'Union européenne, les États membres s'orientent vers l'abandon de nouvelles taxes carbone sur les vols, un choix révélateur des tensions persistantes entre ambitions climatiques et compétitivité du secteur aérien, sur fond de pressions économiques plus larges liées à l'énergie et aux chaînes d'approvisionnement mondiales."
       ],
       "essentiel": [
-        "La Fed se réunit les 9 et 10 décembre dans un climat jugé hawkish ; le dollar grimpe et pèse sur les devises émergentes.",
-        "Les prix du diesel resteront élevés en 2027 ; facture carburant aérienne mondiale record de 440 milliards de dollars sous l'effet de la guerre en Iran.",
-        "La Banque de Corée poursuit la hausse de ses taux pour répartir les gains du boom de l'IA.",
-        "Les Etats membres de l'UE s'apprêtent à abandonner leur projet de taxe carbone sur les vols."
+        "Risque de \"shutdown\" fédéral aux États-Unis, le Sénat exige un accord budgétaire global",
+        "Fed restrictive : taux baissés mais trajectoire 2027 resserrée, marchés nerveux, bitcoin en chute",
+        "Un homme d'affaires chinois inculpé dans l'affaire de contrebande de puces Nvidia liée à Megaspeed",
+        "L'UE recule sur de nouvelles taxes carbone sur les vols"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 4,
       "rubrique": "FRANCE",
-      "titre": "Budget 2027, Smic, grèves : l'actualité sociale et politique française",
-      "chapeau": "Entre revalorisation anticipée du Smic, mobilisations syndicales, premières négociations budgétaires tendues et inauguration des nouveaux vitraux de Notre-Dame, la semaine a été dense sur le plan intérieur.",
-      "dureeLectureMin": 5,
+      "titre": "Budget 2027 au Sénat, prime de Noël et fin de la 2G : l'actualité du pays",
+      "dureeLectureMin": 4,
       "corpsArticle": [
-        "Le gouvernement a procédé, au 1er décembre, à une revalorisation anticipée de 1,6 % du Smic, portant le salaire minimum à 1 502 euros net par mois. Cette mesure est intervenue le même jour que des mobilisations syndicales, à l'appel notamment de la CGT et de la CFDT, organisées dans plus de 150 villes françaises.",
-        "Sur le plan budgétaire, le Premier ministre Sébastien Lecornu a engagé un premier round de négociations avec les groupes parlementaires sur le budget 2027, dans un climat tendu, les parlementaires socialistes se disant notamment insatisfaits de l'état des discussions à ce stade.",
-        "Au Sénat, un amendement allongeant à trois jours le délai de carence dans la fonction publique a été adopté le 1er décembre, suscitant les critiques de la gauche. Une niche parlementaire du groupe RN-UDR est par ailleurs prévue le 10 décembre.",
-        "Plusieurs échéances sociales sont également attendues dans les prochains jours : la prime de Noël 2026 doit être versée le 15 décembre, à l'exception de certains allocataires qui la recevront en janvier. La même date, le 15 décembre, marquera par ailleurs la fin programmée du réseau 2G en France, avec un risque identifié pour le fonctionnement des appels d'urgence automatiques de certains véhicules.",
-        "Sur un plan plus patrimonial, les nouveaux vitraux de Notre-Dame de Paris ont été inaugurés le 7 décembre, marquant une nouvelle étape dans la restauration de la cathédrale après l'incendie de 2019."
+        "Le projet de budget 2027 poursuit son parcours parlementaire mouvementé : après un vote attendu au Sénat début décembre, une commission mixte paritaire doit désormais tenter de dégager un compromis entre les deux chambres. Ce calendrier budgétaire s'inscrit dans un climat social tendu, après plusieurs journées de grève et de mobilisation à l'automne, notamment chez les agents publics et dans l'éducation, contre le gel des salaires et les restrictions annoncées.",
+        "Sur le plan social, la prime de Noël 2026 doit être versée à partir du 15 décembre à la plupart des bénéficiaires de minima sociaux, certains allocataires devant toutefois attendre le mois de janvier pour la recevoir, selon leur situation administrative.",
+        "Enfin, l'extinction programmée du réseau 2G en France, également fixée au 15 décembre, suscite des inquiétudes : plusieurs dispositifs d'appel d'urgence embarqués dans des véhicules plus anciens reposent encore sur cette technologie et pourraient devenir inopérants, incitant les autorités et constructeurs à rappeler aux usagers concernés de vérifier la compatibilité de leur équipement."
       ],
       "essentiel": [
-        "Le Smic est revalorisé par anticipation à 1 502 euros net au 1er décembre ; mobilisations syndicales dans plus de 150 villes le même jour.",
-        "Budget 2027 : premier round de négociations tendu entre Sébastien Lecornu et les groupes parlementaires.",
-        "Niche parlementaire RN-UDR au Sénat le 10 décembre ; prime de Noël versée le 15 décembre.",
-        "Inauguration des nouveaux vitraux de Notre-Dame de Paris le 7 décembre."
+        "Budget 2027 : après le Sénat, une commission mixte paritaire doit chercher un compromis",
+        "Prime de Noël versée dès le 15 décembre, avec des exceptions reportées à janvier",
+        "Fin de la 2G le 15 décembre : risque pour certains appels d'urgence automobiles"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 5,
       "rubrique": "REGARD_DIPLOMATE",
-      "titre": "L'art de distinguer l'acte de son commanditaire",
-      "chapeau": "Entre l'escalade pakistano-afghane, les frappes houthies sur Riyad et la fausse transcription diffusée par Moscou, la journée illustre une même difficulté diplomatique : établir qui répond de quoi, dans un monde saturé d'acteurs déniables.",
-      "dureeLectureMin": 4,
+      "titre": "Entre annonces et réalité : la discipline du doute diplomatique",
+      "dureeLectureMin": 3,
       "corpsArticle": [
-        "Trois dossiers du jour, en apparence sans lien, partagent une même structure : un acte de violence ou de désinformation est commis par un acteur qui s'en dit non responsable, ou que l'on peine à identifier avec certitude. Au Baloutchistan, c'est un groupe séparatiste qui revendique l'attaque de Reko Diq, tandis qu'Islamabad en tire argument pour frapper un Etat voisin, les talibans afghans, qui démentent toute implication. A Riyad, c'est un mouvement non étatique, les Houthis, qui frappe directement une capitale régionale depuis un territoire qu'il ne contrôle que partiellement. A Paris et à Londres, c'est une puissance qui diffuse un faux document pour semer le doute sur la solidité d'une coalition adverse. Dans les trois cas, la tentation est la même : traiter l'acte déniable comme s'il engageait directement un Etat, au risque de transformer une crise localisée en confrontation interétatique.",
-        "Face à cette difficulté, une leçon de méthode diplomatique garde, à notre sens, toute sa valeur : séparer la vérification des faits de la réponse qu'ils appellent, et calibrer cette dernière à la mesure de ce qui est établi, plutôt qu'à la mesure de l'émotion suscitée. La France semble avoir choisi, dans le dossier estonien, cette voie intermédiaire - déplacement ministériel à Narva, convocation diplomatique, réduction de visas - plutôt qu'une escalade verbale immédiate. Ce n'est là qu'un point de vue éditorial, mais il nous semble que cette discipline de la réponse proportionnée et vérifiable, plus qu'un signe de prudence excessive, reste l'un des outils les plus sûrs pour empêcher qu'un acte déniable ne devienne, par la seule force de la riposte, un acte de guerre pleinement assumé."
+        "La journée illustre un écart classique en diplomatie entre le rythme des annonces et celui des faits. En quelques jours, le même dossier ukrainien est passé de « progrès significatifs » revendiqués par Kyiv à un doute ouvertement exprimé par le secrétaire d'État américain sur la volonté russe de conclure. Ce balancement n'est pas un accident de communication : il traduit la coexistence, au sein même des administrations, de lignes diplomatiques concurrentes — celle qui veut vendre un succès proche, et celle qui doit gérer les lenteurs réelles des négociations et le rapport de force sur le terrain. Lire un communiqué de paix exige donc de distinguer ce qui relève de l'étape de processus de ce qui relève du résultat acquis.",
+        "Cette prudence vaut aussi pour les bascules politiques intérieures qui ont, elles, des répercussions diplomatiques différées : l'installation d'un gouvernement régional d'extrême droite en Allemagne ne change rien, dans l'instant, aux alliances européennes, mais elle redessine le terrain sur lequel se négocieront, dans les mois qui viennent, le soutien à l'Ukraine, la politique migratoire ou la trajectoire budgétaire de l'Union. C'est une leçon ancienne de l'analyse diplomatique, et c'est un point de vue, non un fait : les ruptures qui comptent vraiment se jouent rarement le jour où elles sont annoncées, mais dans la durée qui suit, lorsque les postures retombent et que les intérêts, eux, demeurent."
       ],
       "essentiel": [
-        "Reko Diq, les frappes houthies et la fausse transcription Macron-Burnham posent la même question : qui répond d'un acte que son auteur présumé nie avoir commandité ?",
-        "La tentation de traiter l'acte déniable comme un acte d'Etat risque de transformer une crise localisée en confrontation interétatique.",
-        "Point de vue éditorial : la réponse proportionnée et vérifiée, plutôt que l'escalade immédiate, reste un outil clé pour contenir ce type de crise."
+        "Point de vue éditorial : distinguer l'annonce diplomatique du résultat effectif",
+        "L'exemple ukrainien illustre la coexistence de lignes concurrentes au sein d'une même administration",
+        "Les bascules politiques intérieures pèsent sur la diplomatie dans la durée, pas dans l'instant"
       ],
       "signature": "L'éditorial du Diplomate"
     }
