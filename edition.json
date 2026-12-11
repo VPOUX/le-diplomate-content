@@ -1,98 +1,100 @@
 {
-  "date": "2026-12-10",
-  "numero": 64,
-  "heureGeneration": "07:34",
+  "date": "2026-12-11",
+  "numero": 65,
+  "heureGeneration": "07:35",
   "sections": [
     {
       "ordre": 1,
       "rubrique": "UNE",
-      "titre": "Guerre en Ukraine : Washington referme la porte à une paix rapide",
-      "chapeau": "Le secrétaire d'État américain Marco Rubio a qualifié Volodymyr Zelensky d'« ingrat » et douté d'un règlement rapide du conflit, quelques jours seulement après la visite du directeur du FBI à Moscou.",
+      "titre": "Israël : Gadi Eisenkot renverse Netanyahou après un vote de confiance à la Knesset",
+      "chapeau": "Le général de réserve a obtenu, dans la nuit de mercredi à jeudi, le soutien d'une majorité étroite de la Knesset pour former un gouvernement d'union minoritaire, mettant fin à plus de trois ans de pouvoir ultranationaliste à Jérusalem.",
       "dureeLectureMin": 5,
       "corpsArticle": [
-        "Après plusieurs semaines d'optimisme affiché par l'administration américaine autour d'un plan de paix en vingt points, le ton a brutalement changé. Marco Rubio a qualifié le président ukrainien Volodymyr Zelensky d'« ingrat » et minimisé les chances d'un règlement rapide de la guerre que mène la Russie contre l'Ukraine depuis près de quatre ans. Ces propos interviennent quelques jours après une visite à Moscou du directeur du FBI, signe que les canaux de discussion avec le Kremlin restent actifs en parallèle des négociations avec Kyiv.",
-        "Ce raidissement tranche avec les annonces de « progrès significatifs » faites par Kyiv début décembre sur plusieurs volets du plan de paix négocié avec les émissaires américains Steve Witkoff et Jared Kushner, notamment sur la reconstruction. Le point le plus sensible demeure celui des garanties de sécurité et des questions territoriales, sur lesquelles aucun consensus n'a pour l'instant été trouvé entre Washington, Kyiv et Moscou.",
-        "Selon des sources rapportées par Reuters, Marco Rubio aurait par ailleurs indiqué à des alliés de l'OTAN réunis à Bruxelles que la Russie ne semblait pas sérieusement engagée dans la recherche d'un accord, en contradiction apparente avec les déclarations plus optimistes du président Donald Trump et de ses négociateurs. Ce double discours illustre les tensions internes à l'administration américaine sur la meilleure stratégie à adopter face au Kremlin.",
-        "Sur le terrain, le chef d'état-major ukrainien évoque une ligne de front qui se serait « stabilisée », sans que cela ne traduise un apaisement : les frappes russes, notamment sur la région de Zaporijjia, se poursuivent.",
-        "Position de la France : dans une déclaration conjointe du 6 décembre avec l'Estonie, la Lettonie et la Lituanie, Paris a réaffirmé le droit fondamental de l'Ukraine à se défendre face à « la guerre d'agression illégale de la Russie », insisté sur la nécessité de garanties de sécurité solides adossées à la Coalition des volontaires, et appelé au financement des besoins urgents de Kyiv. Le ministère de l'Europe et des Affaires étrangères avait également convoqué le chargé d'affaires de l'ambassade de Russie à Paris le 4 décembre. Aucune réaction officielle française spécifique aux propos de Marco Rubio sur Volodymyr Zelensky n'a été identifiée à ce stade."
+        "Gadi Eisenkot, ancien chef d'état-major devenu chef de l'opposition, a obtenu mercredi soir la confiance de la Knesset pour son « gouvernement d'urgence », avec une majorité d'une seule voix. Ce vote met fin au règne de Benjamin Netanyahou, Premier ministre presque sans interruption depuis 2009, et scelle la dissolution de la coalition la plus à droite de l'histoire du pays, dominée depuis trois ans par des partis ultranationalistes.",
+        "La coalition d'Eisenkot rassemble cinq partis, de la gauche sioniste au centre-droit, avec le soutien extérieur, sans participation formelle, du parti arabe Raam. L'accord n'a été finalisé qu'à la dernière minute avec le parti ultra-orthodoxe Union Torah unifiée, et un député du propre parti d'Eisenkot a dû démissionner pour permettre son remplacement par un suppléant favorable au nouveau gouvernement. Le Likoud de Netanyahou a dénoncé une coalition « dominée par des partenaires qui soutiennent le terrorisme ».",
+        "Eisenkot a promis de travailler à « réparer » l'image internationale d'Israël, trois ans après le début de la guerre à Gaza et dans un contexte de tensions persistantes avec plusieurs alliés européens. Netanyahou, qui reste Premier ministre par intérim jusqu'à l'investiture formelle du nouveau gouvernement, a prévenu que son retrait n'était pas définitif. Donald Trump a eu un échange direct avec le nouveau dirigeant israélien, signe que Washington entend observer de près la solidité de ce gouvernement minoritaire, qui resterait exposé au risque d'élections anticipées s'il ne parvenait pas à élargir sa base parlementaire.",
+        "Position de la France : le ministre de l'Europe et des Affaires étrangères, Jean-Noël Barrot, a salué la fin de ce qu'il a qualifié de « gouvernement Netanyahou le plus extrémiste de l'histoire d'Israël ». Paris affiche l'espoir de reconstruire une relation bilatérale mise à mal par plusieurs années de désaccords sur le dossier palestinien et la politique de colonisation."
       ],
       "essentiel": [
-        "Marco Rubio juge Zelensky « ingrat » et doute d'une paix rapide",
-        "La visite du directeur du FBI à Moscou brouille la lecture des négociations",
-        "Garanties de sécurité et questions territoriales restent sans consensus",
-        "La France réaffirme son soutien à l'Ukraine dans une déclaration avec les pays baltes"
+        "Gadi Eisenkot obtient la confiance de la Knesset à une voix de majorité et succède à Netanyahou.",
+        "Sa coalition rassemble cinq partis, de la gauche à la droite modérée, avec le soutien extérieur d'un parti arabe.",
+        "Netanyahou, Premier ministre quasi continu depuis 2009, reste en poste par intérim et promet de revenir.",
+        "La France salue la fin du gouvernement le plus à droite de l'histoire d'Israël et espère relancer le dialogue bilatéral."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 2,
       "rubrique": "GEOPOLITIQUE",
-      "titre": "Allemagne, Colombie, détroit d'Ormuz : les autres fronts de la semaine",
-      "dureeLectureMin": 6,
+      "titre": "Flanc est de l'OTAN, attentat à Pasto : les autres fronts de la semaine",
+      "chapeau": "",
+      "dureeLectureMin": 4,
       "corpsArticle": [
-        "En Allemagne, Ulrich Siegmund, chef de la branche locale de l'AfD, a été élu ministre-président de Saxe-Anhalt par le parlement régional, devenant le premier responsable d'extrême droite à diriger un Land depuis la chute du régime nazi. Ce scrutin interne confirme la victoire électorale du parti obtenue en septembre avec 44 % des voix, et plusieurs commentaires qualifient l'événement de « point de bascule alarmant » pour la démocratie d'après-guerre. Le chancelier Friedrich Merz est appelé à démontrer, par l'action gouvernementale fédérale, que les partis traditionnels peuvent encore apporter des résultats concrets face à la progression de l'extrême droite.",
-        "Position de la France : au moment de la victoire électorale de l'AfD en septembre, le ministre délégué chargé de l'Europe, Benjamin Haddad, avait évoqué un « moment grave pour l'Europe ». Aucune réaction officielle française spécifique à l'élection d'Ulrich Siegmund comme ministre-président n'a été identifiée à ce stade.",
-        "En Colombie, le président Abelardo de la Espriella affirme avoir été la cible d'une attaque de drone qu'il qualifie de « narco-terroriste » et a déployé 300 militaires supplémentaires dans la ville de Pasto, dans le sud du pays, en réponse. Cet épisode s'inscrit dans une forte intensification des attaques de drones attribuées à des groupes armés (ELN notamment) depuis l'arrivée au pouvoir du président, dont la politique de fermeté — bombardements aériens, ruptures diplomatiques avec Cuba et le Nicaragua — suscite des critiques jusque dans les rangs d'anciens diplomates colombiens.",
-        "Position de la France : aucune réaction officielle française n'a été identifiée à ce stade concernant cette attaque ni la politique de sécurité du président colombien.",
-        "Au Moyen-Orient, les autorités américaines ont demandé aux armateurs internationaux de prendre davantage de risques pour continuer à acheminer du pétrole brut à travers le détroit d'Ormuz, malgré la persistance des attaques iraniennes contre la navigation commerciale. La France avait, plus tôt dans l'année, porté une ligne constante sur ce dossier : rejet de tout blocus, de tout chantage et de tout péage sur un détroit international, rappel du droit de la mer, et proposition — avec le Royaume-Uni — d'une mission défensive destinée à protéger la navigation marchande et à conduire des opérations de déminage, sans rechercher d'affrontement direct avec Téhéran.",
-        "Position de la France : en l'absence de déclaration plus récente, cette position défendue par le ministre de l'Europe et des Affaires étrangères Jean-Noël Barrot au cours de l'année demeure la référence ; aucune réaction officielle française spécifique à l'appel américain lancé aux armateurs n'a été identifiée à ce stade."
+        "Selon le Financial Times, Berlin négocie avec la Pologne et la Roumanie l'installation sur leur sol de radars à longue portée destinés à renforcer la défense antimissile du flanc oriental de l'Alliance atlantique face à la Russie. Cette initiative s'ajoute à une présence militaire allemande déjà croissante dans ces pays et traduit une volonté européenne de bâtir une capacité de dissuasion moins dépendante des moyens américains. Position de la France : aucune réaction officielle française n'a été identifiée à ce stade.",
+        "En Colombie, le président Abelardo De la Espriella affirme avoir été visé mardi par une attaque de drone près de Pasto, dans le département de Nariño, qu'il attribue à une dissidence des FARC. L'engin, intercepté par les défenses antiaériennes selon le récit présidentiel, a fini par percuter une maison, tuant une civile et blessant grièvement une autre personne. L'épisode illustre la forte hausse du nombre d'attaques par drones chargés d'explosifs en Colombie depuis la rupture des négociations de paix engagées par l'ancien président Gustavo Petro. Position de la France : aucune réaction officielle française n'a été identifiée à ce stade.",
+        "Le Royaume-Uni a par ailleurs suspendu l'ensemble des visas de court séjour pour les ressortissants érythréens, une première selon les autorités britanniques, dans un contexte de tensions migratoires croissantes avec Asmara. Londres n'a pas détaillé publiquement les motifs précis de cette décision. Position de la France : aucune réaction officielle française n'a été identifiée à ce stade."
       ],
       "essentiel": [
-        "Ulrich Siegmund (AfD) élu ministre-président de Saxe-Anhalt, une première depuis 1945",
-        "Le président colombien de la Espriella dit avoir été visé par un drone, renforce la présence militaire à Pasto",
-        "Washington presse les armateurs de braver le risque iranien dans le détroit d'Ormuz",
-        "Sur les trois dossiers, aucune réaction officielle française récente et spécifique n'a été identifiée"
+        "Berlin négocierait avec Varsovie et Bucarest l'installation de radars longue portée contre la menace balistique russe.",
+        "En Colombie, le président De la Espriella affirme avoir échappé à un attentat au drone attribué à une dissidence des FARC.",
+        "Londres suspend tous les visas de court séjour pour les ressortissants érythréens.",
+        "Aucune réaction officielle française n'a été identifiée sur ces trois dossiers à ce stade."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 3,
       "rubrique": "GEOECONOMIE",
-      "titre": "Fed restrictive, chips sous surveillance et risque de « shutdown » à Washington",
-      "dureeLectureMin": 5,
+      "titre": "Puces, budget américain et minerais : quand l'économie dicte l'agenda diplomatique",
+      "chapeau": "",
+      "dureeLectureMin": 6,
       "corpsArticle": [
-        "Aux États-Unis, la perspective d'une fermeture partielle de l'administration fédérale (« shutdown ») se précise, le Sénat campant sur l'exigence d'un accord de financement global avant d'éviter la rupture budgétaire. Ce bras de fer budgétaire s'ajoute à un climat déjà marqué par la prudence des marchés après la dernière décision de la Réserve fédérale, jugée restrictive malgré une baisse de taux, les projections des gouverneurs pour 2027 limitant les anticipations de nouvel assouplissement. La chute des cryptomonnaies qui a suivi — illustrée par le pari de 2,5 milliards de dollars sur le bitcoin du groupe média de Donald Trump, aujourd'hui en difficulté — accentue la nervosité sur les marchés financiers mondiaux.",
-        "Sur le front des technologies stratégiques, le Department of Justice américain a inculpé un homme d'affaires chinois accusé d'avoir participé, avec un cofondateur de Super Micro, à la contrebande de puces avancées Nvidia vers la Chine au profit de la société singapourienne Megaspeed. L'acte d'accusation évoque des liens avec une entreprise chinoise fabriquant des composants pour des systèmes de missiles et de radars, ainsi qu'avec un conglomérat technologique lié à l'armée chinoise. Washington affirme par ailleurs que des acteurs étrangers « ciblent activement » les grandes entreprises d'intelligence artificielle américaines, dans un climat de compétition technologique qui structure de plus en plus les relations entre grandes puissances.",
-        "Dans l'Union européenne, les États membres s'orientent vers l'abandon de nouvelles taxes carbone sur les vols, un choix révélateur des tensions persistantes entre ambitions climatiques et compétitivité du secteur aérien, sur fond de pressions économiques plus larges liées à l'énergie et aux chaînes d'approvisionnement mondiales."
+        "Washington et Bruxelles sont engagés dans un bras de fer sur les semi-conducteurs. Le Congrès américain s'apprête à adopter une législation qui contraindrait les fabricants étrangers, au premier rang desquels le néerlandais ASML, à aligner leurs contrôles à l'exportation vers la Chine sur les règles américaines, sous peine de restrictions d'accès au marché américain. Le commissaire européen au Commerce, Maroš Šefčovič, a jugé la mesure disproportionnée, rappelant que les contrôles européens étaient déjà efficaces et plaidant pour des règles « négociées, et non imposées ». La Haye a averti que ce texte menaçait « l'entreprise la plus précieuse d'Europe » ; selon des analystes cités par la presse financière, jusqu'à 16 % du chiffre d'affaires d'ASML pourrait être exposé dans le pire scénario. L'épisode intervient alors que Nvidia, dont le patron Jensen Huang a été entendu par une commission du Congrès sur un possible détournement de puces vers la Chine, propose désormais de louer plutôt que de vendre certains de ses processeurs, un changement de modèle destiné à restaurer sa crédibilité en matière de sécurité nationale.",
+        "Aux États-Unis, la Réserve fédérale a surpris les marchés en maintenant des projections jugées « hawkish » pour 2027, alimentant les anticipations d'une poursuite du cycle de hausse des taux ; les bourses asiatiques et le pétrole ont nettement reculé dans la foulée. Dans le même temps, le financement de l'État fédéral arrivait à échéance ce vendredi soir : la Chambre des représentants a voté une résolution de financement provisoire courant jusqu'au 19 mars, mais le Sénat restait divisé, une partie des élus républicains conditionnant leur soutien à l'adoption conjointe d'une loi agricole. Un arrêt partiel de l'administration américaine, le second en un an après le « shutdown » record de l'automne dernier, restait possible dans les heures suivant la parution de cette revue.",
+        "En Afrique du Sud, l'ambassadeur à Washington, Roelf Meyer, a transmis aux autorités américaines une offre incluant de larges concessions sur les minerais critiques et jusqu'à 31 milliards de dollars d'achats de gaz naturel liquéfié sur dix ans, en échange d'une normalisation des relations bilatérales et d'une invitation au sommet du G20 que les États-Unis organisent à Miami. Pretoria, écartée cette année de ce sommet après plusieurs différends avec Washington sur le dossier israélien, la politique migratoire et son rapprochement avec Pékin, affirme avoir « tourné la page » de cet incident diplomatique.",
+        "Enfin, les prix du riz ont atteint leur plus haut niveau depuis près de deux ans, des conditions météorologiques extrêmes et la hausse des coûts de production ayant pesé sur les récoltes des principaux pays producteurs. Cette flambée fait craindre une poussée de l'inflation alimentaire en Asie et en Afrique de l'Ouest, régions où le riz reste une denrée de base."
       ],
       "essentiel": [
-        "Risque de \"shutdown\" fédéral aux États-Unis, le Sénat exige un accord budgétaire global",
-        "Fed restrictive : taux baissés mais trajectoire 2027 resserrée, marchés nerveux, bitcoin en chute",
-        "Un homme d'affaires chinois inculpé dans l'affaire de contrebande de puces Nvidia liée à Megaspeed",
-        "L'UE recule sur de nouvelles taxes carbone sur les vols"
+        "Washington et Bruxelles s'affrontent sur une loi américaine visant à aligner les contrôles à l'export d'ASML vers la Chine.",
+        "La Fed maintient des projections « hawkish » pour 2027 ; un nouvel arrêt partiel de l'administration américaine menaçait ce week-end.",
+        "L'Afrique du Sud propose minerais et GNL aux États-Unis en échange d'une invitation au G20 de Miami.",
+        "Les prix du riz au plus haut depuis deux ans font craindre une inflation alimentaire en Asie et en Afrique de l'Ouest."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 4,
       "rubrique": "FRANCE",
-      "titre": "Budget 2027 au Sénat, prime de Noël et fin de la 2G : l'actualité du pays",
-      "dureeLectureMin": 4,
+      "titre": "Budget : Lecornu dégaine le 49.3, la primaire de la droite patine",
+      "chapeau": "",
+      "dureeLectureMin": 5,
       "corpsArticle": [
-        "Le projet de budget 2027 poursuit son parcours parlementaire mouvementé : après un vote attendu au Sénat début décembre, une commission mixte paritaire doit désormais tenter de dégager un compromis entre les deux chambres. Ce calendrier budgétaire s'inscrit dans un climat social tendu, après plusieurs journées de grève et de mobilisation à l'automne, notamment chez les agents publics et dans l'éducation, contre le gel des salaires et les restrictions annoncées.",
-        "Sur le plan social, la prime de Noël 2026 doit être versée à partir du 15 décembre à la plupart des bénéficiaires de minima sociaux, certains allocataires devant toutefois attendre le mois de janvier pour la recevoir, selon leur situation administrative.",
-        "Enfin, l'extinction programmée du réseau 2G en France, également fixée au 15 décembre, suscite des inquiétudes : plusieurs dispositifs d'appel d'urgence embarqués dans des véhicules plus anciens reposent encore sur cette technologie et pourraient devenir inopérants, incitant les autorités et constructeurs à rappeler aux usagers concernés de vérifier la compatibilité de leur équipement."
+        "Le Premier ministre Sébastien Lecornu a engagé, mardi 8 décembre, la responsabilité de son gouvernement sur le volet recettes du budget de la Sécurité sociale pour 2027 — un premier recours à l'article 49.3 dans ce qui devrait être une série de déclenchements successifs sur les différents volets du texte. La gauche a déposé deux motions de censure, dont l'examen était attendu ce vendredi 11 décembre. Le gouvernement vise un déficit public ramené à 5 % du PIB en 2027 et a relevé sa cible de déficit de la Sécurité sociale à 14 milliards d'euros. M. Lecornu a écarté l'hypothèse d'une loi spéciale, tout en prévenant qu'à défaut d'un budget adopté avant la fin de l'année, le déficit public pourrait atteindre 6 à 7 % du PIB. Le délai constitutionnel de soixante-dix jours fixé par l'article 47 de la Constitution expire le 17 décembre à minuit.",
+        "Côté opposition, la primaire de la droite reste bloquée : malgré la médiation du président du Sénat Gérard Larcher, les divergences entre les candidats potentiels demeurent, retardant la clarification d'une offre politique à droite avant l'élection présidentielle.",
+        "Sur le plan social, la prime de Noël 2026 doit être versée à partir du 15 décembre aux bénéficiaires de plusieurs minima sociaux, avec toutefois un report à janvier pour certains allocataires selon leur situation administrative. Par ailleurs, l'extinction programmée du réseau 2G en France à partir du 15 décembre pourrait interrompre le fonctionnement de l'appel d'urgence automatique de certains véhicules encore équipés de cette technologie. Enfin, un épisode de froid généralisé, avec gelées sur une large partie du territoire et un risque de neige, est annoncé pour les prochains jours."
       ],
       "essentiel": [
-        "Budget 2027 : après le Sénat, une commission mixte paritaire doit chercher un compromis",
-        "Prime de Noël versée dès le 15 décembre, avec des exceptions reportées à janvier",
-        "Fin de la 2G le 15 décembre : risque pour certains appels d'urgence automobiles"
+        "Lecornu déclenche un premier 49.3 sur le budget de la Sécurité sociale 2027 ; deux motions de censure examinées ce vendredi.",
+        "Le délai constitutionnel pour adopter le budget expire le 17 décembre.",
+        "La primaire de la droite reste bloquée malgré la médiation de Gérard Larcher.",
+        "Prime de Noël, fin de la 2G et vague de froid complètent l'actualité sociale de la semaine."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 5,
       "rubrique": "REGARD_DIPLOMATE",
-      "titre": "Entre annonces et réalité : la discipline du doute diplomatique",
+      "titre": "Le silence aussi est une position",
+      "chapeau": "",
       "dureeLectureMin": 3,
       "corpsArticle": [
-        "La journée illustre un écart classique en diplomatie entre le rythme des annonces et celui des faits. En quelques jours, le même dossier ukrainien est passé de « progrès significatifs » revendiqués par Kyiv à un doute ouvertement exprimé par le secrétaire d'État américain sur la volonté russe de conclure. Ce balancement n'est pas un accident de communication : il traduit la coexistence, au sein même des administrations, de lignes diplomatiques concurrentes — celle qui veut vendre un succès proche, et celle qui doit gérer les lenteurs réelles des négociations et le rapport de force sur le terrain. Lire un communiqué de paix exige donc de distinguer ce qui relève de l'étape de processus de ce qui relève du résultat acquis.",
-        "Cette prudence vaut aussi pour les bascules politiques intérieures qui ont, elles, des répercussions diplomatiques différées : l'installation d'un gouvernement régional d'extrême droite en Allemagne ne change rien, dans l'instant, aux alliances européennes, mais elle redessine le terrain sur lequel se négocieront, dans les mois qui viennent, le soutien à l'Ukraine, la politique migratoire ou la trajectoire budgétaire de l'Union. C'est une leçon ancienne de l'analyse diplomatique, et c'est un point de vue, non un fait : les ruptures qui comptent vraiment se jouent rarement le jour où elles sont annoncées, mais dans la durée qui suit, lorsque les postures retombent et que les intérêts, eux, demeurent."
+        "Trois dossiers de cette édition — les radars allemands sur le flanc est de l'OTAN, l'attentat visant le président colombien, la suspension des visas érythréens par Londres — partagent un même trait : aucune réaction officielle française n'a pu y être identifiée. En matière d'analyse diplomatique, la tentation est grande de combler ce vide par l'inférence, de prêter à une chancellerie une position qu'elle n'a pas publiquement formulée. La rigueur impose au contraire de traiter ce silence comme une donnée en soi. Il peut traduire une prudence calculée — ne pas devancer la parole d'un allié, attendre que les faits se stabilisent — ou simplement l'absence d'un enjeu jugé suffisamment prioritaire pour mobiliser une prise de parole officielle. Distinguer « aucune position communiquée » de « une position connue de ne pas exister » est l'un des réflexes les plus utiles, et les plus souvent négligés, de la lecture diplomatique.",
+        "Ce silence contraste avec la netteté d'autres prises de position du jour : la France s'est exprimée sans délai sur le changement de gouvernement à Jérusalem, tandis que l'Union européenne et les Pays-Bas ont publiquement défendu leur industrie des semi-conducteurs face à Washington. Cette asymétrie rappelle que le volume d'une communication officielle n'est pas proportionnel à l'enjeu réel : un remaniement politique à Jérusalem suscite une réaction immédiate, tandis qu'une décision d'infrastructure sur le flanc est de l'OTAN — potentiellement plus lourde de consequences pour la sécurité européenne de long terme — n'en suscite aucune, du moins publiquement. La leçon, à manier avec prudence, n'est pas qu'il faille lire un sens caché dans chaque silence, mais qu'il ne faut pas non plus confondre la loquacité d'une diplomatie avec la mesure de ce qui compte vraiment pour elle."
       ],
       "essentiel": [
-        "Point de vue éditorial : distinguer l'annonce diplomatique du résultat effectif",
-        "L'exemple ukrainien illustre la coexistence de lignes concurrentes au sein d'une même administration",
-        "Les bascules politiques intérieures pèsent sur la diplomatie dans la durée, pas dans l'instant"
+        "Trois dossiers du jour (radars allemands, attentat colombien, visas érythréens) n'ont suscité aucune réaction officielle française identifiée.",
+        "Le silence diplomatique n'est pas nécessairement un vide de sens : il peut traduire prudence, attente, ou absence d'enjeu jugé prioritaire.",
+        "Le volume d'une communication officielle n'est pas un indicateur fiable de l'importance réelle d'un dossier."
       ],
       "signature": "L'éditorial du Diplomate"
     }
