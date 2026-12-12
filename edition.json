@@ -1,100 +1,102 @@
 {
-  "date": "2026-12-11",
-  "numero": 65,
-  "heureGeneration": "07:35",
+  "date": "2026-12-12",
+  "numero": 66,
+  "heureGeneration": "07:50",
   "sections": [
     {
       "ordre": 1,
       "rubrique": "UNE",
-      "titre": "Israël : Gadi Eisenkot renverse Netanyahou après un vote de confiance à la Knesset",
-      "chapeau": "Le général de réserve a obtenu, dans la nuit de mercredi à jeudi, le soutien d'une majorité étroite de la Knesset pour former un gouvernement d'union minoritaire, mettant fin à plus de trois ans de pouvoir ultranationaliste à Jérusalem.",
+      "titre": "Israël : le gouvernement Eisenkot engage son pari de « réparation », entre divisions internes et marchés nerveux",
+      "chapeau": "Deux jours après le vote de confiance qui a mis fin au règne de Benjamin Netanyahou, le nouveau Premier ministre doit déjà composer avec une société fracturée, un prédécesseur qui promet de revenir et des marchés qui anticipent une détente régionale.",
       "dureeLectureMin": 5,
       "corpsArticle": [
-        "Gadi Eisenkot, ancien chef d'état-major devenu chef de l'opposition, a obtenu mercredi soir la confiance de la Knesset pour son « gouvernement d'urgence », avec une majorité d'une seule voix. Ce vote met fin au règne de Benjamin Netanyahou, Premier ministre presque sans interruption depuis 2009, et scelle la dissolution de la coalition la plus à droite de l'histoire du pays, dominée depuis trois ans par des partis ultranationalistes.",
-        "La coalition d'Eisenkot rassemble cinq partis, de la gauche sioniste au centre-droit, avec le soutien extérieur, sans participation formelle, du parti arabe Raam. L'accord n'a été finalisé qu'à la dernière minute avec le parti ultra-orthodoxe Union Torah unifiée, et un député du propre parti d'Eisenkot a dû démissionner pour permettre son remplacement par un suppléant favorable au nouveau gouvernement. Le Likoud de Netanyahou a dénoncé une coalition « dominée par des partenaires qui soutiennent le terrorisme ».",
-        "Eisenkot a promis de travailler à « réparer » l'image internationale d'Israël, trois ans après le début de la guerre à Gaza et dans un contexte de tensions persistantes avec plusieurs alliés européens. Netanyahou, qui reste Premier ministre par intérim jusqu'à l'investiture formelle du nouveau gouvernement, a prévenu que son retrait n'était pas définitif. Donald Trump a eu un échange direct avec le nouveau dirigeant israélien, signe que Washington entend observer de près la solidité de ce gouvernement minoritaire, qui resterait exposé au risque d'élections anticipées s'il ne parvenait pas à élargir sa base parlementaire.",
-        "Position de la France : le ministre de l'Europe et des Affaires étrangères, Jean-Noël Barrot, a salué la fin de ce qu'il a qualifié de « gouvernement Netanyahou le plus extrémiste de l'histoire d'Israël ». Paris affiche l'espoir de reconstruire une relation bilatérale mise à mal par plusieurs années de désaccords sur le dossier palestinien et la politique de colonisation."
+        "Installé à la tête d'un gouvernement d'union minoritaire après une victoire obtenue à une voix de majorité à la Knesset, Gadi Eisenkot a promis de ramener Israël « à la normalité » après plus de trois ans de coalition ultranationaliste. Sa coalition, qui va de la gauche sioniste au centre-droit avec le soutien extérieur du parti arabe Raam, doit désormais transformer cette victoire parlementaire étroite en gouvernement capable de durer.",
+        "La Financial Times souligne que l'élection qui a chassé Benjamin Netanyahou a surtout mis à nu les divisions profondes de la société israélienne, plutôt que de les refermer. Netanyahou, resté Premier ministre par intérim jusqu'à l'investiture formelle du nouveau gouvernement, a appelé ses partisans à manifester devant la Knesset et prévenu que son retrait n'était pas définitif, après plus de trente ans de carrière politique.",
+        "Le changement de pouvoir a immédiatement été lu par les marchés comme un facteur de désescalade régionale : le baril de Brent a chuté de près de 7 % pour tomber à son plus bas niveau en quatre mois, dans la foulée de l'éviction de Benjamin Netanyahou et d'une résolution de la Chambre des représentants américaine visant à restreindre l'implication militaire des États-Unis. Des responsables américains se disent « optimistes » sur l'Israël post-Netanyahou, tandis que Gadi Eisenkot s'est engagé à mettre en œuvre le plan de paix de Donald Trump pour Gaza et à travailler avec les citoyens arabes d'Israël.",
+        "Position de la France : Emmanuel Macron a été le premier dirigeant étranger à féliciter Gadi Eisenkot, exprimant l'espoir d'« ouvrir un nouveau chapitre » dans la relation bilatérale. Le Quai d'Orsay, par la voix de Jean-Noël Barrot, avait salué devant l'Assemblée nationale la fin de ce qu'il a qualifié de « gouvernement Netanyahou le plus extrémiste de l'histoire d'Israël », tout en indiquant que Paris attend du nouveau gouvernement un changement de cap réel, notamment sur le dossier palestinien."
       ],
       "essentiel": [
-        "Gadi Eisenkot obtient la confiance de la Knesset à une voix de majorité et succède à Netanyahou.",
-        "Sa coalition rassemble cinq partis, de la gauche à la droite modérée, avec le soutien extérieur d'un parti arabe.",
-        "Netanyahou, Premier ministre quasi continu depuis 2009, reste en poste par intérim et promet de revenir.",
-        "La France salue la fin du gouvernement le plus à droite de l'histoire d'Israël et espère relancer le dialogue bilatéral."
+        "Gadi Eisenkot promet de ramener Israël « à la normalité » à la tête d'une coalition hétéroclite et minoritaire.",
+        "Netanyahou, qui reste en poste par intérim, appelle à manifester et prévient qu'il n'a pas disparu de la scène politique.",
+        "Le pétrole chute de près de 7 % sur fond d'espoirs de désescalade régionale et de limitation du rôle militaire américain.",
+        "Macron, premier dirigeant étranger à féliciter Eisenkot, espère un nouveau chapitre ; Paris attend un changement de cap réel."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 2,
       "rubrique": "GEOPOLITIQUE",
-      "titre": "Flanc est de l'OTAN, attentat à Pasto : les autres fronts de la semaine",
+      "titre": "Ukraine, Liban, Taïwan : les autres lignes de front de la semaine",
       "chapeau": "",
-      "dureeLectureMin": 4,
+      "dureeLectureMin": 6,
       "corpsArticle": [
-        "Selon le Financial Times, Berlin négocie avec la Pologne et la Roumanie l'installation sur leur sol de radars à longue portée destinés à renforcer la défense antimissile du flanc oriental de l'Alliance atlantique face à la Russie. Cette initiative s'ajoute à une présence militaire allemande déjà croissante dans ces pays et traduit une volonté européenne de bâtir une capacité de dissuasion moins dépendante des moyens américains. Position de la France : aucune réaction officielle française n'a été identifiée à ce stade.",
-        "En Colombie, le président Abelardo De la Espriella affirme avoir été visé mardi par une attaque de drone près de Pasto, dans le département de Nariño, qu'il attribue à une dissidence des FARC. L'engin, intercepté par les défenses antiaériennes selon le récit présidentiel, a fini par percuter une maison, tuant une civile et blessant grièvement une autre personne. L'épisode illustre la forte hausse du nombre d'attaques par drones chargés d'explosifs en Colombie depuis la rupture des négociations de paix engagées par l'ancien président Gustavo Petro. Position de la France : aucune réaction officielle française n'a été identifiée à ce stade.",
-        "Le Royaume-Uni a par ailleurs suspendu l'ensemble des visas de court séjour pour les ressortissants érythréens, une première selon les autorités britanniques, dans un contexte de tensions migratoires croissantes avec Asmara. Londres n'a pas détaillé publiquement les motifs précis de cette décision. Position de la France : aucune réaction officielle française n'a été identifiée à ce stade."
+        "Donald Trump a annoncé que Vladimir Poutine avait accepté, à l'issue d'un échange téléphonique qualifié de « productif », une pause des combats en Ukraine pour la période des fêtes, acceptée également par Volodymyr Zelensky selon la Financial Times. Les précédentes tentatives de trêve, notamment autour de Noël orthodoxe, s'étaient heurtées au refus russe de transformer une pause en cessez-le-feu durable, ce qui invite à la prudence sur la portée réelle de cette annonce. Position de la France : aucune réaction officielle française n'a été identifiée à ce stade.",
+        "À Beyrouth, des partisans du Hezbollah ont bloqué plusieurs axes de la capitale, y compris la route de l'aéroport, pour protester contre la décision du gouvernement libanais de renvoyer devant la plus haute juridiction sécuritaire du pays un dossier lié à une cargaison d'explosifs saisie. Selon les agences, cet épisode constitue l'épreuve de force la plus intense depuis près de vingt ans entre l'État libanais et le mouvement chiite sur la question du désarmement. Le président Joseph Aoun a affirmé que la campagne de désarmement des groupes armés se poursuivrait malgré les frappes israéliennes qui continuent au nord du fleuve Litani, tandis que le Hezbollah évoque les risques de « chaos » sans pour autant vouloir s'opposer frontalement à l'armée. Position de la France : aucune réaction officielle française n'a été identifiée à ce stade.",
+        "Au Japon, la Première ministre Sanae Takaichi prévoit de porter les dépenses de défense à 411 milliards de dollars sur cinq ans, dans un contexte de tensions croissantes avec Pékin après ses propos sur une éventuelle intervention japonaise en cas de crise à Taïwan. Position de la France : aucune réaction officielle française n'a été identifiée à ce stade.",
+        "Par ailleurs, Narendra Modi a tenu un rassemblement à Toronto, sa première visite au Canada depuis que les relations bilatérales ont été écornées par l'assassinat d'un séparatiste sikh en Colombie-Britannique, alors que New Delhi et Ottawa recherchent un accord commercial. Et en Afrique du Sud, l'ambassadeur Roelf Meyer a proposé à Washington de larges concessions minières et jusqu'à 31 milliards de dollars d'achats de gaz naturel liquéfié américain, en échange d'une invitation de Pretoria au prochain G20 présidé par Donald Trump. Position de la France : aucune réaction officielle française n'a été identifiée à ce stade."
       ],
       "essentiel": [
-        "Berlin négocierait avec Varsovie et Bucarest l'installation de radars longue portée contre la menace balistique russe.",
-        "En Colombie, le président De la Espriella affirme avoir échappé à un attentat au drone attribué à une dissidence des FARC.",
-        "Londres suspend tous les visas de court séjour pour les ressortissants érythréens.",
-        "Aucune réaction officielle française n'a été identifiée sur ces trois dossiers à ce stade."
+        "Trump annonce une pause des combats en Ukraine pour les fêtes après un appel « productif » avec Poutine, acceptée par Zelensky.",
+        "À Beyrouth, des barrages du Hezbollah contre une décision judiciaire marquent le point culminant du bras de fer sur le désarmement.",
+        "Tokyo prévoit 411 milliards de dollars de dépenses de défense sur cinq ans dans un climat de tensions avec Pékin sur Taïwan.",
+        "Modi relance le dialogue commercial avec le Canada à Toronto ; l'Afrique du Sud propose minerais et GNL aux États-Unis pour rejoindre le G20 de Trump."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 3,
       "rubrique": "GEOECONOMIE",
-      "titre": "Puces, budget américain et minerais : quand l'économie dicte l'agenda diplomatique",
+      "titre": "Le pétrole dévisse, le dollar doute et Brasilia tente sa taxe sur les géants du numérique",
       "chapeau": "",
-      "dureeLectureMin": 6,
+      "dureeLectureMin": 5,
       "corpsArticle": [
-        "Washington et Bruxelles sont engagés dans un bras de fer sur les semi-conducteurs. Le Congrès américain s'apprête à adopter une législation qui contraindrait les fabricants étrangers, au premier rang desquels le néerlandais ASML, à aligner leurs contrôles à l'exportation vers la Chine sur les règles américaines, sous peine de restrictions d'accès au marché américain. Le commissaire européen au Commerce, Maroš Šefčovič, a jugé la mesure disproportionnée, rappelant que les contrôles européens étaient déjà efficaces et plaidant pour des règles « négociées, et non imposées ». La Haye a averti que ce texte menaçait « l'entreprise la plus précieuse d'Europe » ; selon des analystes cités par la presse financière, jusqu'à 16 % du chiffre d'affaires d'ASML pourrait être exposé dans le pire scénario. L'épisode intervient alors que Nvidia, dont le patron Jensen Huang a été entendu par une commission du Congrès sur un possible détournement de puces vers la Chine, propose désormais de louer plutôt que de vendre certains de ses processeurs, un changement de modèle destiné à restaurer sa crédibilité en matière de sécurité nationale.",
-        "Aux États-Unis, la Réserve fédérale a surpris les marchés en maintenant des projections jugées « hawkish » pour 2027, alimentant les anticipations d'une poursuite du cycle de hausse des taux ; les bourses asiatiques et le pétrole ont nettement reculé dans la foulée. Dans le même temps, le financement de l'État fédéral arrivait à échéance ce vendredi soir : la Chambre des représentants a voté une résolution de financement provisoire courant jusqu'au 19 mars, mais le Sénat restait divisé, une partie des élus républicains conditionnant leur soutien à l'adoption conjointe d'une loi agricole. Un arrêt partiel de l'administration américaine, le second en un an après le « shutdown » record de l'automne dernier, restait possible dans les heures suivant la parution de cette revue.",
-        "En Afrique du Sud, l'ambassadeur à Washington, Roelf Meyer, a transmis aux autorités américaines une offre incluant de larges concessions sur les minerais critiques et jusqu'à 31 milliards de dollars d'achats de gaz naturel liquéfié sur dix ans, en échange d'une normalisation des relations bilatérales et d'une invitation au sommet du G20 que les États-Unis organisent à Miami. Pretoria, écartée cette année de ce sommet après plusieurs différends avec Washington sur le dossier israélien, la politique migratoire et son rapprochement avec Pékin, affirme avoir « tourné la page » de cet incident diplomatique.",
-        "Enfin, les prix du riz ont atteint leur plus haut niveau depuis près de deux ans, des conditions météorologiques extrêmes et la hausse des coûts de production ayant pesé sur les récoltes des principaux pays producteurs. Cette flambée fait craindre une poussée de l'inflation alimentaire en Asie et en Afrique de l'Ouest, régions où le riz reste une denrée de base."
+        "Le prix du pétrole a connu sa plus forte baisse depuis plusieurs mois, le Brent reculant jusqu'à 7,1 % pour atteindre son plus bas niveau en quatre mois. Les marchés associent ce mouvement à la fois aux espoirs de règlement du dossier iranien, à l'éviction de Benjamin Netanyahou en Israël et à la résolution votée par la Chambre des représentants américaine pour limiter l'engagement militaire de Washington au Moyen-Orient, trois signaux lus comme autant de facteurs de désescalade régionale.",
+        "Le gouvernement brésilien a proposé une taxe visant les grandes entreprises technologiques dans le cadre d'un paquet budgétaire plus large, qui doit permettre de lever environ 18 milliards de reals (3,2 milliards de dollars), aux côtés d'une hausse de la taxation bancaire et d'une réforme de la fiscalité agricole. La mesure s'appliquerait aux grandes plateformes numériques opérant au Brésil même si leur siège est situé ailleurs, et s'inscrit dans un rapport de force commercial plus large avec Washington, qui y voit une mesure discriminatoire envers les entreprises américaines.",
+        "Sur les marchés de changes et obligataires américains, les interventions du secrétaire au Trésor Scott Bessent perdent de leur effet : le yen a rendu la quasi-totalité des gains obtenus grâce à l'intervention des autorités japonaises, tandis que les rachats de bons du Trésor n'ont pas réussi à faire remonter les prix de la dette américaine. Les investisseurs, selon la Financial Times, « parient désormais contre la maison », un signe de doute croissant sur la capacité de Washington à peser durablement sur ces marchés.",
+        "Signe de l'imbrication croissante entre sécurité et économie, les valeurs de la cybersécurité ont fortement progressé, les investisseurs anticipant que l'intelligence artificielle va démultiplier les cybermenaces et donc la demande pour s'en protéger."
       ],
       "essentiel": [
-        "Washington et Bruxelles s'affrontent sur une loi américaine visant à aligner les contrôles à l'export d'ASML vers la Chine.",
-        "La Fed maintient des projections « hawkish » pour 2027 ; un nouvel arrêt partiel de l'administration américaine menaçait ce week-end.",
-        "L'Afrique du Sud propose minerais et GNL aux États-Unis en échange d'une invitation au G20 de Miami.",
-        "Les prix du riz au plus haut depuis deux ans font craindre une inflation alimentaire en Asie et en Afrique de l'Ouest."
+        "Le Brent chute de plus de 7 %, effet cumulé des espoirs sur l'Iran, du changement de pouvoir en Israël et d'un geste parlementaire américain.",
+        "Le Brésil propose une taxe sur les géants du numérique, nouvelle pomme de discorde avec Washington dans la négociation commerciale bilatérale.",
+        "Les interventions monétaires de Scott Bessent s'essoufflent, entre yen qui redonne ses gains et rachats obligataires sans effet durable.",
+        "Les valeurs de la cybersécurité s'envolent, portées par la crainte que l'IA démultiplie les cybermenaces."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 4,
       "rubrique": "FRANCE",
-      "titre": "Budget : Lecornu dégaine le 49.3, la primaire de la droite patine",
+      "titre": "Budget 2027 : Lecornu franchit une étape sous 49.3, les tensions sociales se poursuivent",
       "chapeau": "",
       "dureeLectureMin": 5,
       "corpsArticle": [
-        "Le Premier ministre Sébastien Lecornu a engagé, mardi 8 décembre, la responsabilité de son gouvernement sur le volet recettes du budget de la Sécurité sociale pour 2027 — un premier recours à l'article 49.3 dans ce qui devrait être une série de déclenchements successifs sur les différents volets du texte. La gauche a déposé deux motions de censure, dont l'examen était attendu ce vendredi 11 décembre. Le gouvernement vise un déficit public ramené à 5 % du PIB en 2027 et a relevé sa cible de déficit de la Sécurité sociale à 14 milliards d'euros. M. Lecornu a écarté l'hypothèse d'une loi spéciale, tout en prévenant qu'à défaut d'un budget adopté avant la fin de l'année, le déficit public pourrait atteindre 6 à 7 % du PIB. Le délai constitutionnel de soixante-dix jours fixé par l'article 47 de la Constitution expire le 17 décembre à minuit.",
-        "Côté opposition, la primaire de la droite reste bloquée : malgré la médiation du président du Sénat Gérard Larcher, les divergences entre les candidats potentiels demeurent, retardant la clarification d'une offre politique à droite avant l'élection présidentielle.",
-        "Sur le plan social, la prime de Noël 2026 doit être versée à partir du 15 décembre aux bénéficiaires de plusieurs minima sociaux, avec toutefois un report à janvier pour certains allocataires selon leur situation administrative. Par ailleurs, l'extinction programmée du réseau 2G en France à partir du 15 décembre pourrait interrompre le fonctionnement de l'appel d'urgence automatique de certains véhicules encore équipés de cette technologie. Enfin, un épisode de froid généralisé, avec gelées sur une large partie du territoire et un risque de neige, est annoncé pour les prochains jours."
+        "Le Premier ministre Sébastien Lecornu a déclenché, le 8 décembre, l'article 49.3 sur la première partie du projet de loi de financement de la Sécurité sociale (PLFSS) pour 2027. La France insoumise, les Écologistes, le groupe GDR et le Parti socialiste ont chacun déposé une motion de censure, examinées vendredi 11 décembre ; le Rassemblement national a laissé entendre qu'il ne les voterait pas, ce qui rend leur adoption improbable, une motion de censure devant recueillir la majorité absolue des député·es. Une nouvelle motion de censure sur ce même texte est d'ores et déjà attendue le 18 décembre, le gouvernement prévoyant de recourir à quatre reprises au 49.3 sur l'ensemble du PLFSS.",
+        "En parallèle, l'examen du projet de loi de finances (PLF) 2027 se poursuit à l'Assemblée nationale, avec un objectif d'effort budgétaire d'environ 54 milliards d'euros et une cible de déficit public de 5 % du PIB en 2027. Sébastien Lecornu a appelé les socialistes à « ne pas précipiter le pays dans le ravin » en refusant de soutenir le texte, alors que le délai constitutionnel de l'article 47 expire à minuit le 17 décembre.",
+        "Sur le plan social, la prime de Noël sera versée automatiquement à partir du 15 décembre à plus de deux millions de foyers. Des appels à manifester le 19 décembre circulent par ailleurs sur les réseaux sociaux, dans un climat de tensions sociales persistant autour des arbitrages budgétaires.",
+        "Enfin, le Conseil économique, social et environnemental a estimé que l'infertilité constituait désormais un « problème de société global » en France, appelant à une prise en charge plus globale de la question."
       ],
       "essentiel": [
-        "Lecornu déclenche un premier 49.3 sur le budget de la Sécurité sociale 2027 ; deux motions de censure examinées ce vendredi.",
-        "Le délai constitutionnel pour adopter le budget expire le 17 décembre.",
-        "La primaire de la droite reste bloquée malgré la médiation de Gérard Larcher.",
-        "Prime de Noël, fin de la 2G et vague de froid complètent l'actualité sociale de la semaine."
+        "Lecornu déclenche le 49.3 sur le PLFSS 2027 ; les motions de censure de la gauche semblent vouées à l'échec faute de soutien du RN.",
+        "Le PLF 2027 vise 54 milliards d'euros d'effort budgétaire, avec un délai constitutionnel expirant le 17 décembre.",
+        "La prime de Noël sera versée automatiquement dès le 15 décembre à plus de deux millions de foyers.",
+        "Le CESE alerte sur l'infertilité, qualifiée de « problème de société global »."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 5,
       "rubrique": "REGARD_DIPLOMATE",
-      "titre": "Le silence aussi est une position",
+      "titre": "L'annonce n'est pas l'accord",
       "chapeau": "",
       "dureeLectureMin": 3,
       "corpsArticle": [
-        "Trois dossiers de cette édition — les radars allemands sur le flanc est de l'OTAN, l'attentat visant le président colombien, la suspension des visas érythréens par Londres — partagent un même trait : aucune réaction officielle française n'a pu y être identifiée. En matière d'analyse diplomatique, la tentation est grande de combler ce vide par l'inférence, de prêter à une chancellerie une position qu'elle n'a pas publiquement formulée. La rigueur impose au contraire de traiter ce silence comme une donnée en soi. Il peut traduire une prudence calculée — ne pas devancer la parole d'un allié, attendre que les faits se stabilisent — ou simplement l'absence d'un enjeu jugé suffisamment prioritaire pour mobiliser une prise de parole officielle. Distinguer « aucune position communiquée » de « une position connue de ne pas exister » est l'un des réflexes les plus utiles, et les plus souvent négligés, de la lecture diplomatique.",
-        "Ce silence contraste avec la netteté d'autres prises de position du jour : la France s'est exprimée sans délai sur le changement de gouvernement à Jérusalem, tandis que l'Union européenne et les Pays-Bas ont publiquement défendu leur industrie des semi-conducteurs face à Washington. Cette asymétrie rappelle que le volume d'une communication officielle n'est pas proportionnel à l'enjeu réel : un remaniement politique à Jérusalem suscite une réaction immédiate, tandis qu'une décision d'infrastructure sur le flanc est de l'OTAN — potentiellement plus lourde de consequences pour la sécurité européenne de long terme — n'en suscite aucune, du moins publiquement. La leçon, à manier avec prudence, n'est pas qu'il faille lire un sens caché dans chaque silence, mais qu'il ne faut pas non plus confondre la loquacité d'une diplomatie avec la mesure de ce qui compte vraiment pour elle."
+        "Trois actualités du jour partagent, sous des formes très différentes, une même structure : l'annonce d'un changement précède, et parfois remplace, sa réalisation effective. Un appel téléphonique « productif » entre Washington et Moscou devient une « trêve des fêtes » avant même qu'un mécanisme de vérification n'existe. Un baril de pétrole chute de 7 % sur la simple anticipation d'une désescalade régionale que personne n'a encore négociée. Un nouveau Premier ministre israélien promet de « réparer » un pays avant même que sa coalition, qui ne tient qu'à une voix, n'ait eu le temps de gouverner. Les marchés et les opinions réagissent à la nouvelle ; la diplomatie, elle, doit encore produire le fait.",
+        "C'est précisément l'écart entre les deux temporalités qui mérite l'attention du lecteur de ce journal, plus que l'annonce elle-même. Les barrages du Hezbollah à Beyrouth rappellent qu'une décision de principe, prise à Jérusalem, à Washington ou à Paris, se heurte toujours à des rapports de force locaux qui ne se dissolvent pas au rythme des communiqués. Ce n'est évidemment qu'un point de vue éditorial, mais il invite à lire chaque « avancée » annoncée cette semaine moins comme un résultat que comme l'ouverture d'une période d'incertitude, dont l'issue se jouera loin des caméras et des cours de Bourse — dans la durée, et souvent dans l'échec partiel plus que dans le triomphe complet."
       ],
       "essentiel": [
-        "Trois dossiers du jour (radars allemands, attentat colombien, visas érythréens) n'ont suscité aucune réaction officielle française identifiée.",
-        "Le silence diplomatique n'est pas nécessairement un vide de sens : il peut traduire prudence, attente, ou absence d'enjeu jugé prioritaire.",
-        "Le volume d'une communication officielle n'est pas un indicateur fiable de l'importance réelle d'un dossier."
+        "Plusieurs annonces du jour (trêve en Ukraine, chute du pétrole, promesses du nouveau gouvernement israélien) précèdent leur mise en œuvre réelle.",
+        "La diplomatie se mesure dans la durée et le rapport de force local, pas dans l'instant de l'annonce.",
+        "Point de vue éditorial : lire les « avancées » de la semaine comme des ouvertures incertaines plutôt que des résultats acquis."
       ],
       "signature": "L'éditorial du Diplomate"
     }
