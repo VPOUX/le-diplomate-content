@@ -1,102 +1,101 @@
 {
-  "date": "2026-12-12",
-  "numero": 66,
-  "heureGeneration": "07:50",
+  "date": "2026-12-13",
+  "numero": 67,
+  "heureGeneration": "08:20",
   "sections": [
     {
       "ordre": 1,
       "rubrique": "UNE",
-      "titre": "Israël : le gouvernement Eisenkot engage son pari de « réparation », entre divisions internes et marchés nerveux",
-      "chapeau": "Deux jours après le vote de confiance qui a mis fin au règne de Benjamin Netanyahou, le nouveau Premier ministre doit déjà composer avec une société fracturée, un prédécesseur qui promet de revenir et des marchés qui anticipent une détente régionale.",
+      "titre": "Serbie : une explosion dans une usine d'armement fait au moins 11 morts et plus de 1 700 blessés",
+      "chapeau": "Dans la nuit du 11 au 12 décembre, une explosion a ravagé le site de Prva Iskra, à Barič, près de Belgrade. Le gouvernement serbe a décrété trois jours de deuil national et n'exclut pas la piste du sabotage.",
       "dureeLectureMin": 5,
       "corpsArticle": [
-        "Installé à la tête d'un gouvernement d'union minoritaire après une victoire obtenue à une voix de majorité à la Knesset, Gadi Eisenkot a promis de ramener Israël « à la normalité » après plus de trois ans de coalition ultranationaliste. Sa coalition, qui va de la gauche sioniste au centre-droit avec le soutien extérieur du parti arabe Raam, doit désormais transformer cette victoire parlementaire étroite en gouvernement capable de durer.",
-        "La Financial Times souligne que l'élection qui a chassé Benjamin Netanyahou a surtout mis à nu les divisions profondes de la société israélienne, plutôt que de les refermer. Netanyahou, resté Premier ministre par intérim jusqu'à l'investiture formelle du nouveau gouvernement, a appelé ses partisans à manifester devant la Knesset et prévenu que son retrait n'était pas définitif, après plus de trente ans de carrière politique.",
-        "Le changement de pouvoir a immédiatement été lu par les marchés comme un facteur de désescalade régionale : le baril de Brent a chuté de près de 7 % pour tomber à son plus bas niveau en quatre mois, dans la foulée de l'éviction de Benjamin Netanyahou et d'une résolution de la Chambre des représentants américaine visant à restreindre l'implication militaire des États-Unis. Des responsables américains se disent « optimistes » sur l'Israël post-Netanyahou, tandis que Gadi Eisenkot s'est engagé à mettre en œuvre le plan de paix de Donald Trump pour Gaza et à travailler avec les citoyens arabes d'Israël.",
-        "Position de la France : Emmanuel Macron a été le premier dirigeant étranger à féliciter Gadi Eisenkot, exprimant l'espoir d'« ouvrir un nouveau chapitre » dans la relation bilatérale. Le Quai d'Orsay, par la voix de Jean-Noël Barrot, avait salué devant l'Assemblée nationale la fin de ce qu'il a qualifié de « gouvernement Netanyahou le plus extrémiste de l'histoire d'Israël », tout en indiquant que Paris attend du nouveau gouvernement un changement de cap réel, notamment sur le dossier palestinien."
+        "Une explosion d'une violence inhabituelle a frappé dans la nuit de vendredi à samedi l'usine d'explosifs militaires Prva Iskra, implantée à Barič, à une trentaine de kilomètres au sud-ouest de Belgrade. Selon le bilan communiqué par le ministère serbe de l'Intérieur, l'explosion a tué au moins 11 personnes et blessé plus de 1 700 autres, un chiffre qui a été revu à plusieurs reprises à la hausse depuis la nuit de l'incident et qui pourrait encore évoluer. Les premiers comptages, limités aux blessés admis dans les centres d'urgence de Belgrade, évoquaient environ 300 blessés ; ils se sont révélés largement inférieurs à la réalité à mesure que les secours progressaient dans la petite ville sinistrée.",
+        "Le gouvernement serbe a décrété trois jours de deuil national et ordonné l'évacuation des riverains du site, dont une partie des habitations a été soufflée ou rendue inhabitable. Les hôpitaux de la capitale, en particulier le centre d'urgence de Belgrade, ont dû gérer un afflux massif de blessés, certains originaires d'un rayon de plusieurs kilomètres autour de l'usine.",
+        "La cause de l'explosion n'est pas établie à ce stade. Les autorités serbes n'excluent pas l'hypothèse d'un sabotage, sans toutefois l'avoir confirmée, et une enquête a été ouverte. Prva Iskra est une entreprise publique de défense spécialisée dans la fabrication d'explosifs militaires, notamment le TNT ; le secteur serbe de l'armement a déjà connu plusieurs incidents similaires ces dernières années, dans un contexte de tensions récurrentes sur la destination réelle des productions serbes, que la Russie a par le passé accusé de nourrir les livraisons d'armes à l'Ukraine, sans qu'aucun lien n'ait été établi avec cette explosion.",
+        "La présidente de la Commission européenne, Ursula von der Leyen, a fait savoir que l'Union européenne était prête à apporter toute l'aide nécessaire à la Serbie, pays candidat à l'adhésion. Position de la France : aucune déclaration officielle propre de l'Élysée ou du Quai d'Orsay sur cette explosion n'a pu être identifiée à ce stade ; Paris s'associe de fait à la réponse de solidarité affichée au niveau européen, sans qu'un message bilatéral distinct n'ait été rendu public au moment de la rédaction."
       ],
       "essentiel": [
-        "Gadi Eisenkot promet de ramener Israël « à la normalité » à la tête d'une coalition hétéroclite et minoritaire.",
-        "Netanyahou, qui reste en poste par intérim, appelle à manifester et prévient qu'il n'a pas disparu de la scène politique.",
-        "Le pétrole chute de près de 7 % sur fond d'espoirs de désescalade régionale et de limitation du rôle militaire américain.",
-        "Macron, premier dirigeant étranger à féliciter Eisenkot, espère un nouveau chapitre ; Paris attend un changement de cap réel."
+        "Au moins 11 morts et plus de 1 700 blessés dans l'explosion de l'usine d'explosifs Prva Iskra à Barič, près de Belgrade, dans la nuit du 11 au 12 décembre.",
+        "Le gouvernement serbe décrète trois jours de deuil national et évacue les riverains ; la piste du sabotage n'est pas exclue, sans confirmation.",
+        "L'Union européenne, via Ursula von der Leyen, promet toute l'aide nécessaire à Belgrade.",
+        "Aucune réaction bilatérale française distincte identifiée à ce stade."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 2,
       "rubrique": "GEOPOLITIQUE",
-      "titre": "Ukraine, Liban, Taïwan : les autres lignes de front de la semaine",
+      "titre": "Ukraine, Golfe, Nigeria : les fronts diplomatiques et sécuritaires de la semaine",
       "chapeau": "",
       "dureeLectureMin": 6,
       "corpsArticle": [
-        "Donald Trump a annoncé que Vladimir Poutine avait accepté, à l'issue d'un échange téléphonique qualifié de « productif », une pause des combats en Ukraine pour la période des fêtes, acceptée également par Volodymyr Zelensky selon la Financial Times. Les précédentes tentatives de trêve, notamment autour de Noël orthodoxe, s'étaient heurtées au refus russe de transformer une pause en cessez-le-feu durable, ce qui invite à la prudence sur la portée réelle de cette annonce. Position de la France : aucune réaction officielle française n'a été identifiée à ce stade.",
-        "À Beyrouth, des partisans du Hezbollah ont bloqué plusieurs axes de la capitale, y compris la route de l'aéroport, pour protester contre la décision du gouvernement libanais de renvoyer devant la plus haute juridiction sécuritaire du pays un dossier lié à une cargaison d'explosifs saisie. Selon les agences, cet épisode constitue l'épreuve de force la plus intense depuis près de vingt ans entre l'État libanais et le mouvement chiite sur la question du désarmement. Le président Joseph Aoun a affirmé que la campagne de désarmement des groupes armés se poursuivrait malgré les frappes israéliennes qui continuent au nord du fleuve Litani, tandis que le Hezbollah évoque les risques de « chaos » sans pour autant vouloir s'opposer frontalement à l'armée. Position de la France : aucune réaction officielle française n'a été identifiée à ce stade.",
-        "Au Japon, la Première ministre Sanae Takaichi prévoit de porter les dépenses de défense à 411 milliards de dollars sur cinq ans, dans un contexte de tensions croissantes avec Pékin après ses propos sur une éventuelle intervention japonaise en cas de crise à Taïwan. Position de la France : aucune réaction officielle française n'a été identifiée à ce stade.",
-        "Par ailleurs, Narendra Modi a tenu un rassemblement à Toronto, sa première visite au Canada depuis que les relations bilatérales ont été écornées par l'assassinat d'un séparatiste sikh en Colombie-Britannique, alors que New Delhi et Ottawa recherchent un accord commercial. Et en Afrique du Sud, l'ambassadeur Roelf Meyer a proposé à Washington de larges concessions minières et jusqu'à 31 milliards de dollars d'achats de gaz naturel liquéfié américain, en échange d'une invitation de Pretoria au prochain G20 présidé par Donald Trump. Position de la France : aucune réaction officielle française n'a été identifiée à ce stade."
+        "En Ukraine, un appel tendu de cinquante minutes entre Donald Trump et Volodymyr Zelensky a marqué le week-end : le président américain a accusé son homologue ukrainien de freiner les efforts de paix et l'a pressé de se rendre directement à Moscou pour négocier avec Vladimir Poutine. L'échange, auquel ont participé les émissaires américains Steve Witkoff et Jared Kushner ainsi que le secrétaire d'État Marco Rubio, s'inscrit dans la discussion en cours sur une trêve dite « des fêtes », évoquée pour les périodes du 24 au 26 décembre, puis du 31 décembre au 2 janvier et du 6 au 8 janvier, assortie d'un possible échange de prisonniers les 15 et 16 décembre. Kiev a dit soutenir le principe d'une pause mais souhaite qu'elle débouche sur une négociation durable plutôt que sur une simple accalmie temporaire ; Moscou n'a pas encore confirmé publiquement son accord sur l'ensemble du calendrier proposé. Position de la France : Paris n'a pas réagi publiquement, à notre connaissance, à cet appel Trump-Zelensky précis. Le Quai d'Orsay avait toutefois convoqué le 4 décembre le chargé d'affaires de l'ambassade de Russie pour condamner de nouvelles frappes russes ayant fait des victimes civiles, et la France a cosigné le 6 décembre avec l'Estonie, la Lettonie et la Lituanie une déclaration réaffirmant un soutien global et durable à l'Ukraine ; ces prises de position antérieures demeurent, à ce stade, la référence la plus récente de la position française.",
+        "Dans le Golfe, l'Iran a intensifié ses attaques contre le trafic pétrolier, visant cette fois plusieurs pétroliers procédant à des transferts de navire à navire au large de Fujairah, aux Émirats arabes unis, point de sortie du pipeline Habshan-Fujairah qui permet de contourner le détroit d'Ormuz. Cette escalade menace de défaire la reprise des exportations golfiques observée ces dernières semaines. En Israël, le nouveau Premier ministre Gadi Eisenkot, arrivé au pouvoir après la chute de Benjamin Netanyahou, est attendu sur une ligne plus « stratégique » à l'égard de Téhéran : il aurait fixé un seuil plus élevé avant tout recours à la force, privilégiant la limitation du stock iranien d'uranium enrichi et une surveillance de long terme plutôt qu'une frappe immédiate, tout en restant exposé à une éventuelle pression américaine en cas de décision de Washington d'agir militairement. Position de la France : le Quai d'Orsay a constamment qualifié d'« inacceptables » et de « condamnables » les attaques contre la navigation civile et les infrastructures énergétiques du Golfe, plaidé pour une solution diplomatique fondée sur la réouverture du détroit d'Ormuz à la libre circulation, et participé à une coalition multilatérale (avec le Royaume-Uni, l'Allemagne, l'Italie, les Pays-Bas et le Japon) prête à contribuer à la sécurisation du trafic maritime ; aucune déclaration spécifique aux frappes de ces derniers jours près de Fujairah n'a pu être identifiée à ce stade, cette ligne générale restant la position de référence de Paris.",
+        "Au Nigeria, le convoi du candidat à la présidentielle Atiku Abubakar a été attaqué dans le sud du pays ; son parti a dénoncé une « tentative d'assassinat », une qualification qui n'a pas pu être confirmée de façon indépendante au moment de la rédaction. Des attaques visant des convois de campagne d'Atiku Abubakar ont déjà été signalées à plusieurs reprises ces dernières semaines dans d'autres États du pays, sans qu'aucun responsable n'ait été formellement identifié. Position de la France : aucune réaction officielle française n'a été identifiée à ce stade."
       ],
       "essentiel": [
-        "Trump annonce une pause des combats en Ukraine pour les fêtes après un appel « productif » avec Poutine, acceptée par Zelensky.",
-        "À Beyrouth, des barrages du Hezbollah contre une décision judiciaire marquent le point culminant du bras de fer sur le désarmement.",
-        "Tokyo prévoit 411 milliards de dollars de dépenses de défense sur cinq ans dans un climat de tensions avec Pékin sur Taïwan.",
-        "Modi relance le dialogue commercial avec le Canada à Toronto ; l'Afrique du Sud propose minerais et GNL aux États-Unis pour rejoindre le G20 de Trump."
+        "Trump accuse Zelensky de freiner la paix lors d'un appel tendu et le pousse à se rendre à Moscou ; une trêve « des fêtes » et un échange de prisonniers sont en discussion.",
+        "L'Iran étend ses attaques contre le trafic pétrolier du Golfe jusqu'au terminal de transfert de Fujairah, menaçant la reprise des exportations.",
+        "Le nouveau Premier ministre israélien Gadi Eisenkot est attendu sur une ligne plus prudente, mais pas moins déterminée, face à l'Iran.",
+        "Au Nigeria, le convoi d'Atiku Abubakar est attaqué ; son parti parle de tentative d'assassinat, sans confirmation indépendante à ce stade."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 3,
       "rubrique": "GEOECONOMIE",
-      "titre": "Le pétrole dévisse, le dollar doute et Brasilia tente sa taxe sur les géants du numérique",
+      "titre": "Tarifs douaniers, pétrole sous tension et sanctions contournées : la semaine de la géoéconomie",
       "chapeau": "",
       "dureeLectureMin": 5,
       "corpsArticle": [
-        "Le prix du pétrole a connu sa plus forte baisse depuis plusieurs mois, le Brent reculant jusqu'à 7,1 % pour atteindre son plus bas niveau en quatre mois. Les marchés associent ce mouvement à la fois aux espoirs de règlement du dossier iranien, à l'éviction de Benjamin Netanyahou en Israël et à la résolution votée par la Chambre des représentants américaine pour limiter l'engagement militaire de Washington au Moyen-Orient, trois signaux lus comme autant de facteurs de désescalade régionale.",
-        "Le gouvernement brésilien a proposé une taxe visant les grandes entreprises technologiques dans le cadre d'un paquet budgétaire plus large, qui doit permettre de lever environ 18 milliards de reals (3,2 milliards de dollars), aux côtés d'une hausse de la taxation bancaire et d'une réforme de la fiscalité agricole. La mesure s'appliquerait aux grandes plateformes numériques opérant au Brésil même si leur siège est situé ailleurs, et s'inscrit dans un rapport de force commercial plus large avec Washington, qui y voit une mesure discriminatoire envers les entreprises américaines.",
-        "Sur les marchés de changes et obligataires américains, les interventions du secrétaire au Trésor Scott Bessent perdent de leur effet : le yen a rendu la quasi-totalité des gains obtenus grâce à l'intervention des autorités japonaises, tandis que les rachats de bons du Trésor n'ont pas réussi à faire remonter les prix de la dette américaine. Les investisseurs, selon la Financial Times, « parient désormais contre la maison », un signe de doute croissant sur la capacité de Washington à peser durablement sur ces marchés.",
-        "Signe de l'imbrication croissante entre sécurité et économie, les valeurs de la cybersécurité ont fortement progressé, les investisseurs anticipant que l'intelligence artificielle va démultiplier les cybermenaces et donc la demande pour s'en protéger."
+        "Le Canada et l'Inde ont signé un accord réduisant ou supprimant 95 % de leurs droits de douane réciproques, à l'issue d'une visite à Toronto du Premier ministre indien Narendra Modi marquée par un rassemblement public. L'accord marque un spectaculaire retournement dans une relation bilatérale longtemps dégradée par des différends diplomatiques, et illustre la recomposition rapide des partenariats commerciaux indiens à mesure que New Delhi cherche à diversifier ses débouchés face aux incertitudes tarifaires américaines.",
+        "Les attaques iraniennes contre les pétroliers du hub de transfert de Fujairah, dans le Golfe d'Oman, ont une dimension économique directe : ce point de passage est l'un des deux grands itinéraires permettant aux exportations pétrolières du Golfe de contourner le détroit d'Ormuz, et les transferts de navire à navire y avaient permis une reprise des volumes exportés vers des niveaux proches de l'avant-crise. Le baril de Brent, qui avait reculé de près de 20 % en novembre pour revenir autour de 95 dollars, pourrait voir cette détente remise en cause si l'insécurité maritime persiste autour de Fujairah.",
+        "Une enquête relayée par la presse économique indique qu'un système financier technologique soutenu par le Kremlin, baptisé A7, aurait permis le blanchiment d'environ 10 milliards de dollars en s'appuyant massivement sur le stablecoin Tether (USDT), afin d'aider des entreprises russes à régler leurs importations malgré les sanctions occidentales. L'affaire illustre le rôle croissant des crypto-actifs indexés sur le dollar dans le contournement des régimes de sanctions visant la Russie, un sujet de préoccupation croissante pour les autorités de régulation occidentales.",
+        "Sur le plan de la diplomatie économique, le Royaume-Uni, l'Allemagne et l'Italie ont obtenu leurs propres espaces de représentation au prochain Forum économique mondial de Davos, après une édition dominée cette année par la délégation américaine ; un geste perçu comme une tentative européenne de regagner en visibilité face à l'influence de Washington dans les grands rendez-vous économiques internationaux."
       ],
       "essentiel": [
-        "Le Brent chute de plus de 7 %, effet cumulé des espoirs sur l'Iran, du changement de pouvoir en Israël et d'un geste parlementaire américain.",
-        "Le Brésil propose une taxe sur les géants du numérique, nouvelle pomme de discorde avec Washington dans la négociation commerciale bilatérale.",
-        "Les interventions monétaires de Scott Bessent s'essoufflent, entre yen qui redonne ses gains et rachats obligataires sans effet durable.",
-        "Les valeurs de la cybersécurité s'envolent, portées par la crainte que l'IA démultiplie les cybermenaces."
+        "Canada et Inde signent un accord réduisant 95 % de leurs tarifs douaniers réciproques, à l'issue de la visite de Narendra Modi à Toronto.",
+        "Les attaques iraniennes près de Fujairah menacent la reprise des exportations pétrolières du Golfe ; le Brent reste sous surveillance autour de 95 dollars.",
+        "Un système financier lié au Kremlin aurait blanchi environ 10 milliards de dollars via le stablecoin Tether pour contourner les sanctions occidentales.",
+        "Le Royaume-Uni, l'Allemagne et l'Italie se dotent d'espaces propres à Davos pour contrebalancer la prééminence américaine."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 4,
       "rubrique": "FRANCE",
-      "titre": "Budget 2027 : Lecornu franchit une étape sous 49.3, les tensions sociales se poursuivent",
+      "titre": "Budget 2027, prime de Noël et tensions sociales : la France à l'approche des fêtes",
       "chapeau": "",
       "dureeLectureMin": 5,
       "corpsArticle": [
-        "Le Premier ministre Sébastien Lecornu a déclenché, le 8 décembre, l'article 49.3 sur la première partie du projet de loi de financement de la Sécurité sociale (PLFSS) pour 2027. La France insoumise, les Écologistes, le groupe GDR et le Parti socialiste ont chacun déposé une motion de censure, examinées vendredi 11 décembre ; le Rassemblement national a laissé entendre qu'il ne les voterait pas, ce qui rend leur adoption improbable, une motion de censure devant recueillir la majorité absolue des député·es. Une nouvelle motion de censure sur ce même texte est d'ores et déjà attendue le 18 décembre, le gouvernement prévoyant de recourir à quatre reprises au 49.3 sur l'ensemble du PLFSS.",
-        "En parallèle, l'examen du projet de loi de finances (PLF) 2027 se poursuit à l'Assemblée nationale, avec un objectif d'effort budgétaire d'environ 54 milliards d'euros et une cible de déficit public de 5 % du PIB en 2027. Sébastien Lecornu a appelé les socialistes à « ne pas précipiter le pays dans le ravin » en refusant de soutenir le texte, alors que le délai constitutionnel de l'article 47 expire à minuit le 17 décembre.",
-        "Sur le plan social, la prime de Noël sera versée automatiquement à partir du 15 décembre à plus de deux millions de foyers. Des appels à manifester le 19 décembre circulent par ailleurs sur les réseaux sociaux, dans un climat de tensions sociales persistant autour des arbitrages budgétaires.",
-        "Enfin, le Conseil économique, social et environnemental a estimé que l'infertilité constituait désormais un « problème de société global » en France, appelant à une prise en charge plus globale de la question."
+        "Le Rassemblement national a annoncé qu'il ne censurerait pas le gouvernement sur le projet de loi de finances 2027, écartant pour l'instant, selon les mots du Premier ministre Sébastien Lecornu, « la perspective d'une crise financière ». Lors d'un séminaire gouvernemental tenu le 11 décembre, Sébastien Lecornu a annoncé un effort supplémentaire de quatre milliards d'euros d'économies ainsi qu'un assouplissement des conditions du prêt à taux zéro. Le projet de loi de financement de la Sécurité sociale doit, selon le calendrier actuellement prévu, être examiné le vendredi 18 décembre, l'exécutif affichant l'objectif d'un budget bouclé avant Noël.",
+        "La prime de Noël sera versée automatiquement à partir du 15 décembre à plus de deux millions de foyers allocataires, selon les modalités habituelles ; une partie des bénéficiaires ne la percevra toutefois qu'en janvier, selon leur situation administrative.",
+        "Des appels à manifester, certains à caractère violent, circulent sur les réseaux sociaux pour la date du 19 décembre ; leur ampleur réelle et leur origine n'ont pas pu être vérifiées de façon indépendante à ce stade, et ils doivent être traités avec prudence.",
+        "Sur le plan judiciaire, la cour d'appel de Paris doit rendre le 17 décembre sa décision dans l'affaire des assistants parlementaires européens du MoDem, un dossier suivi de près par la classe politique dans le contexte plus large des enquêtes visant le financement de la vie politique."
       ],
       "essentiel": [
-        "Lecornu déclenche le 49.3 sur le PLFSS 2027 ; les motions de censure de la gauche semblent vouées à l'échec faute de soutien du RN.",
-        "Le PLF 2027 vise 54 milliards d'euros d'effort budgétaire, avec un délai constitutionnel expirant le 17 décembre.",
+        "Le RN renonce à censurer le budget 2027 ; Lecornu annonce 4 milliards d'euros d'économies supplémentaires et un assouplissement du prêt à taux zéro.",
+        "Le budget de la Sécurité sociale doit être examiné le 18 décembre, l'exécutif visant un budget bouclé avant Noël.",
         "La prime de Noël sera versée automatiquement dès le 15 décembre à plus de deux millions de foyers.",
-        "Le CESE alerte sur l'infertilité, qualifiée de « problème de société global »."
+        "Des appels à manifester le 19 décembre circulent sur les réseaux sociaux, sans confirmation indépendante de leur ampleur ; la cour d'appel de Paris doit statuer le 17 décembre dans l'affaire des assistants du MoDem."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 5,
       "rubrique": "REGARD_DIPLOMATE",
-      "titre": "L'annonce n'est pas l'accord",
+      "titre": "Le signal n'est pas la garantie",
       "chapeau": "",
       "dureeLectureMin": 3,
       "corpsArticle": [
-        "Trois actualités du jour partagent, sous des formes très différentes, une même structure : l'annonce d'un changement précède, et parfois remplace, sa réalisation effective. Un appel téléphonique « productif » entre Washington et Moscou devient une « trêve des fêtes » avant même qu'un mécanisme de vérification n'existe. Un baril de pétrole chute de 7 % sur la simple anticipation d'une désescalade régionale que personne n'a encore négociée. Un nouveau Premier ministre israélien promet de « réparer » un pays avant même que sa coalition, qui ne tient qu'à une voix, n'ait eu le temps de gouverner. Les marchés et les opinions réagissent à la nouvelle ; la diplomatie, elle, doit encore produire le fait.",
-        "C'est précisément l'écart entre les deux temporalités qui mérite l'attention du lecteur de ce journal, plus que l'annonce elle-même. Les barrages du Hezbollah à Beyrouth rappellent qu'une décision de principe, prise à Jérusalem, à Washington ou à Paris, se heurte toujours à des rapports de force locaux qui ne se dissolvent pas au rythme des communiqués. Ce n'est évidemment qu'un point de vue éditorial, mais il invite à lire chaque « avancée » annoncée cette semaine moins comme un résultat que comme l'ouverture d'une période d'incertitude, dont l'issue se jouera loin des caméras et des cours de Bourse — dans la durée, et souvent dans l'échec partiel plus que dans le triomphe complet."
+        "Trois dossiers de cette semaine partagent, au fond, une même structure : un geste visible — une trêve annoncée pour les fêtes en Ukraine, une coalition multilatérale affichée face à l'Iran, une aide européenne promise à la Serbie — vient se superposer à un rapport de force qui, lui, n'a pas changé. Que Washington pousse Kiev vers Moscou ne garantit pas que Moscou veuille réellement négocier ; que plusieurs capitales se disent « prêtes à contribuer » à sécuriser le détroit d'Ormuz n'a, pour l'instant, pas empêché nos attaques de se déplacer vers Fujairah. Le vocabulaire diplomatique du jour — trêve, coalition, aide, solidarité — mérite d'être lu comme une intention déclarée plutôt que comme un fait acquis.",
+        "C'est un principe de lecture ancien, mais qu'il vaut la peine de reformuler à chaque actualité qui s'y prête : une annonce ne vaut que ce que valent les moyens de la faire respecter. Un cessez-le-feu sans mécanisme de vérification, une condamnation sans conséquence pratique, une promesse d'aide sans calendrier, sont des signaux utiles — ils disent où se situe, pour l'instant, la volonté politique affichée des acteurs — mais ils ne sont pas, en eux-mêmes, des garanties. Ce n'est là qu'un point de vue éditorial, non un constat : à chacun de juger, au fil des prochains jours, si les gestes de cette semaine se transforment en engagements vérifiables, ou s'ils restent, comme souvent, des positions de départ pour la négociation suivante."
       ],
       "essentiel": [
-        "Plusieurs annonces du jour (trêve en Ukraine, chute du pétrole, promesses du nouveau gouvernement israélien) précèdent leur mise en œuvre réelle.",
-        "La diplomatie se mesure dans la durée et le rapport de force local, pas dans l'instant de l'annonce.",
-        "Point de vue éditorial : lire les « avancées » de la semaine comme des ouvertures incertaines plutôt que des résultats acquis."
+        "Trêve ukrainienne, coalition sur le Golfe, aide à la Serbie : des annonces de la semaine qui précèdent, sans la garantir, leur mise en œuvre réelle.",
+        "Point de vue éditorial : une annonce diplomatique ne vaut que par les moyens concrets de la faire respecter.",
+        "Lire les gestes de la semaine comme des signaux d'intention plutôt que comme des résultats acquis."
       ],
       "signature": "L'éditorial du Diplomate"
     }
