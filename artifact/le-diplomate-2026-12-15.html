@@ -1,0 +1,448 @@
+<title>Le Diplomate &mdash; 15 décembre 2026</title>
+<meta name="claude:search" content="Revue de presse diplomatique quotidienne &laquo;&nbsp;Le Diplomate&nbsp;&raquo; du 15 décembre 2026, numéro 69. Page de lecture façon journal papier avec cinq rubriques (Une, Géopolitique, Géoéconomie, Géoéconomie, France, éditorial) et un bouton pour écouter l'édition à voix haute via la synthèse vocale du navigateur.">
+<style>
+:root {
+  --paper: #f2efe4;
+  --paper-2: #eae5d5;
+  --ink: #221d16;
+  --ink-soft: #5a5146;
+  --rule: #c9bfa6;
+  --accent: #7a2a22;
+  --accent-soft: #efe0d6;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #171310;
+    --paper-2: #1f1a15;
+    --ink: #ece4d6;
+    --ink-soft: #b8ac98;
+    --rule: #4a4238;
+    --accent: #d98f7c;
+    --accent-soft: #2c211c;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #171310;
+  --paper-2: #1f1a15;
+  --ink: #ece4d6;
+  --ink-soft: #b8ac98;
+  --rule: #4a4238;
+  --accent: #d98f7c;
+  --accent-soft: #2c211c;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Source Serif 4", "Iowan Old Style", Georgia, serif;
+  line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+
+.wrap {
+  max-width: 680px;
+  margin: 0 auto;
+  padding-bottom: 4rem;
+}
+
+.masthead {
+  text-align: center;
+  padding: 2.25rem 0 1.25rem;
+  border-bottom: 3px double var(--rule);
+  margin-bottom: 1.5rem;
+}
+.masthead .eyebrow {
+  font-family: "Archivo", Arial, sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+.masthead h1 {
+  font-family: "Fraunces", "Iowan Old Style", Georgia, serif;
+  font-weight: 900;
+  font-size: clamp(2.4rem, 9vw, 3.6rem);
+  letter-spacing: 0.01em;
+  margin: 0.2rem 0 0.4rem;
+}
+.masthead .meta {
+  font-family: "Archivo", Arial, sans-serif;
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.listen-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  margin: 1.1rem 0 1.6rem;
+}
+#listen-btn {
+  font-family: "Archivo", Arial, sans-serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.03em;
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 0.55rem 1.15rem;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+#listen-btn:hover { background: var(--rule); }
+#listen-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.listen-status {
+  font-family: "Archivo", Arial, sans-serif;
+  font-size: 0.72rem;
+  color: var(--ink-soft);
+}
+
+.toc {
+  font-family: "Archivo", Arial, sans-serif;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 1rem;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--rule);
+  margin-bottom: 2rem;
+  list-style: none;
+}
+.toc a { color: var(--ink-soft); text-decoration: none; }
+.toc a:hover { color: var(--accent); }
+
+.article {
+  padding-bottom: 2.4rem;
+  margin-bottom: 2.4rem;
+  border-bottom: 1px solid var(--rule);
+}
+.article:last-of-type { border-bottom: none; }
+
+.kicker {
+  font-family: "Archivo", Arial, sans-serif;
+  font-size: 0.74rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+}
+.kicker .duree, .kicker .dot { color: var(--ink-soft); font-weight: 400; letter-spacing: 0; text-transform: none; }
+
+.titre {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 700;
+  font-size: clamp(1.5rem, 5vw, 2rem);
+  line-height: 1.2;
+  margin: 0 0 0.7rem;
+  text-wrap: balance;
+}
+
+.chapeau {
+  font-style: italic;
+  color: var(--ink-soft);
+  font-size: 1.05rem;
+  margin: 0 0 1.3rem;
+  padding-bottom: 1.1rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.corps p {
+  margin: 0 0 1rem;
+  font-size: 1.02rem;
+}
+.corps p:first-of-type::first-letter {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 700;
+  font-size: 2.8rem;
+  float: left;
+  line-height: 0.8;
+  padding: 0.1rem 0.3rem 0 0;
+  color: var(--accent);
+}
+
+.essentiel {
+  background: var(--paper-2);
+  border-left: 3px solid var(--accent);
+  padding: 1rem 1.2rem;
+  margin: 1.4rem 0 1.2rem;
+  border-radius: 2px;
+}
+.essentiel h3 {
+  font-family: "Archivo", Arial, sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 0.5rem;
+}
+.essentiel ul {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+.essentiel li {
+  font-size: 0.92rem;
+  margin-bottom: 0.4rem;
+  color: var(--ink);
+}
+
+.signature {
+  font-family: "Archivo", Arial, sans-serif;
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+  text-align: right;
+  margin: 0;
+}
+
+.article[data-rubrique="REGARD_DIPLOMATE"] .corps p:first-of-type::first-letter {
+  color: var(--ink-soft);
+}
+
+footer {
+  text-align: center;
+  font-family: "Archivo", Arial, sans-serif;
+  font-size: 0.72rem;
+  color: var(--ink-soft);
+  padding-top: 1.5rem;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+}
+
+@media (max-width: 480px) {
+  .toc { gap: 0.5rem 0.8rem; }
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700;900&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Archivo:wght@400;600&display=swap">
+
+<div class="wrap">
+  <header class="masthead">
+    <div class="eyebrow">Revue de presse diplomatique &middot; édition automatisée</div>
+    <h1>Le Diplomate</h1>
+    <div class="meta">
+      <span>15 décembre 2026</span>
+      <span>&middot;</span>
+      <span>Numéro 69</span>
+      <span>&middot;</span>
+      <span>Générée à 07:50</span>
+    </div>
+  </header>
+
+  <div class="listen-bar">
+    <button id="listen-btn" aria-pressed="false">&#128266; Écouter</button>
+    <span class="listen-status" id="listen-status"></span>
+  </div>
+
+  <ul class="toc">
+    <li><a href="#sec-1">Une</a></li><li><a href="#sec-2">Géopolitique</a></li><li><a href="#sec-3">Géoéconomie</a></li><li><a href="#sec-4">France</a></li><li><a href="#sec-5">Le regard du Diplomate</a></li>
+  </ul>
+
+  <main>
+    
+<section class="article" id="sec-1" data-rubrique="UNE">
+  <div class="kicker"><span class="rubrique">Une</span><span class="dot">&middot;</span><span class="duree">7 min de lecture</span></div>
+  <h2 class="titre">Au G20 de Miami, l'ombre de Poutine éclipse Trump, pendant qu'une trêve de Noël se négocie en coulisses</h2>
+  <p class="chapeau">Resté chez lui, Vladimir Poutine s'est tout de même invité au sommet du G20 par liaison vidéo, échangeant des piques avec plusieurs dirigeants européens. Au même moment, Donald Trump affirme avoir obtenu de Moscou deux trêves pendant les fêtes, tandis que Paris plaide pour qu'elles s'accompagnent d'une vraie désescalade.</p>
+  <div class="corps">
+    <p>Vladimir Poutine n'a pas fait le déplacement au Trump National Doral, près de Miami, où se tient depuis dimanche le sommet du G20 : c'est son ministre des Affaires étrangères Sergueï Lavrov qui dirige la délégation russe sur place, une absence confirmée par le Kremlin début décembre. Mais le président russe s'est néanmoins invité dans les discussions lundi par liaison vidéo, selon le Financial Times, adoptant un ton dur et dénonçant les sanctions occidentales qui pèsent sur l'économie russe. Plusieurs dirigeants européens présents à Doral lui ont répondu sur le même registre, la guerre en Ukraine ayant fini par éclipser l'agenda que l'administration Trump espérait imposer au sommet.</p>
+<p>Cet échange tendu intervient alors que s'esquisse, en parallèle, une initiative diplomatique inédite depuis le début de l'invasion : Donald Trump a annoncé que Vladimir Poutine avait accepté le principe de deux trêves ponctuelles pendant les fêtes de fin d'année, l'une du 31 décembre au 2 janvier pour le Nouvel An, l'autre du 6 au 8 janvier autour du Noël orthodoxe. Le Kremlin a confirmé l'information peu après. Washington discuterait par ailleurs d'une extension de cette pause aux 24, 25 et 26 décembre, sans qu'aucun accord ne soit encore acté sur ce point.</p>
+<p>L'Ukraine, elle, n'a pas été conviée au G20 de Miami. Emmanuel Macron avait pourtant plaidé publiquement, le 11 décembre, pour que Volodymyr Zelensky y soit invité, après avoir indiqué que le président ukrainien se disait « prêt » à respecter une trêve de Noël. Le chef de l'État français a qualifié cette perspective de « formidable avancée », tout en appelant Donald Trump à profiter du sommet pour l'officialiser en présence des deux parties. Le président du Conseil européen, António Costa, a de son côté salué la perspective d'une telle trêve, sans toutefois que l'invitation réclamée par Paris n'ait été suivie d'effet.</p>
+<p>Sur le terrain, cette annonce intervient alors que les frappes de missiles et de drones russes contre l'Ukraine se poursuivent, voire s'intensifient selon plusieurs correspondants de presse, ce qui nourrit le scepticisme d'une partie des chancelleries européennes sur la portée réelle d'une trêve encore non confirmée dans ses modalités précises. Les versions américaine et russe de l'accord restent d'ailleurs à préciser : ni Washington ni Moscou n'ont publié à ce stade de texte conjoint, et la question d'un éventuel échange de prisonniers associé à la trêve, évoquée par certaines agences, n'a pas été confirmée officiellement.</p>
+<p>Pour l'administration américaine, l'enjeu de ce sommet était d'abord de mettre en scène un format inédit : conclusions dictées par la présidence américaine plutôt que déclaration finale négociée, réunions dispersées entre Doral et Mar-a-Lago, sous très haute sécurité. Mais à l'arrivée, c'est moins le format du sommet que l'apparition par écran interposé d'un chef d'État sous mandat d'arrêt de la Cour pénale internationale, et l'esquisse d'une trêve humanitaire encore fragile, qui auront retenu l'attention des chancelleries ce lundi.</p>
+
+  </div>
+  <aside class="essentiel">
+    <h3>L&rsquo;essentiel</h3>
+    <ul>
+      <li>Vladimir Poutine, absent physiquement du G20 de Miami, est intervenu par liaison vidéo lundi et a échangé des piques avec plusieurs dirigeants européens sur les sanctions.</li>
+<li>Donald Trump annonce que Poutine a accepté deux trêves ponctuelles pendant les fêtes (31 décembre-2 janvier et 6-8 janvier) ; une extension aux 24-26 décembre reste à l'étude.</li>
+<li>Emmanuel Macron avait demandé, le 11 décembre, que Zelensky soit invité au G20 ; l'Ukraine n'y a finalement pas été conviée.</li>
+<li>Les frappes russes se poursuivent sur le terrain, ce qui alimente les doutes sur la portée réelle d'une trêve dont les modalités précises ne sont pas encore rendues publiques.</li>
+
+    </ul>
+  </aside>
+  <p class="signature">Par la rédaction du Diplomate</p>
+</section>
+
+<section class="article" id="sec-2" data-rubrique="GEOPOLITIQUE">
+  <div class="kicker"><span class="rubrique">Géopolitique</span><span class="dot">&middot;</span><span class="duree">8 min de lecture</span></div>
+  <h2 class="titre">Serbie, Turquie, ONU : les autres lignes de fracture du sommet</h2>
+  <p class="chapeau">L'explosion de l'usine serbe de Barič aggrave une pénurie européenne de munitions déjà critique ; Washington ouvre la porte à une vente de F-35 à la Turquie après l'abandon annoncé des S-400 russes ; Londres relance la bataille diplomatique autour de la succession d'António Guterres à l'ONU.</p>
+  <div class="corps">
+    <p>L'explosion survenue dans la nuit du 11 au 12 décembre à l'usine Prva Iskra-Namenska, à Barič, à une vingtaine de kilomètres au sud-ouest de Belgrade, continue de produire ses effets. Le bilan humain reste incertain et varie selon les sources : les autorités serbes évoquent une douzaine de morts confirmés, et les estimations du nombre de blessés oscillent entre plusieurs centaines et plus de 1 600 personnes selon les dépêches, un écart qui invite à la prudence sur ces chiffres encore provisoires. Le directeur du site a indiqué que la première détonation avait touché un atelier de séchage automatisé « censé être absolument sûr », tandis que le ministre de la Défense par intérim n'a pas exclu l'hypothèse d'un sabotage, sans qu'aucune conclusion d'enquête n'ait été rendue publique à ce stade.</p>
+<p>Au-delà du drame humain, le Financial Times souligne lundi que cette explosion aggrave une pénurie de munitions qui touche déjà l'ensemble du continent européen : l'usine de Barič était l'une des deux seules installations européennes capables de produire les composés chimiques nécessaires à la fabrication d'obus, de mines et de drones de combat. Sa mise à l'arrêt prolongée pourrait donc peser sur les capacités de réarmement de plusieurs pays européens, à un moment où le renseignement britannique évoquait encore récemment un risque d'intensification de la pression hybride russe sur l'Otan. La présidente de la Commission européenne, Ursula von der Leyen, a assuré que l'Union européenne « se tient aux côtés » de la Serbie et se dit prête à lui apporter toute l'aide nécessaire.</p>
+<p>Position de la France : aucune réaction officielle française n'a été identifiée à ce stade, que ce soit concernant l'explosion elle-même ou ses conséquences sur les capacités européennes de production de munitions.</p>
+<p>Sur un tout autre dossier, Donald Trump a annoncé, en marge du G20, que les États-Unis étaient en négociation pour vendre des avions de combat F-35 à la Turquie, après qu'Ankara a accepté de se défaire de son système de défense antiaérienne russe S-400 — l'obstacle qui avait conduit à l'exclusion turque du programme F-35 depuis 2019. L'annonce fait suite à un entretien entre Donald Trump et le président turc Recep Tayyip Erdoğan en marge du sommet. Si elle se concrétise, cette décision marquerait un tournant dans les relations entre Washington et Ankara, et pourrait relancer les interrogations sur l'équilibre des livraisons d'armement au sein de l'Otan.</p>
+<p>Position de la France : aucune réaction officielle française n'a été identifiée à ce stade sur ce possible accord F-35/S-400.</p>
+<p>Enfin, le Premier ministre britannique Andy Burnham, qui effectuait son tout premier G20, a profité du sommet pour faire savoir qu'il comptait solliciter d'autres dirigeants afin de s'opposer à la candidature de la diplomate émiratie Lana Nusseibeh à la succession d'António Guterres au poste de secrétaire général de l'ONU, dont le mandat s'achève le 31 décembre. La course à ce poste, qui doit en théorie être tranchée avant la fin de l'année dans l'esprit du multilatéralisme selon le ministère français de l'Europe et des Affaires étrangères, ne fait toujours pas consensus.</p>
+<p>Position de la France : le Quai d'Orsay a indiqué souhaiter qu'un ou une secrétaire général(e) soit nommé(e) d'ici la fin de l'année, sans toutefois prendre officiellement parti pour ou contre la candidature de Lana Nusseibeh à ce stade.</p>
+
+  </div>
+  <aside class="essentiel">
+    <h3>L&rsquo;essentiel</h3>
+    <ul>
+      <li>L'usine serbe détruite à Barič était l'une des deux seules capables, en Europe, de produire les composés chimiques des obus, mines et drones de combat — sa perte aggrave la pénurie de munitions du continent.</li>
+<li>Bilan humain encore incertain à Barič : une douzaine de morts confirmés, et un nombre de blessés évalué de plusieurs centaines à plus de 1 600 selon les sources.</li>
+<li>Donald Trump négocierait la vente de F-35 à la Turquie après qu'Ankara a accepté d'abandonner ses systèmes russes S-400.</li>
+<li>Andy Burnham annonce vouloir faire campagne contre la candidate émiratie Lana Nusseibeh à la tête de l'ONU ; aucune position française tranchée n'a été identifiée sur ce dossier.</li>
+
+    </ul>
+  </aside>
+  <p class="signature">Par la rédaction du Diplomate</p>
+</section>
+
+<section class="article" id="sec-3" data-rubrique="GEOECONOMIE">
+  <div class="kicker"><span class="rubrique">Géoéconomie</span><span class="dot">&middot;</span><span class="duree">6 min de lecture</span></div>
+  <h2 class="titre">Nvidia offre un an de crédit à Amazon, la croissance chinoise cale, l'Australie vend son or</h2>
+  <p class="chapeau">Pour garder la main sur ses plus gros clients, Nvidia accorde à Amazon jusqu'à un an pour régler ses achats de puces d'intelligence artificielle. Pendant ce temps, l'activité économique chinoise ralentit en novembre et la banque centrale australienne cède près de la moitié de ses réserves d'or.</p>
+  <div class="corps">
+    <p>Nvidia a accordé à Amazon un délai pouvant aller jusqu'à un an pour régler des dizaines de milliards de dollars d'achats de puces d'intelligence artificielle, selon des informations exclusives du Financial Times. L'objectif du fabricant de semi-conducteurs est de conforter sa position dominante auprès de ses plus gros clients en allégeant le poids des investissements initiaux nécessaires à la construction des infrastructures d'IA. Dans un accord distinct, le groupe Meta a obtenu un délai de paiement de 90 jours pour ses propres achats de processeurs graphiques Nvidia. Ces arrangements interviennent alors que l'endettement mondial adossé aux semi-conducteurs d'IA a déjà franchi les 200 milliards de dollars selon les calculs du Financial Times, la quasi-totalité ayant été levée au cours de la seule année 2026 — une dynamique qui, selon plusieurs analystes, pourrait fragiliser l'ensemble de la chaîne de financement si la demande de puissance de calcul venait à décevoir les attentes du marché.</p>
+<p>En Chine, les derniers indicateurs économiques publiés pour le mois de novembre confirment un ralentissement de l'activité : la croissance industrielle fléchit et la contraction de l'investissement s'aggrave, des signaux qui, selon le Financial Times, trahissent des tensions croissantes dans le modèle chinois fondé sur les exportations. Ce ralentissement survient alors même que Pékin cherche, par la voix de Xi Jinping au G20 puis dans ses échanges bilatéraux avec Paris la semaine dernière, à apaiser les tensions commerciales avec l'Union européenne sans pour autant annoncer de mesure concrète de rééquilibrage. Les coûts d'emprunt chinois sont par ailleurs tombés à un plancher historique de 1,5 %, une anomalie dans le paysage obligataire mondial qui reflète à la fois la faiblesse de la croissance et des pressions déflationnistes persistantes.</p>
+<p>Du côté des réserves de change, la banque centrale australienne a cédé près de la moitié de ses réserves d'or, sa première cession de ce type depuis près de trente ans, selon le Financial Times. Cette décision, justifiée par la faiblesse du dollar australien, s'inscrit dans un mouvement plus large de redistribution des réserves de change que mènent plusieurs banques centrales, dans un contexte où l'or avait pourtant atteint des niveaux élevés ces derniers mois du fait des achats massifs des banques centrales émergentes cherchant à diversifier leurs réserves hors du dollar.</p>
+<p>Enfin, sur le terrain bancaire européen, l'américain State Street explorerait des rapprochements avec certaines activités de la banque suisse UBS, alors que cette dernière doit faire face à de nouvelles exigences de fonds propres votées par le Parlement suisse — une charge supplémentaire d'environ 16 milliards de dollars qui pèserait en particulier sur ses filiales américaines. Ce dossier illustre la manière dont des choix de régulation purement nationaux peuvent redessiner, par ricochet, la carte des alliances bancaires transatlantiques.</p>
+
+  </div>
+  <aside class="essentiel">
+    <h3>L&rsquo;essentiel</h3>
+    <ul>
+      <li>Nvidia accorde à Amazon jusqu'à un an pour payer ses puces d'IA, et 90 jours à Meta pour ses GPU, afin de fidéliser ses plus gros clients.</li>
+<li>L'endettement mondial adossé aux semi-conducteurs d'IA dépasse déjà 200 milliards de dollars, levés presque intégralement en 2026.</li>
+<li>La croissance industrielle chinoise ralentit en novembre et les coûts d'emprunt du pays tombent à un plancher historique de 1,5 %.</li>
+<li>La banque centrale australienne cède près de la moitié de ses réserves d'or, une première depuis trente ans.</li>
+
+    </ul>
+  </aside>
+  <p class="signature">Par la rédaction du Diplomate</p>
+</section>
+
+<section class="article" id="sec-4" data-rubrique="FRANCE">
+  <div class="kicker"><span class="rubrique">France</span><span class="dot">&middot;</span><span class="duree">6 min de lecture</span></div>
+  <h2 class="titre">Lecornu enchaîne les 49.3, prime de Noël et fin de la 2G ce 15 décembre</h2>
+  <p class="chapeau">Le Premier ministre a dégainé deux fois l'article 49.3 en une semaine pour faire adopter le budget de la Sécurité sociale, tandis que la prime de Noël commence à être versée ce lundi et que des appels à manifester le 19 décembre se multiplient sur les réseaux sociaux.</p>
+  <div class="corps">
+    <p>Faute d'accord trouvé avec les socialistes, Sébastien Lecornu a engagé la responsabilité de son gouvernement le 8 décembre pour faire adopter sans vote, en nouvelle lecture à l'Assemblée nationale, le projet de loi de financement de la Sécurité sociale (PLFSS) pour 2027. Le déficit de la Sécurité sociale a été révisé à cette occasion de 12,7 à 14 milliards d'euros. Le Premier ministre a de nouveau eu recours au 49.3 le 11 décembre, cette fois sur le volet « recettes » du même texte. Ce premier recours à l'article 49.3 de la session doit en appeler, selon plusieurs sources parlementaires, à six autres d'ici la fin de l'année pour que l'ensemble des textes budgétaires soit adopté avant le 31 décembre. Deux motions de censure déposées par la gauche à la suite du premier 49.3 ont été examinées le 11 décembre, sans qu'une issue définitive n'ait été confirmée dans les éléments disponibles à ce stade.</p>
+<p>Le mouvement de contestation lycéen et étudiant, qui avait atteint son pic en octobre avant de refluer sensiblement, continue de donner lieu à des foyers de mobilisation ponctuels. Plusieurs médias font état d'une multiplication, ces derniers jours, des appels à manifester le 19 décembre relayés sur les réseaux sociaux, dans un climat social que le gouvernement cherche à apaiser par les annonces budgétaires présentées début décembre sur l'enseignement supérieur, jugées encore insuffisantes par les organisations étudiantes.</p>
+<p>Sur un registre plus pratique, la traditionnelle prime de Noël versée aux bénéficiaires de certains minima sociaux a commencé à être distribuée ce lundi 15 décembre, une procédure automatique qui concerne plus de deux millions de foyers. Le même jour marque, selon plusieurs médias, la fin programmée du réseau 2G pour certains opérateurs — une échéance qui pourrait notamment affecter le bon fonctionnement de l'appel d'urgence automatique de certains véhicules encore dépendants de cette technologie, ainsi que, plus largement, les utilisateurs de téléphones à touches les plus anciens.</p>
+
+  </div>
+  <aside class="essentiel">
+    <h3>L&rsquo;essentiel</h3>
+    <ul>
+      <li>Sébastien Lecornu a déclenché le 49.3 à deux reprises en une semaine (8 et 11 décembre) pour faire adopter le budget de la Sécurité sociale, dont le déficit est révisé à 14 milliards d'euros.</li>
+<li>Deux motions de censure de la gauche ont été examinées le 11 décembre, sans issue confirmée à ce stade.</li>
+<li>Les appels à manifester le 19 décembre se multiplient sur les réseaux sociaux, dans la continuité du mouvement lycéen et étudiant.</li>
+<li>Prime de Noël et fin de la 2G entrent en vigueur ce 15 décembre, avec un risque identifié pour certains appels d'urgence automobiles.</li>
+
+    </ul>
+  </aside>
+  <p class="signature">Par la rédaction du Diplomate</p>
+</section>
+
+<section class="article" id="sec-5" data-rubrique="REGARD_DIPLOMATE">
+  <div class="kicker"><span class="rubrique">Le regard du Diplomate</span><span class="dot">&middot;</span><span class="duree">4 min de lecture</span></div>
+  <h2 class="titre">Une trêve annoncée n'est pas une trêve tenue</h2>
+  <p class="chapeau">Entre l'apparition virtuelle d'un chef d'État sous mandat d'arrêt international et l'annonce, par un tiers, d'une pause humanitaire encore non confirmée dans ses modalités, le sommet de Miami offre une leçon classique sur l'écart entre l'effet d'annonce et l'engagement vérifiable.</p>
+  <div class="corps">
+    <p>Qu'une trêve de Noël soit annoncée par la voix de Donald Trump, plutôt que par un texte conjoint signé à Kiev et à Moscou, n'est pas un détail. L'histoire diplomatique regorge de pauses humanitaires proclamées à grand bruit avant même que leurs modalités ne soient fixées — calendrier précis, périmètre géographique, mécanismes de vérification, sort des prisonniers — et qui se sont parfois évaporées dès les premiers jours faute d'architecture de mise en œuvre. La trêve de Noël de 1914 sur le front occidental, souvent citée en exemple, fut en réalité une fraternisation spontanée des soldats, non un accord d'État ; les trêves négociées entre belligérants étatiques, elles, tiennent rarement sans mécanisme de contrôle indépendant et sans intérêt partagé à les respecter au-delà du symbole. Que les frappes se poursuivent sur le terrain pendant que l'annonce occupe les chancelleries est, en ce sens, un signal à ne pas sous-estimer.</p>
+<p>De la même manière, la participation de Vladimir Poutine au G20 par écran interposé, loin d'être un simple aménagement logistique, dit quelque chose du rapport de force diplomatique du moment : un dirigeant sous mandat d'arrêt de la Cour pénale internationale peut se permettre d'interpeller ses homologues sans jamais s'exposer physiquement à leur contradiction directe, tout en conservant l'initiative de la polémique. Ceci est un point de vue éditorial, non un constat définitif : il invite simplement à distinguer, dans les semaines qui viennent, ce qui relèvera d'une désescalade vérifiable sur le terrain de ce qui ne restera qu'un geste de communication bien calibré pour la période des fêtes.</p>
+
+  </div>
+  <aside class="essentiel">
+    <h3>L&rsquo;essentiel</h3>
+    <ul>
+      <li>Une trêve annoncée par un tiers, sans texte conjoint ni mécanisme de vérification, reste fragile par construction.</li>
+<li>La participation par vidéo d'un dirigeant sous mandat d'arrêt international à un sommet multilatéral est elle-même un signal diplomatique à décoder.</li>
+<li>Point de vue éditorial : invite à distinguer désescalade vérifiable et simple geste de communication, sans trancher par avance laquelle prévaudra.</li>
+
+    </ul>
+  </aside>
+  <p class="signature">L'éditorial du Diplomate</p>
+</section>
+
+  </main>
+
+  <footer>
+    Le Diplomate &mdash; revue de presse générée automatiquement à partir de sources publiques, à usage d&rsquo;étude des relations internationales.
+  </footer>
+</div>
+
+<p id="speech-source" class="sr-only">Une. Au G20 de Miami, l'ombre de Poutine éclipse Trump, pendant qu'une trêve de Noël se négocie en coulisses. Resté chez lui, Vladimir Poutine s'est tout de même invité au sommet du G20 par liaison vidéo, échangeant des piques avec plusieurs dirigeants européens. Au même moment, Donald Trump affirme avoir obtenu de Moscou deux trêves pendant les fêtes, tandis que Paris plaide pour qu'elles s'accompagnent d'une vraie désescalade. Vladimir Poutine n'a pas fait le déplacement au Trump National Doral, près de Miami, où se tient depuis dimanche le sommet du G20 : c'est son ministre des Affaires étrangères Sergueï Lavrov qui dirige la délégation russe sur place, une absence confirmée par le Kremlin début décembre. Mais le président russe s'est néanmoins invité dans les discussions lundi par liaison vidéo, selon le Financial Times, adoptant un ton dur et dénonçant les sanctions occidentales qui pèsent sur l'économie russe. Plusieurs dirigeants européens présents à Doral lui ont répondu sur le même registre, la guerre en Ukraine ayant fini par éclipser l'agenda que l'administration Trump espérait imposer au sommet. Cet échange tendu intervient alors que s'esquisse, en parallèle, une initiative diplomatique inédite depuis le début de l'invasion : Donald Trump a annoncé que Vladimir Poutine avait accepté le principe de deux trêves ponctuelles pendant les fêtes de fin d'année, l'une du 31 décembre au 2 janvier pour le Nouvel An, l'autre du 6 au 8 janvier autour du Noël orthodoxe. Le Kremlin a confirmé l'information peu après. Washington discuterait par ailleurs d'une extension de cette pause aux 24, 25 et 26 décembre, sans qu'aucun accord ne soit encore acté sur ce point. L'Ukraine, elle, n'a pas été conviée au G20 de Miami. Emmanuel Macron avait pourtant plaidé publiquement, le 11 décembre, pour que Volodymyr Zelensky y soit invité, après avoir indiqué que le président ukrainien se disait « prêt » à respecter une trêve de Noël. Le chef de l'État français a qualifié cette perspective de « formidable avancée », tout en appelant Donald Trump à profiter du sommet pour l'officialiser en présence des deux parties. Le président du Conseil européen, António Costa, a de son côté salué la perspective d'une telle trêve, sans toutefois que l'invitation réclamée par Paris n'ait été suivie d'effet. Sur le terrain, cette annonce intervient alors que les frappes de missiles et de drones russes contre l'Ukraine se poursuivent, voire s'intensifient selon plusieurs correspondants de presse, ce qui nourrit le scepticisme d'une partie des chancelleries européennes sur la portée réelle d'une trêve encore non confirmée dans ses modalités précises. Les versions américaine et russe de l'accord restent d'ailleurs à préciser : ni Washington ni Moscou n'ont publié à ce stade de texte conjoint, et la question d'un éventuel échange de prisonniers associé à la trêve, évoquée par certaines agences, n'a pas été confirmée officiellement. Pour l'administration américaine, l'enjeu de ce sommet était d'abord de mettre en scène un format inédit : conclusions dictées par la présidence américaine plutôt que déclaration finale négociée, réunions dispersées entre Doral et Mar-a-Lago, sous très haute sécurité. Mais à l'arrivée, c'est moins le format du sommet que l'apparition par écran interposé d'un chef d'État sous mandat d'arrêt de la Cour pénale internationale, et l'esquisse d'une trêve humanitaire encore fragile, qui auront retenu l'attention des chancelleries ce lundi. Géopolitique. Serbie, Turquie, ONU : les autres lignes de fracture du sommet. L'explosion de l'usine serbe de Barič aggrave une pénurie européenne de munitions déjà critique ; Washington ouvre la porte à une vente de F-35 à la Turquie après l'abandon annoncé des S-400 russes ; Londres relance la bataille diplomatique autour de la succession d'António Guterres à l'ONU. L'explosion survenue dans la nuit du 11 au 12 décembre à l'usine Prva Iskra-Namenska, à Barič, à une vingtaine de kilomètres au sud-ouest de Belgrade, continue de produire ses effets. Le bilan humain reste incertain et varie selon les sources : les autorités serbes évoquent une douzaine de morts confirmés, et les estimations du nombre de blessés oscillent entre plusieurs centaines et plus de 1 600 personnes selon les dépêches, un écart qui invite à la prudence sur ces chiffres encore provisoires. Le directeur du site a indiqué que la première détonation avait touché un atelier de séchage automatisé « censé être absolument sûr », tandis que le ministre de la Défense par intérim n'a pas exclu l'hypothèse d'un sabotage, sans qu'aucune conclusion d'enquête n'ait été rendue publique à ce stade. Au-delà du drame humain, le Financial Times souligne lundi que cette explosion aggrave une pénurie de munitions qui touche déjà l'ensemble du continent européen : l'usine de Barič était l'une des deux seules installations européennes capables de produire les composés chimiques nécessaires à la fabrication d'obus, de mines et de drones de combat. Sa mise à l'arrêt prolongée pourrait donc peser sur les capacités de réarmement de plusieurs pays européens, à un moment où le renseignement britannique évoquait encore récemment un risque d'intensification de la pression hybride russe sur l'Otan. La présidente de la Commission européenne, Ursula von der Leyen, a assuré que l'Union européenne « se tient aux côtés » de la Serbie et se dit prête à lui apporter toute l'aide nécessaire. Position de la France : aucune réaction officielle française n'a été identifiée à ce stade, que ce soit concernant l'explosion elle-même ou ses conséquences sur les capacités européennes de production de munitions. Sur un tout autre dossier, Donald Trump a annoncé, en marge du G20, que les États-Unis étaient en négociation pour vendre des avions de combat F-35 à la Turquie, après qu'Ankara a accepté de se défaire de son système de défense antiaérienne russe S-400 — l'obstacle qui avait conduit à l'exclusion turque du programme F-35 depuis 2019. L'annonce fait suite à un entretien entre Donald Trump et le président turc Recep Tayyip Erdoğan en marge du sommet. Si elle se concrétise, cette décision marquerait un tournant dans les relations entre Washington et Ankara, et pourrait relancer les interrogations sur l'équilibre des livraisons d'armement au sein de l'Otan. Position de la France : aucune réaction officielle française n'a été identifiée à ce stade sur ce possible accord F-35/S-400. Enfin, le Premier ministre britannique Andy Burnham, qui effectuait son tout premier G20, a profité du sommet pour faire savoir qu'il comptait solliciter d'autres dirigeants afin de s'opposer à la candidature de la diplomate émiratie Lana Nusseibeh à la succession d'António Guterres au poste de secrétaire général de l'ONU, dont le mandat s'achève le 31 décembre. La course à ce poste, qui doit en théorie être tranchée avant la fin de l'année dans l'esprit du multilatéralisme selon le ministère français de l'Europe et des Affaires étrangères, ne fait toujours pas consensus. Position de la France : le Quai d'Orsay a indiqué souhaiter qu'un ou une secrétaire général(e) soit nommé(e) d'ici la fin de l'année, sans toutefois prendre officiellement parti pour ou contre la candidature de Lana Nusseibeh à ce stade. Géoéconomie. Nvidia offre un an de crédit à Amazon, la croissance chinoise cale, l'Australie vend son or. Pour garder la main sur ses plus gros clients, Nvidia accorde à Amazon jusqu'à un an pour régler ses achats de puces d'intelligence artificielle. Pendant ce temps, l'activité économique chinoise ralentit en novembre et la banque centrale australienne cède près de la moitié de ses réserves d'or. Nvidia a accordé à Amazon un délai pouvant aller jusqu'à un an pour régler des dizaines de milliards de dollars d'achats de puces d'intelligence artificielle, selon des informations exclusives du Financial Times. L'objectif du fabricant de semi-conducteurs est de conforter sa position dominante auprès de ses plus gros clients en allégeant le poids des investissements initiaux nécessaires à la construction des infrastructures d'IA. Dans un accord distinct, le groupe Meta a obtenu un délai de paiement de 90 jours pour ses propres achats de processeurs graphiques Nvidia. Ces arrangements interviennent alors que l'endettement mondial adossé aux semi-conducteurs d'IA a déjà franchi les 200 milliards de dollars selon les calculs du Financial Times, la quasi-totalité ayant été levée au cours de la seule année 2026 — une dynamique qui, selon plusieurs analystes, pourrait fragiliser l'ensemble de la chaîne de financement si la demande de puissance de calcul venait à décevoir les attentes du marché. En Chine, les derniers indicateurs économiques publiés pour le mois de novembre confirment un ralentissement de l'activité : la croissance industrielle fléchit et la contraction de l'investissement s'aggrave, des signaux qui, selon le Financial Times, trahissent des tensions croissantes dans le modèle chinois fondé sur les exportations. Ce ralentissement survient alors même que Pékin cherche, par la voix de Xi Jinping au G20 puis dans ses échanges bilatéraux avec Paris la semaine dernière, à apaiser les tensions commerciales avec l'Union européenne sans pour autant annoncer de mesure concrète de rééquilibrage. Les coûts d'emprunt chinois sont par ailleurs tombés à un plancher historique de 1,5 %, une anomalie dans le paysage obligataire mondial qui reflète à la fois la faiblesse de la croissance et des pressions déflationnistes persistantes. Du côté des réserves de change, la banque centrale australienne a cédé près de la moitié de ses réserves d'or, sa première cession de ce type depuis près de trente ans, selon le Financial Times. Cette décision, justifiée par la faiblesse du dollar australien, s'inscrit dans un mouvement plus large de redistribution des réserves de change que mènent plusieurs banques centrales, dans un contexte où l'or avait pourtant atteint des niveaux élevés ces derniers mois du fait des achats massifs des banques centrales émergentes cherchant à diversifier leurs réserves hors du dollar. Enfin, sur le terrain bancaire européen, l'américain State Street explorerait des rapprochements avec certaines activités de la banque suisse UBS, alors que cette dernière doit faire face à de nouvelles exigences de fonds propres votées par le Parlement suisse — une charge supplémentaire d'environ 16 milliards de dollars qui pèserait en particulier sur ses filiales américaines. Ce dossier illustre la manière dont des choix de régulation purement nationaux peuvent redessiner, par ricochet, la carte des alliances bancaires transatlantiques. France. Lecornu enchaîne les 49.3, prime de Noël et fin de la 2G ce 15 décembre. Le Premier ministre a dégainé deux fois l'article 49.3 en une semaine pour faire adopter le budget de la Sécurité sociale, tandis que la prime de Noël commence à être versée ce lundi et que des appels à manifester le 19 décembre se multiplient sur les réseaux sociaux. Faute d'accord trouvé avec les socialistes, Sébastien Lecornu a engagé la responsabilité de son gouvernement le 8 décembre pour faire adopter sans vote, en nouvelle lecture à l'Assemblée nationale, le projet de loi de financement de la Sécurité sociale (PLFSS) pour 2027. Le déficit de la Sécurité sociale a été révisé à cette occasion de 12,7 à 14 milliards d'euros. Le Premier ministre a de nouveau eu recours au 49.3 le 11 décembre, cette fois sur le volet « recettes » du même texte. Ce premier recours à l'article 49.3 de la session doit en appeler, selon plusieurs sources parlementaires, à six autres d'ici la fin de l'année pour que l'ensemble des textes budgétaires soit adopté avant le 31 décembre. Deux motions de censure déposées par la gauche à la suite du premier 49.3 ont été examinées le 11 décembre, sans qu'une issue définitive n'ait été confirmée dans les éléments disponibles à ce stade. Le mouvement de contestation lycéen et étudiant, qui avait atteint son pic en octobre avant de refluer sensiblement, continue de donner lieu à des foyers de mobilisation ponctuels. Plusieurs médias font état d'une multiplication, ces derniers jours, des appels à manifester le 19 décembre relayés sur les réseaux sociaux, dans un climat social que le gouvernement cherche à apaiser par les annonces budgétaires présentées début décembre sur l'enseignement supérieur, jugées encore insuffisantes par les organisations étudiantes. Sur un registre plus pratique, la traditionnelle prime de Noël versée aux bénéficiaires de certains minima sociaux a commencé à être distribuée ce lundi 15 décembre, une procédure automatique qui concerne plus de deux millions de foyers. Le même jour marque, selon plusieurs médias, la fin programmée du réseau 2G pour certains opérateurs — une échéance qui pourrait notamment affecter le bon fonctionnement de l'appel d'urgence automatique de certains véhicules encore dépendants de cette technologie, ainsi que, plus largement, les utilisateurs de téléphones à touches les plus anciens. Le regard du Diplomate. Une trêve annoncée n'est pas une trêve tenue. Entre l'apparition virtuelle d'un chef d'État sous mandat d'arrêt international et l'annonce, par un tiers, d'une pause humanitaire encore non confirmée dans ses modalités, le sommet de Miami offre une leçon classique sur l'écart entre l'effet d'annonce et l'engagement vérifiable. Qu'une trêve de Noël soit annoncée par la voix de Donald Trump, plutôt que par un texte conjoint signé à Kiev et à Moscou, n'est pas un détail. L'histoire diplomatique regorge de pauses humanitaires proclamées à grand bruit avant même que leurs modalités ne soient fixées — calendrier précis, périmètre géographique, mécanismes de vérification, sort des prisonniers — et qui se sont parfois évaporées dès les premiers jours faute d'architecture de mise en œuvre. La trêve de Noël de 1914 sur le front occidental, souvent citée en exemple, fut en réalité une fraternisation spontanée des soldats, non un accord d'État ; les trêves négociées entre belligérants étatiques, elles, tiennent rarement sans mécanisme de contrôle indépendant et sans intérêt partagé à les respecter au-delà du symbole. Que les frappes se poursuivent sur le terrain pendant que l'annonce occupe les chancelleries est, en ce sens, un signal à ne pas sous-estimer. De la même manière, la participation de Vladimir Poutine au G20 par écran interposé, loin d'être un simple aménagement logistique, dit quelque chose du rapport de force diplomatique du moment : un dirigeant sous mandat d'arrêt de la Cour pénale internationale peut se permettre d'interpeller ses homologues sans jamais s'exposer physiquement à leur contradiction directe, tout en conservant l'initiative de la polémique. Ceci est un point de vue éditorial, non un constat définitif : il invite simplement à distinguer, dans les semaines qui viennent, ce qui relèvera d'une désescalade vérifiable sur le terrain de ce qui ne restera qu'un geste de communication bien calibré pour la période des fêtes.</p>
+
+<script>
+(function() {
+  var btn = document.getElementById('listen-btn');
+  var status = document.getElementById('listen-status');
+  var text = document.getElementById('speech-source').textContent;
+  var synth = window.speechSynthesis;
+  var utter = null;
+  var speaking = false;
+
+  if (!synth) {
+    btn.disabled = true;
+    status.textContent = "Synthèse vocale indisponible sur ce navigateur.";
+    return;
+  }
+
+  function pickFrenchVoice() {
+    var voices = synth.getVoices() || [];
+    var fr = voices.find(function(v) { return /fr/i.test(v.lang); });
+    return fr || null;
+  }
+
+  function stop() {
+    synth.cancel();
+    speaking = false;
+    btn.textContent = "\u{1F50A} \u00c9couter";
+    btn.setAttribute('aria-pressed', 'false');
+    status.textContent = "";
+  }
+
+  btn.addEventListener('click', function() {
+    if (speaking) {
+      stop();
+      return;
+    }
+    try {
+      utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'fr-FR';
+      var voice = pickFrenchVoice();
+      if (voice) utter.voice = voice;
+      utter.rate = 0.98;
+      utter.onend = stop;
+      utter.onerror = stop;
+      synth.cancel();
+      synth.speak(utter);
+      speaking = true;
+      btn.textContent = "\u23F9 Arrêter la lecture";
+      btn.setAttribute('aria-pressed', 'true');
+      status.textContent = "Lecture en cours\u2026";
+    } catch (e) {
+      status.textContent = "Lecture vocale impossible.";
+    }
+  });
+
+  if (typeof synth.onvoiceschanged !== 'undefined') {
+    synth.onvoiceschanged = function() {};
+  }
+})();
+</script>
