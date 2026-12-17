@@ -1,102 +1,106 @@
 {
-  "date": "2026-12-16",
-  "numero": 70,
-  "heureGeneration": "06:45",
+  "date": "2026-12-17",
+  "numero": 71,
+  "heureGeneration": "08:20",
   "sections": [
     {
       "ordre": 1,
       "rubrique": "UNE",
-      "titre": "Au G20 de Doral, Trump referme la porte à l'Ukraine et choie Poutine et Xi",
-      "chapeau": "Le sommet du G20, organisé pour la première fois dans le club de golf privé du président américain en Floride, s'est achevé mardi sur une note discordante : attaques contre Volodymyr Zelensky, intervention par visioconférence de Vladimir Poutine, et dîner d'apparat avec Xi Jinping. Les alliés européens de Washington, dont la France, ont vivement réagi.",
-      "dureeLectureMin": 8,
+      "titre": "Le Golfe reprend la main face à l'Iran, à mesure que s'éloigne la paix voulue par Washington",
+      "chapeau": "Qatar, Arabie saoudite, Émirats arabes unis et Oman multiplient les contacts bilatéraux directs avec Téhéran, signe que les capitales du Golfe ne comptent plus seulement sur un hypothétique accord de paix américano-iranien pour garantir leur sécurité.",
+      "dureeLectureMin": 6,
       "corpsArticle": [
-        "Donald Trump avait présenté son sommet du G20, organisé les 14 et 15 décembre à son club de golf de Doral, près de Miami, comme une vitrine de son leadership en matière d'intelligence artificielle, d'énergie et de résolution des conflits. Las, ce sont sa tolérance affichée envers la Russie et son hostilité envers l'Ukraine qui ont dominé les deux jours de discussions, creusant une nouvelle fois le fossé entre Washington et ses alliés européens, cinq ans après le début de la guerre.",
-        "En clôture du sommet, le président américain s'en est pris directement à Volodymyr Zelensky, reprochant au président ukrainien d'avoir perdu « 28 % » de son pays. Il a également affirmé que les États-Unis n'avaient besoin « d'aucune des choses » qu'ils échangent avec plusieurs des nations qu'il avait lui-même invitées à la table des discussions, dans une saillie protectionniste inhabituelle pour un sommet censé promouvoir la croissance économique mondiale.",
-        "Ces propos sont intervenus après l'intervention, par liaison vidéo depuis Moscou, de Vladimir Poutine, qui a nié toute invasion de l'Ukraine par la Russie et présenté sa guerre comme « une défense du droit à l'autodétermination » des populations des territoires partiellement occupés et annexés par Moscou. Le président russe a posé des conditions de paix maximalistes, provoquant une volée de condamnations de la part des dirigeants européens présents.",
-        "Emmanuel Macron, qui bouclait ici son dernier sommet du G20 de ce second mandat, a répliqué directement à Vladimir Poutine en lui indiquant qu'il existait un moyen « simple » de mettre fin aux sanctions visant son pays : « Vous n'avez qu'à arrêter la guerre que vous avez commencée. » Selon des responsables présents dans la salle, il n'était pas certain que le président russe soit resté en ligne pour écouter les réponses à son propre discours ; le ministre russe des Affaires étrangères, Sergueï Lavrov, est resté impassible à la table des dirigeants.",
-        "Le sommet s'est refermé mardi soir sur un tout autre registre : un dîner privé entre Donald Trump et Xi Jinping, quatrième rencontre bilatérale en personne entre les deux dirigeants en douze mois, un rythme inédit dans l'histoire des relations sino-américaines. Washington a réservé un traitement de faveur à son homologue chinois, qualifié de « très bon ami », sans que cette proximité affichée ne débouche, selon plusieurs analystes, sur des avancées substantielles.",
-        "L'Ukraine, absente de la table du G20, n'a pas eu voix au chapitre dans ces échanges qui ont pourtant scellé une large part de son sort diplomatique. Pour les chancelleries européennes, le sommet de Doral restera comme la confirmation que l'allié américain s'éloigne, sur ce dossier, des positions défendues depuis 2022 par l'Union européenne et la France."
+        "Depuis plusieurs mois, l'administration Trump négocie, par rounds successifs organisés à Oman puis en Arabie saoudite, un accord destiné à mettre fin à l'escalade avec l'Iran et à encadrer son programme nucléaire. Ces pourparlers, déjà fragiles, se sont encore éloignés d'un compromis ces dernières semaines, selon la presse économique et diplomatique, ravivant l'inquiétude des capitales du Golfe directement exposées à d'éventuelles représailles iraniennes.",
+        "Dans ce contexte, le Qatar, l'Arabie saoudite, les Émirats arabes unis et Oman ont intensifié leurs propres canaux bilatéraux avec Téhéran, cherchant à dissuader directement toute attaque sur leur territoire plutôt que de s'en remettre exclusivement à la médiation américaine. Doha a pris l'initiative : son Premier ministre s'est rendu à Mascate pour engager, avec l'Iran, l'Irak et les pays du Golfe, des discussions sur l'avenir du détroit d'Ormuz, point de passage stratégique pour le commerce pétrolier mondial.",
+        "Cette diplomatie autonome traduit un constat partagé par plusieurs chancelleries du Golfe : la position américaine à l'égard de l'Iran, faite d'alternances entre escalade militaire et reprise de pourparlers, ne garantit plus une stabilité suffisante pour des États qui, à l'image des Émirats arabes unis, ont déjà averti publiquement que la région \"n'a pas besoin d'une nouvelle confrontation\".",
+        "Cette évolution s'inscrit dans un mouvement plus large de diversification des partenariats de sécurité des monarchies du Golfe, engagé depuis plusieurs années à mesure que Washington module son engagement militaire direct au Moyen-Orient.",
+        "Position de la France : aucune réaction officielle française spécifique à cette nouvelle séquence de diplomatie bilatérale golfo-iranienne n'a pu être identifiée à ce stade. Paris avait toutefois affirmé en mars sa disposition à participer à la défense des pays du Golfe visés par des frappes iraniennes, et la diplomatie française avait engagé en juin, avec Doha, des échanges sur les voies de désescalade régionale, sans que le détail de cette nouvelle initiative n'ait, à ce jour, fait l'objet d'un commentaire public du Quai d'Orsay."
       ],
       "essentiel": [
-        "Trump attaque Zelensky et revendique ne pas avoir besoin des échanges commerciaux avec plusieurs invités du G20",
-        "Poutine nie l'invasion de l'Ukraine en visioconférence et pose des conditions de paix maximalistes",
-        "Macron réplique publiquement à Poutine : « Vous n'avez qu'à arrêter la guerre que vous avez commencée »",
-        "Trump et Xi dînent en tête-à-tête pour la quatrième fois en un an, sans avancée substantielle annoncée"
+        "Qatar, Arabie saoudite, Émirats arabes unis et Oman intensifient leurs contacts bilatéraux directs avec l'Iran.",
+        "Objectif affiché : se prémunir contre d'éventuelles représailles iraniennes sans attendre un hypothétique accord américano-iranien.",
+        "Doha a engagé avec l'Iran, l'Irak et les pays du Golfe des discussions sur l'avenir du détroit d'Ormuz.",
+        "Aucune réaction officielle française spécifique identifiée ; Paris avait affirmé en mars sa disponibilité à aider à la défense du Golfe."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 2,
       "rubrique": "GEOPOLITIQUE",
-      "titre": "Succession bloquée à l'ONU, dégel de façade entre Washington et Pékin",
-      "chapeau": "Au-delà du G20, deux dossiers structurent la semaine diplomatique : l'impasse persistante sur la succession d'António Guterres à la tête des Nations unies, et la poursuite d'un dialogue sino-américain plus théâtral que substantiel.",
-      "dureeLectureMin": 6,
+      "titre": "Après le G20, Washington persiste à désigner Zelensky comme l'obstacle ; l'ONU, l'Allemagne et l'Argentine sous tension",
+      "chapeau": "Trois jours après la clôture houleuse du G20 de Doral, les propos tenus en coulisses par Donald Trump continuent d'alimenter la crise de confiance avec Kyiv. Ailleurs, la course à la succession de l'ONU se poursuit, pendant que l'Allemagne et l'Argentine connaissent chacune une secousse politique majeure.",
+      "dureeLectureMin": 5,
       "corpsArticle": [
-        "Le mandat d'António Guterres s'achève le 31 décembre, et son successeur devrait théoriquement entrer en fonction dès le 1er janvier 2027. Mais le Conseil de sécurité reste dans l'impasse : plusieurs tours de scrutins indicatifs se sont succédé ces derniers mois sans qu'aucun des candidats en lice ne recueille le soutien des cinq membres permanents, chacun disposant d'un droit de veto sur la nomination. Diplomates et responsables occidentaux tentent désormais, dans l'urgence, de s'accorder sur un éventuel dirigeant par intérim, une situation inédite depuis les années 1960 pour l'organisation.",
-        "Position de la France : le Quai d'Orsay n'a pas pris parti publiquement pour l'un des candidats en lice. Dans une réponse publiée sur son site, le ministère des Affaires étrangères rappelle que le processus de sélection est en cours et réaffirme l'attachement de Paris au multilatéralisme, sans désigner de favori ni commenter l'hypothèse d'un intérim. Aucune déclaration française plus précise sur l'issue du blocage n'a pu être identifiée à ce stade.",
-        "En parallèle, Donald Trump et Xi Jinping ont scellé le sommet de Doral par un dîner privé, leur quatrième rencontre en personne en douze mois. Mais cette séquence de bonhomie présidentielle masque, selon de nombreux analystes, une relation entrée dans une phase de « statu quo stratégique » : la trêve commerciale entre les deux pays doit expirer le 10 janvier, les tensions s'accentuent autour des restrictions américaines sur l'exportation de semi-conducteurs avancés vers la Chine, et Pékin continue de restreindre ses propres livraisons de minerais critiques aux entreprises américaines. Même les initiatives les plus modestes, comme un dialogue bilatéral sur l'intelligence artificielle évoqué par Donald Trump, restent au point mort.",
-        "Position de la France : aucune réaction officielle française n'a été identifiée à ce stade sur cette séquence spécifique des relations sino-américaines. Paris s'exprime traditionnellement sur ce dossier par la voix de l'Union européenne, qui n'a pas publié de commentaire distinct sur le dîner Trump-Xi au moment de la rédaction de cette édition."
+        "Selon des informations du Washington Post reprises par plusieurs médias, Donald Trump a indiqué en privé à des dirigeants européens, en marge du G20 de Doral déjà couvert dans notre édition du 16 décembre, qu'il considérait désormais Volodymyr Zelensky comme le principal obstacle à un accord de paix avec la Russie. Le président américain avait publiquement résumé sa position en estimant qu'\"il faut être deux pour danser le tango\", renvoyant Kyiv et Moscou dos à dos.",
+        "Resté à l'écart du sommet — Donald Trump n'ayant proposé de l'y inviter qu'à la condition que la guerre prenne fin —, Volodymyr Zelensky a répliqué dans une interview à la chaîne Newsmax en demandant qui, de Vladimir Poutine ou de Donald Trump, \"est le patron dans la pièce\". Le secrétaire d'État Marco Rubio a qualifié ces propos d'\"ingrats\", selon l'AFP. Plusieurs membres du G20 — l'Australie, l'Allemagne et le Royaume-Uni notamment — ont depuis réaffirmé leur soutien au président ukrainien, signe que la ligne de Washington ne fait pas consensus parmi les alliés occidentaux de Kyiv.",
+        "Position de la France : aucune nouvelle réaction officielle française à cet échange entre Washington et Kyiv n'a pu être identifiée à ce stade, au-delà de la réplique d'Emmanuel Macron à Vladimir Poutine lors du sommet lui-même, déjà rapportée dans notre édition précédente.",
+        "Le mandat d'António Guterres à la tête des Nations unies s'achève le 31 décembre après dix années de mandat, et son successeur doit entrer en fonction dès le 1er janvier 2027. Le Conseil de sécurité reste divisé sur le choix du prochain secrétaire général, la tradition de rotation régionale plaidant cette fois pour un candidat latino-américain, parmi lesquels figureraient Michelle Bachelet et Rebeca Grynspan.",
+        "Position de la France : Emmanuel Macron a indiqué le 14 décembre que la France restait \"ouverte à plusieurs candidats\" et se montrait favorable à ce que le poste revienne à une personnalité latino-américaine, conformément à l'usage de rotation régionale. Le chef de l'État a rappelé que la France, comme les autres membres permanents, ne rend pas publics ses votes au sein du Conseil de sécurité. Paris a par ailleurs explicitement écarté la candidature de Viktor Orbán, le ministre de l'Europe et des Affaires étrangères ayant jugé que le poste ne devait pas devenir \"un lot de consolation\" pour un dirigeant battu dans les urnes.",
+        "En Allemagne, l'élan réformateur du chancelier Friedrich Merz est à l'arrêt après l'élection du premier ministre-président régional d'extrême droite depuis la fin du nazisme, un scrutin qui fragilise la coalition au pouvoir à Berlin et illustre la poussée de l'AfD dans les Länder de l'Est. Position de la France : aucune réaction officielle française identifiée à ce stade.",
+        "En Argentine, le Congrès a suspendu la tenue des primaires présidentielles de 2027, une décision qui profite au président libéral Javier Milei en lui évitant un test électoral intermédiaire jugé risqué pour la stabilité des marchés avant le scrutin d'octobre. Position de la France : aucune réaction officielle française identifiée à ce stade."
       ],
       "essentiel": [
-        "Le mandat de Guterres s'achève le 31 décembre sans accord sur son successeur au Conseil de sécurité",
-        "La France défend le multilatéralisme mais ne désigne aucun candidat favori",
-        "Trump et Xi dînent en tête-à-tête, mais la trêve commerciale expire le 10 janvier",
-        "Tensions persistantes sur les semi-conducteurs et les minerais critiques entre Washington et Pékin"
+        "Selon le Washington Post, Trump a désigné en privé Zelensky comme le principal obstacle à la paix ; Rubio juge les propos de Zelensky \"ingrats\".",
+        "Australie, Allemagne et Royaume-Uni réaffirment leur soutien à Kyiv, sans ligne occidentale commune.",
+        "La succession d'António Guterres à l'ONU reste disputée ; Macron dit privilégier un candidat latino-américain et écarte Orbán.",
+        "Allemagne : la coalition Merz fragilisée par une percée régionale de l'AfD ; Argentine : Milei obtient l'annulation des primaires 2027."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 3,
       "rubrique": "GEOECONOMIE",
-      "titre": "Fin annoncée du GNL russe en Europe, accord commercial UE-Inde, Nvidia fragilisé",
-      "chapeau": "Trois dossiers de géoéconomie structurent la fin d'année : l'échéance du 31 décembre pour les importations européennes de gaz naturel liquéfié russe, la signature prochaine d'un accord commercial historique entre l'Union européenne et l'Inde, et la chute de Nvidia sur fond de tensions commerciales autour de l'intelligence artificielle.",
-      "dureeLectureMin": 7,
+      "titre": "Déréglementation bancaire, facture énergétique européenne et verrous technologiques sino-américains",
+      "chapeau": "Trois dynamiques structurent la géoéconomie du jour : l'essor du crédit bancaire américain et britannique porté par la dérégulation, le poids croissant du coût de l'énergie sur la compétitivité industrielle européenne, et les tensions persistantes autour du contrôle des exportations de semi-conducteurs vers la Chine.",
+      "dureeLectureMin": 4,
       "corpsArticle": [
-        "Le règlement européen qui organise la sortie du gaz russe prévoit la fin des importations de gaz naturel liquéfié (GNL) russe d'ici au 31 décembre 2026, et celle du gaz acheminé par gazoduc d'ici à l'automne 2027. Or l'Union européenne demeure, selon Eurostat, largement dépendante : la Russie représentait encore, au deuxième trimestre 2026, 17,3 % des importations européennes de GNL, et le bloc aurait dépensé plus de 10 milliards d'euros pour acheter du gaz liquéfié issu du projet russe Yamal sur les onze premiers mois de l'année. Paris a par ailleurs proposé de restreindre les importations de carburants en provenance de Russie, avec des sanctions qui pourraient cibler directement les pétroliers et les services maritimes assurant leur transport, selon des informations de presse début décembre. La haute représentante de l'UE Kaja Kallas a par ailleurs exclu tout assouplissement du plafonnement du prix du pétrole russe, écartant une proposition en ce sens.",
-        "Sur le front commercial, les Vingt-Sept ont approuvé le 10 décembre la signature de l'accord de libre-échange conclu en janvier avec l'Inde, considéré par la Commission européenne comme l'un des plus ambitieux jamais négociés par le bloc. Le texte, qui doit encore passer devant le Conseil et le Parlement européen, prévoit des protections pour les secteurs sensibles — automobile, agriculture, acier — tout en abaissant les droits de douane sur plusieurs filières, dont celle du vin : la fédération française des exportateurs de vins et spiritueux (FEVS) a salué une avancée significative pour un secteur en difficulté sur d'autres marchés. L'organisation agricole européenne Copa-Cogeca a de son côté qualifié l'accord d'« équilibré », tout en appelant à la vigilance sur les filières les plus exposées, dans un contexte où l'accord UE-Mercosur reste, lui, toujours bloqué.",
-        "Enfin, la valorisation de Nvidia a été divisée par deux depuis son pic d'octobre, le fabricant de puces perdant environ 2 900 milliards de dollars de capitalisation boursière en quelques semaines, sur fond d'inquiétudes croissantes concernant le commerce de matériel d'intelligence artificielle et la concurrence sino-américaine. À Washington, le secrétaire au Commerce Howard Lutnick a dû affronter des élus furieux lui demandant des comptes sur l'autorisation accordée à certains semi-conducteurs avancés pour rejoindre des entreprises chinoises. Dans le même temps, Oracle a annoncé rembourser 13,3 milliards de dollars de pré-paiements à des clients après l'abandon de plusieurs contrats, conséquence directe du durcissement des règles américaines d'exportation de puces IA."
+        "Les plus grandes banques américaines et britanniques ont mis à profit un allègement substantiel de leurs exigences de fonds propres pour accroître leur capacité de prêt de 2 200 milliards de dollars sur l'année écoulée, selon un rapport du cabinet Alvarez & Marsal. Cet allègement, porté par la politique de dérégulation de l'administration Trump et par des années de lobbying intense des établissements financiers, devrait in fine libérer environ 3 100 milliards de dollars de capacité de prêt supplémentaire.",
+        "Ce mouvement accentue une divergence financière croissante entre les banques américaines et britanniques, d'une part, et leurs concurrentes européennes et suisses, toujours soumises à une réglementation plus stricte, d'autre part — une asymétrie qui pourrait peser sur la compétitivité des établissements du continent dans le financement des investissements massifs dans les puces d'intelligence artificielle et les centres de données.",
+        "En Europe, le coût élevé de l'énergie continue de peser sur la compétitivité industrielle du continent, un sujet qui alimente les débats sur la stratégie de réindustrialisation et sur la dépendance énergétique européenne, dans un contexte de recomposition des flux gaziers et pétroliers mondiaux liée à la guerre en Ukraine et aux tensions au Moyen-Orient.",
+        "Sur le front technologique, le secrétaire au Commerce américain Howard Lutnick doit s'exprimer devant la commission bancaire du Sénat sur les exportations de puces Nvidia, alors que la presse économique rapporte l'existence d'un marché noir permettant à des entreprises chinoises de contourner les restrictions américaines pour accéder à des modèles d'intelligence artificielle occidentaux. Cette porosité des contrôles à l'exportation illustre les limites des outils de découplage technologique sino-américain, un an après leur durcissement."
       ],
       "essentiel": [
-        "Les importations de GNL russe vers l'Europe doivent cesser le 31 décembre, malgré une dépendance encore significative",
-        "La France propose de restreindre les importations de carburants russes et de viser les pétroliers",
-        "L'UE approuve la signature de son accord commercial avec l'Inde, avec des gains pour la filière viticole française",
-        "Nvidia perd la moitié de sa valeur depuis octobre, Oracle rembourse 13,3 milliards de dollars de clients"
+        "Les banques américaines et britanniques ont dégagé 2 200 milliards de dollars de capacité de prêt supplémentaire grâce à la dérégulation.",
+        "Cette dérégulation creuse l'écart avec des banques européennes et suisses toujours contraintes par des règles plus strictes.",
+        "Le coût de l'énergie continue de peser sur la compétitivité industrielle européenne.",
+        "Washington examine la porosité des contrôles à l'exportation de puces IA vers la Chine."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 4,
       "rubrique": "FRANCE",
-      "titre": "Budget 2027, affaire du RN et bataille présidentielle : la rentrée politique se durcit",
-      "chapeau": "Sur le plan intérieur, trois dossiers occupent la scène politique française : les tensions sociales autour du budget 2027 du gouvernement Lecornu, un nouveau rebondissement judiciaire dans l'affaire des assistants parlementaires européens du Rassemblement national, et les premiers affrontements de la campagne présidentielle de 2027.",
-      "dureeLectureMin": 6,
+      "titre": "Budget 2027 sous 49.3, menace de grève pendant les fêtes et plainte de Rima Hassan contre Laurent Nuñez",
+      "chapeau": "Sur le plan intérieur, le gouvernement Lecornu poursuit au forceps l'adoption du budget de la Sécurité sociale pour 2027, tandis que la perspective de nouvelles mobilisations sociales pendant les fêtes et une plainte déposée par la députée européenne Rima Hassan contre le ministre de l'Intérieur animent le débat politique.",
+      "dureeLectureMin": 4,
       "corpsArticle": [
-        "Le Premier ministre Sébastien Lecornu avait présenté en septembre un budget 2027 qualifié d'« offensif », reposant sur 54 milliards d'euros d'économies. Ce plan a suscité une contestation sociale continue : une mobilisation du 5 novembre a rassemblé, selon les chiffres, entre 600 000 et 1,6 million de manifestants à travers le pays, conduisant le gouvernement à annoncer une conférence sociale avec syndicats et patronat. Le Parti socialiste a par ailleurs indiqué qu'il ne soutiendrait pas ce budget comme il l'avait fait pour celui de 2026, laissant planer une incertitude sur son adoption parlementaire alors que les débats se poursuivent en fin d'année.",
-        "Dans l'affaire dite des assistants parlementaires européens du Rassemblement national, la Cour de cassation a annoncé le 10 décembre que l'examen des pourvois de Marine Le Pen et de ses coprévenus devrait se tenir le 4 mars 2027, avec une décision attendue au plus tard début avril. La chambre criminelle doit au préalable attendre la réponse du Conseil constitutionnel à une question prioritaire de constitutionnalité déposée par la défense, qui conteste l'application aux eurodéputés de l'article du code pénal visant le détournement de fonds publics, ainsi que la qualification des fonds versés par le Parlement européen.",
-        "Sur le terrain électoral, la campagne pour la présidentielle de 2027 s'est accélérée ces derniers jours. À gauche, Raphaël Glucksmann a tenu début décembre son premier grand meeting parisien, se présentant comme le recours face à un « second tour suicidaire » qui opposerait Jean-Luc Mélenchon à Marine Le Pen ; un sondage Elabe publié le 12 décembre le crédite d'une avance sur l'ancien président François Hollande, sans toutefois lever l'obstacle que représente la candidature de Jean-Luc Mélenchon au premier tour. Au centre et à droite, Édouard Philippe poursuit la présentation de son programme, promettant des réformes qu'il qualifie de radicales, tandis que son parti Horizons évoque la possibilité d'une bannière commune et de candidats uniques pour les prochaines élections législatives."
+        "Le Premier ministre Sébastien Lecornu a de nouveau engagé la responsabilité de son gouvernement par l'article 49.3 sur le projet de loi de financement de la Sécurité sociale (PLFSS) pour 2027, après un premier recours à cet article sur la partie \"recettes\" du texte. Les motions de censure déposées par la gauche ont été rejetées, le Rassemblement national ayant fait savoir qu'il ne souhaitait pas provoquer la chute du gouvernement. Le calendrier gouvernemental prévoit encore un recours à la procédure sur les dépenses, puis en lecture définitive, avant une adoption visée pour le 19 décembre.",
+        "Ce climat budgétaire tendu s'accompagne d'une prudence accrue des ménages et des entreprises français, qui resserrent leurs dépenses à l'approche de l'élection présidentielle de l'an prochain et dans un contexte de finances publiques dégradées, ce qui pèse sur une économie déjà atone, selon la presse économique.",
+        "Dans ce contexte, des organisations syndicales et les oppositions de gauche dénoncent la perspective de nouvelles mobilisations sociales pendant la période des fêtes de fin d'année. Le Parti communiste et La France insoumise ont accusé le gouvernement de \"chantage\" et dénoncé un \"choix du pourrissement\" de la situation sociale, dans la continuité d'une journée de grève du secteur public et privé, début décembre, pour la revalorisation des salaires.",
+        "Sur le plan judiciaire, la députée européenne Rima Hassan a annoncé avoir porté plainte contre le ministre de l'Intérieur Laurent Nuñez pour \"violation du secret de l'enquête\", après des révélations diffusées par l'émission \"Complément d'enquête\"."
       ],
       "essentiel": [
-        "Le budget 2027 de Sébastien Lecornu, fondé sur 54 milliards d'économies, reste contesté socialement et politiquement",
-        "La Cour de cassation fixe au 4 mars 2027 l'examen des pourvois de Marine Le Pen dans l'affaire des assistants européens",
-        "Glucksmann se positionne contre un duel Mélenchon-Le Pen au second tour de 2027",
-        "Édouard Philippe poursuit la présentation de son programme et explore une candidature unique à droite"
+        "Sébastien Lecornu enchaîne les 49.3 sur le budget de la Sécurité sociale 2027 ; adoption définitive visée au 19 décembre.",
+        "Ménages et entreprises resserrent leurs dépenses à l'approche de la présidentielle, dans un climat de finances publiques dégradées.",
+        "PCF et LFI dénoncent un risque de grève pendant les fêtes de fin d'année.",
+        "Rima Hassan porte plainte contre Laurent Nuñez pour violation du secret de l'enquête."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 5,
       "rubrique": "REGARD_DIPLOMATE",
-      "titre": "La diplomatie des petits-fours ne fait pas la paix",
-      "chapeau": "Entre le faste du G20 de Doral et le blocage persistant de l'ONU, un même enseignement pour qui lit l'actualité diplomatique : la forme et le fond ne coïncident pas toujours.",
-      "dureeLectureMin": 4,
+      "titre": "Quand les clients doutent de leur protecteur",
+      "chapeau": "Du G20 de Doral à la diplomatie autonome des monarchies du Golfe, une même question affleure : que fait un allié lorsqu'il sent son protecteur se lasser ?",
+      "dureeLectureMin": 3,
       "corpsArticle": [
-        "Le sommet de Doral offre, à sa manière, une leçon de lecture diplomatique utile : la mise en scène d'un sommet — sacs cadeaux personnalisés, dîner de homard à Mar-a-Lago, dîner privé entre deux chefs d'État qui se disent « très bons amis » — ne doit jamais être confondue avec la substance des rapports de force qu'elle recouvre. Le rapprochement affiché entre Washington et Pékin n'a pas empêché l'expiration prochaine de leur trêve commerciale ni la poursuite de la guerre des minerais critiques et des semi-conducteurs ; la réception chaleureuse réservée à l'intervention de Vladimir Poutine par certains n'a pas empêché Emmanuel Macron de lui répondre, sans détour, que la fin des sanctions ne tenait qu'à l'arrêt de la guerre. Dans les deux cas, le théâtre protocolaire masquait, et révélait en même temps, des lignes de fracture inchangées.",
-        "Cette semaine rappelle aussi qu'une diplomatie multilatérale qui ne parvient plus à se choisir un secrétaire général avant l'expiration du mandat de son prédécesseur n'est pas une simple anecdote bureaucratique : c'est le symptôme d'un système international où le droit de veto des grandes puissances paralyse de plus en plus souvent les instances censées les dépasser. Entre un G20 réduit à un théâtre bilatéral et une ONU incapable de se doter d'un chef en temps voulu, le même constat s'impose : les lieux de la diplomatie multilatérale survivent à leurs fonctions, mais peinent de plus en plus à les remplir. C'est un point de vue, non un verdict — l'histoire diplomatique a connu d'autres passages à vide suivis de rebonds inattendus."
+        "La scène observée à Doral puis prolongée en coulisses — un président américain qui, en privé, désigne l'allié ukrainien plutôt que l'agresseur russe comme \"l'obstacle\" à la paix — n'est pas un simple accroc protocolaire. Elle illustre un mécanisme classique des relations de dépendance stratégique : lorsque le protecteur cherche une sortie de crise à moindre coût, c'est souvent le client le plus vulnérable, et non l'adversaire, qui se voit sommé de faire les concessions. Ce déplacement du fardeau diplomatique, documenté de longue date dans les relations de protection asymétriques, ne dit rien de la justesse des torts, mais beaucoup sur la hiérarchie réelle du pouvoir de négociation.",
+        "La diplomatie bilatérale que nouent de leur propre initiative Doha, Riyad, Abou Dabi et Mascate avec Téhéran peut se lire comme la réponse rationnelle à ce même risque : plutôt que d'attendre un arbitrage américain jugé de plus en plus incertain, les capitales du Golfe gèrent directement leur exposition. Ce réflexe d'autonomisation, qui n'est pas propre au Golfe, est l'un des signes les plus sûrs qu'un ordre régional entre dans une phase de recomposition — bien avant que les textes diplomatiques ou les communiqués officiels n'en prennent acte. C'est un constat, non un pronostic : l'histoire regorge d'ordres que l'on a crus durablement installés et qui se sont pourtant recomposés en quelques années à peine."
       ],
       "essentiel": [
-        "Le faste protocolaire d'un sommet ne doit jamais être pris pour la substance des rapports de force",
-        "Le blocage à l'ONU illustre la paralysie croissante du multilatéralisme face aux vetos des grandes puissances",
-        "Point de vue éditorial, non un constat définitif"
+        "Dans une relation de dépendance stratégique, c'est souvent le client le plus vulnérable qui se voit sommé de faire des concessions.",
+        "L'autonomisation diplomatique du Golfe face à l'Iran est un symptôme d'un ordre régional en recomposition.",
+        "Point de vue éditorial, non un fait établi."
       ],
       "signature": "L'éditorial du Diplomate"
     }
