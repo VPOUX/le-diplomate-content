@@ -1,0 +1,439 @@
+<title>Le Diplomate &mdash; 17 décembre 2026</title>
+<meta name="claude:search" content="Revue de presse diplomatique quotidienne &laquo;&nbsp;Le Diplomate&nbsp;&raquo; du 17 décembre 2026, numéro 71. Page de lecture façon journal papier avec cinq rubriques (Une, Géopolitique, Géoéconomie, France, Le regard du Diplomate) et un bouton pour écouter l'édition à voix haute via la synthèse vocale du navigateur.">
+<style>
+:root {
+  --paper: #f2efe4;
+  --paper-2: #eae5d5;
+  --ink: #221d16;
+  --ink-soft: #5a5146;
+  --rule: #c9bfa6;
+  --accent: #7a2a22;
+  --accent-soft: #efe0d6;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #171310;
+    --paper-2: #1f1a15;
+    --ink: #ece4d6;
+    --ink-soft: #b8ac98;
+    --rule: #4a4238;
+    --accent: #d98f7c;
+    --accent-soft: #2c211c;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #171310;
+  --paper-2: #1f1a15;
+  --ink: #ece4d6;
+  --ink-soft: #b8ac98;
+  --rule: #4a4238;
+  --accent: #d98f7c;
+  --accent-soft: #2c211c;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Source Serif 4", "Iowan Old Style", Georgia, serif;
+  line-height: 1.6;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+
+.wrap {
+  max-width: 680px;
+  margin: 0 auto;
+  padding-bottom: 4rem;
+}
+
+.masthead {
+  text-align: center;
+  padding: 2.25rem 0 1.25rem;
+  border-bottom: 3px double var(--rule);
+  margin-bottom: 1.5rem;
+}
+.masthead .eyebrow {
+  font-family: "Archivo", Arial, sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+.masthead h1 {
+  font-family: "Fraunces", "Iowan Old Style", Georgia, serif;
+  font-weight: 900;
+  font-size: clamp(2.4rem, 9vw, 3.6rem);
+  letter-spacing: 0.01em;
+  margin: 0.2rem 0 0.4rem;
+}
+.masthead .meta {
+  font-family: "Archivo", Arial, sans-serif;
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+  display: flex;
+  justify-content: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.listen-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  margin: 1.1rem 0 1.6rem;
+}
+#listen-btn {
+  font-family: "Archivo", Arial, sans-serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.03em;
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  padding: 0.55rem 1.15rem;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+#listen-btn:hover { background: var(--rule); }
+#listen-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.listen-status {
+  font-family: "Archivo", Arial, sans-serif;
+  font-size: 0.72rem;
+  color: var(--ink-soft);
+}
+
+.toc {
+  font-family: "Archivo", Arial, sans-serif;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 1rem;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--rule);
+  margin-bottom: 2rem;
+  list-style: none;
+}
+.toc a { color: var(--ink-soft); text-decoration: none; }
+.toc a:hover { color: var(--accent); }
+
+.article {
+  padding-bottom: 2.4rem;
+  margin-bottom: 2.4rem;
+  border-bottom: 1px solid var(--rule);
+}
+.article:last-of-type { border-bottom: none; }
+
+.kicker {
+  font-family: "Archivo", Arial, sans-serif;
+  font-size: 0.74rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+}
+.kicker .duree, .kicker .dot { color: var(--ink-soft); font-weight: 400; letter-spacing: 0; text-transform: none; }
+
+.titre {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 700;
+  font-size: clamp(1.5rem, 5vw, 2rem);
+  line-height: 1.2;
+  margin: 0 0 0.7rem;
+  text-wrap: balance;
+}
+
+.chapeau {
+  font-style: italic;
+  color: var(--ink-soft);
+  font-size: 1.05rem;
+  margin: 0 0 1.3rem;
+  padding-bottom: 1.1rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.corps p {
+  margin: 0 0 1rem;
+  font-size: 1.02rem;
+}
+.corps p:first-of-type::first-letter {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 700;
+  font-size: 2.8rem;
+  float: left;
+  line-height: 0.8;
+  padding: 0.1rem 0.3rem 0 0;
+  color: var(--accent);
+}
+
+.essentiel {
+  background: var(--paper-2);
+  border-left: 3px solid var(--accent);
+  padding: 1rem 1.2rem;
+  margin: 1.4rem 0 1.2rem;
+  border-radius: 2px;
+}
+.essentiel h3 {
+  font-family: "Archivo", Arial, sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 0.5rem;
+}
+.essentiel ul {
+  margin: 0;
+  padding-left: 1.1rem;
+}
+.essentiel li {
+  font-size: 0.92rem;
+  margin-bottom: 0.4rem;
+  color: var(--ink);
+}
+
+.signature {
+  font-family: "Archivo", Arial, sans-serif;
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+  text-align: right;
+  margin: 0;
+}
+
+.article[data-rubrique="REGARD_DIPLOMATE"] .corps p:first-of-type::first-letter {
+  color: var(--ink-soft);
+}
+
+footer {
+  text-align: center;
+  font-family: "Archivo", Arial, sans-serif;
+  font-size: 0.72rem;
+  color: var(--ink-soft);
+  padding-top: 1.5rem;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0,0,0,0);
+}
+
+@media (max-width: 480px) {
+  .toc { gap: 0.5rem 0.8rem; }
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700;900&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Archivo:wght@400;600&display=swap">
+
+<div class="wrap">
+  <header class="masthead">
+    <div class="eyebrow">Revue de presse diplomatique &middot; édition automatisée</div>
+    <h1>Le Diplomate</h1>
+    <div class="meta">
+      <span>17 décembre 2026</span>
+      <span>&middot;</span>
+      <span>Numéro 71</span>
+      <span>&middot;</span>
+      <span>Générée à 08:20</span>
+    </div>
+  </header>
+
+  <div class="listen-bar">
+    <button id="listen-btn" aria-pressed="false">&#128266; Écouter</button>
+    <span class="listen-status" id="listen-status"></span>
+  </div>
+
+  <ul class="toc">
+    <li><a href="#sec-1">Une</a></li><li><a href="#sec-2">Géopolitique</a></li><li><a href="#sec-3">Géoéconomie</a></li><li><a href="#sec-4">France</a></li><li><a href="#sec-5">Le regard du Diplomate</a></li>
+  </ul>
+
+  <main>
+
+<section class="article" id="sec-1" data-rubrique="UNE">
+  <div class="kicker"><span class="rubrique">Une</span><span class="dot">&middot;</span><span class="duree">6 min de lecture</span></div>
+  <h2 class="titre">Le Golfe reprend la main face à l'Iran, à mesure que s'éloigne la paix voulue par Washington</h2>
+  <p class="chapeau">Qatar, Arabie saoudite, Émirats arabes unis et Oman multiplient les contacts bilatéraux directs avec Téhéran, signe que les capitales du Golfe ne comptent plus seulement sur un hypothétique accord de paix américano-iranien pour garantir leur sécurité.</p>
+  <div class="corps">
+    <p>Depuis plusieurs mois, l'administration Trump négocie, par rounds successifs organisés à Oman puis en Arabie saoudite, un accord destiné à mettre fin à l'escalade avec l'Iran et à encadrer son programme nucléaire. Ces pourparlers, déjà fragiles, se sont encore éloignés d'un compromis ces dernières semaines, selon la presse économique et diplomatique, ravivant l'inquiétude des capitales du Golfe directement exposées à d'éventuelles représailles iraniennes.</p>
+    <p>Dans ce contexte, le Qatar, l'Arabie saoudite, les Émirats arabes unis et Oman ont intensifié leurs propres canaux bilatéraux avec Téhéran, cherchant à dissuader directement toute attaque sur leur territoire plutôt que de s'en remettre exclusivement à la médiation américaine. Doha a pris l'initiative : son Premier ministre s'est rendu à Mascate pour engager, avec l'Iran, l'Irak et les pays du Golfe, des discussions sur l'avenir du détroit d'Ormuz, point de passage stratégique pour le commerce pétrolier mondial.</p>
+    <p>Cette diplomatie autonome traduit un constat partagé par plusieurs chancelleries du Golfe : la position américaine à l'égard de l'Iran, faite d'alternances entre escalade militaire et reprise de pourparlers, ne garantit plus une stabilité suffisante pour des États qui, à l'image des Émirats arabes unis, ont déjà averti publiquement que la région &laquo;&nbsp;n'a pas besoin d'une nouvelle confrontation&nbsp;&raquo;.</p>
+    <p>Cette évolution s'inscrit dans un mouvement plus large de diversification des partenariats de sécurité des monarchies du Golfe, engagé depuis plusieurs années à mesure que Washington module son engagement militaire direct au Moyen-Orient.</p>
+    <p>Position de la France : aucune réaction officielle française spécifique à cette nouvelle séquence de diplomatie bilatérale golfo-iranienne n'a pu être identifiée à ce stade. Paris avait toutefois affirmé en mars sa disposition à participer à la défense des pays du Golfe visés par des frappes iraniennes, et la diplomatie française avait engagé en juin, avec Doha, des échanges sur les voies de désescalade régionale, sans que le détail de cette nouvelle initiative n'ait, à ce jour, fait l'objet d'un commentaire public du Quai d'Orsay.</p>
+  </div>
+  <aside class="essentiel">
+    <h3>L&rsquo;essentiel</h3>
+    <ul>
+      <li>Qatar, Arabie saoudite, Émirats arabes unis et Oman intensifient leurs contacts bilatéraux directs avec l'Iran.</li>
+      <li>Objectif affiché : se prémunir contre d'éventuelles représailles iraniennes sans attendre un hypothétique accord américano-iranien.</li>
+      <li>Doha a engagé avec l'Iran, l'Irak et les pays du Golfe des discussions sur l'avenir du détroit d'Ormuz.</li>
+      <li>Aucune réaction officielle française spécifique identifiée ; Paris avait affirmé en mars sa disponibilité à aider à la défense du Golfe.</li>
+    </ul>
+  </aside>
+  <p class="signature">Par la rédaction du Diplomate</p>
+</section>
+
+<section class="article" id="sec-2" data-rubrique="GEOPOLITIQUE">
+  <div class="kicker"><span class="rubrique">Géopolitique</span><span class="dot">&middot;</span><span class="duree">5 min de lecture</span></div>
+  <h2 class="titre">Après le G20, Washington persiste à désigner Zelensky comme l'obstacle ; l'ONU, l'Allemagne et l'Argentine sous tension</h2>
+  <p class="chapeau">Trois jours après la clôture houleuse du G20 de Doral, les propos tenus en coulisses par Donald Trump continuent d'alimenter la crise de confiance avec Kyiv. Ailleurs, la course à la succession de l'ONU se poursuit, pendant que l'Allemagne et l'Argentine connaissent chacune une secousse politique majeure.</p>
+  <div class="corps">
+    <p>Selon des informations du Washington Post reprises par plusieurs médias, Donald Trump a indiqué en privé à des dirigeants européens, en marge du G20 de Doral déjà couvert dans notre édition du 16 décembre, qu'il considérait désormais Volodymyr Zelensky comme le principal obstacle à un accord de paix avec la Russie. Le président américain avait publiquement résumé sa position en estimant qu'&laquo;&nbsp;il faut être deux pour danser le tango&nbsp;&raquo;, renvoyant Kyiv et Moscou dos à dos.</p>
+    <p>Resté à l'écart du sommet &mdash; Donald Trump n'ayant proposé de l'y inviter qu'à la condition que la guerre prenne fin &mdash;, Volodymyr Zelensky a répliqué dans une interview à la chaîne Newsmax en demandant qui, de Vladimir Poutine ou de Donald Trump, &laquo;&nbsp;est le patron dans la pièce&nbsp;&raquo;. Le secrétaire d'État Marco Rubio a qualifié ces propos d'&laquo;&nbsp;ingrats&nbsp;&raquo;, selon l'AFP. Plusieurs membres du G20 &mdash; l'Australie, l'Allemagne et le Royaume-Uni notamment &mdash; ont depuis réaffirmé leur soutien au président ukrainien, signe que la ligne de Washington ne fait pas consensus parmi les alliés occidentaux de Kyiv.</p>
+    <p>Position de la France : aucune nouvelle réaction officielle française à cet échange entre Washington et Kyiv n'a pu être identifiée à ce stade, au-delà de la réplique d'Emmanuel Macron à Vladimir Poutine lors du sommet lui-même, déjà rapportée dans notre édition précédente.</p>
+    <p>Le mandat d'António Guterres à la tête des Nations unies s'achève le 31 décembre après dix années de mandat, et son successeur doit entrer en fonction dès le 1er janvier 2027. Le Conseil de sécurité reste divisé sur le choix du prochain secrétaire général, la tradition de rotation régionale plaidant cette fois pour un candidat latino-américain, parmi lesquels figureraient Michelle Bachelet et Rebeca Grynspan.</p>
+    <p>Position de la France : Emmanuel Macron a indiqué le 14 décembre que la France restait &laquo;&nbsp;ouverte à plusieurs candidats&nbsp;&raquo; et se montrait favorable à ce que le poste revienne à une personnalité latino-américaine, conformément à l'usage de rotation régionale. Le chef de l'État a rappelé que la France, comme les autres membres permanents, ne rend pas publics ses votes au sein du Conseil de sécurité. Paris a par ailleurs explicitement écarté la candidature de Viktor Orbán, le ministre de l'Europe et des Affaires étrangères ayant jugé que le poste ne devait pas devenir &laquo;&nbsp;un lot de consolation&nbsp;&raquo; pour un dirigeant battu dans les urnes.</p>
+    <p>En Allemagne, l'élan réformateur du chancelier Friedrich Merz est à l'arrêt après l'élection du premier ministre-président régional d'extrême droite depuis la fin du nazisme, un scrutin qui fragilise la coalition au pouvoir à Berlin et illustre la poussée de l'AfD dans les Länder de l'Est. Position de la France : aucune réaction officielle française identifiée à ce stade.</p>
+    <p>En Argentine, le Congrès a suspendu la tenue des primaires présidentielles de 2027, une décision qui profite au président libéral Javier Milei en lui évitant un test électoral intermédiaire jugé risqué pour la stabilité des marchés avant le scrutin d'octobre. Position de la France : aucune réaction officielle française identifiée à ce stade.</p>
+  </div>
+  <aside class="essentiel">
+    <h3>L&rsquo;essentiel</h3>
+    <ul>
+      <li>Selon le Washington Post, Trump a désigné en privé Zelensky comme le principal obstacle à la paix ; Rubio juge les propos de Zelensky &laquo;&nbsp;ingrats&nbsp;&raquo;.</li>
+      <li>Australie, Allemagne et Royaume-Uni réaffirment leur soutien à Kyiv, sans ligne occidentale commune.</li>
+      <li>La succession d'António Guterres à l'ONU reste disputée ; Macron dit privilégier un candidat latino-américain et écarte Orbán.</li>
+      <li>Allemagne : la coalition Merz fragilisée par une percée régionale de l'AfD ; Argentine : Milei obtient l'annulation des primaires 2027.</li>
+    </ul>
+  </aside>
+  <p class="signature">Par la rédaction du Diplomate</p>
+</section>
+
+<section class="article" id="sec-3" data-rubrique="GEOECONOMIE">
+  <div class="kicker"><span class="rubrique">Géoéconomie</span><span class="dot">&middot;</span><span class="duree">4 min de lecture</span></div>
+  <h2 class="titre">Déréglementation bancaire, facture énergétique européenne et verrous technologiques sino-américains</h2>
+  <p class="chapeau">Trois dynamiques structurent la géoéconomie du jour : l'essor du crédit bancaire américain et britannique porté par la dérégulation, le poids croissant du coût de l'énergie sur la compétitivité industrielle européenne, et les tensions persistantes autour du contrôle des exportations de semi-conducteurs vers la Chine.</p>
+  <div class="corps">
+    <p>Les plus grandes banques américaines et britanniques ont mis à profit un allègement substantiel de leurs exigences de fonds propres pour accroître leur capacité de prêt de 2 200 milliards de dollars sur l'année écoulée, selon un rapport du cabinet Alvarez &amp; Marsal. Cet allègement, porté par la politique de dérégulation de l'administration Trump et par des années de lobbying intense des établissements financiers, devrait in fine libérer environ 3 100 milliards de dollars de capacité de prêt supplémentaire.</p>
+    <p>Ce mouvement accentue une divergence financière croissante entre les banques américaines et britanniques, d'une part, et leurs concurrentes européennes et suisses, toujours soumises à une réglementation plus stricte, d'autre part &mdash; une asymétrie qui pourrait peser sur la compétitivité des établissements du continent dans le financement des investissements massifs dans les puces d'intelligence artificielle et les centres de données.</p>
+    <p>En Europe, le coût élevé de l'énergie continue de peser sur la compétitivité industrielle du continent, un sujet qui alimente les débats sur la stratégie de réindustrialisation et sur la dépendance énergétique européenne, dans un contexte de recomposition des flux gaziers et pétroliers mondiaux liée à la guerre en Ukraine et aux tensions au Moyen-Orient.</p>
+    <p>Sur le front technologique, le secrétaire au Commerce américain Howard Lutnick doit s'exprimer devant la commission bancaire du Sénat sur les exportations de puces Nvidia, alors que la presse économique rapporte l'existence d'un marché noir permettant à des entreprises chinoises de contourner les restrictions américaines pour accéder à des modèles d'intelligence artificielle occidentaux. Cette porosité des contrôles à l'exportation illustre les limites des outils de découplage technologique sino-américain, un an après leur durcissement.</p>
+  </div>
+  <aside class="essentiel">
+    <h3>L&rsquo;essentiel</h3>
+    <ul>
+      <li>Les banques américaines et britanniques ont dégagé 2 200 milliards de dollars de capacité de prêt supplémentaire grâce à la dérégulation.</li>
+      <li>Cette dérégulation creuse l'écart avec des banques européennes et suisses toujours contraintes par des règles plus strictes.</li>
+      <li>Le coût de l'énergie continue de peser sur la compétitivité industrielle européenne.</li>
+      <li>Washington examine la porosité des contrôles à l'exportation de puces IA vers la Chine.</li>
+    </ul>
+  </aside>
+  <p class="signature">Par la rédaction du Diplomate</p>
+</section>
+
+<section class="article" id="sec-4" data-rubrique="FRANCE">
+  <div class="kicker"><span class="rubrique">France</span><span class="dot">&middot;</span><span class="duree">4 min de lecture</span></div>
+  <h2 class="titre">Budget 2027 sous 49.3, menace de grève pendant les fêtes et plainte de Rima Hassan contre Laurent Nuñez</h2>
+  <p class="chapeau">Sur le plan intérieur, le gouvernement Lecornu poursuit au forceps l'adoption du budget de la Sécurité sociale pour 2027, tandis que la perspective de nouvelles mobilisations sociales pendant les fêtes et une plainte déposée par la députée européenne Rima Hassan contre le ministre de l'Intérieur animent le débat politique.</p>
+  <div class="corps">
+    <p>Le Premier ministre Sébastien Lecornu a de nouveau engagé la responsabilité de son gouvernement par l'article 49.3 sur le projet de loi de financement de la Sécurité sociale (PLFSS) pour 2027, après un premier recours à cet article sur la partie &laquo;&nbsp;recettes&nbsp;&raquo; du texte. Les motions de censure déposées par la gauche ont été rejetées, le Rassemblement national ayant fait savoir qu'il ne souhaitait pas provoquer la chute du gouvernement. Le calendrier gouvernemental prévoit encore un recours à la procédure sur les dépenses, puis en lecture définitive, avant une adoption visée pour le 19 décembre.</p>
+    <p>Ce climat budgétaire tendu s'accompagne d'une prudence accrue des ménages et des entreprises français, qui resserrent leurs dépenses à l'approche de l'élection présidentielle de l'an prochain et dans un contexte de finances publiques dégradées, ce qui pèse sur une économie déjà atone, selon la presse économique.</p>
+    <p>Dans ce contexte, des organisations syndicales et les oppositions de gauche dénoncent la perspective de nouvelles mobilisations sociales pendant la période des fêtes de fin d'année. Le Parti communiste et La France insoumise ont accusé le gouvernement de &laquo;&nbsp;chantage&nbsp;&raquo; et dénoncé un &laquo;&nbsp;choix du pourrissement&nbsp;&raquo; de la situation sociale, dans la continuité d'une journée de grève du secteur public et privé, début décembre, pour la revalorisation des salaires.</p>
+    <p>Sur le plan judiciaire, la députée européenne Rima Hassan a annoncé avoir porté plainte contre le ministre de l'Intérieur Laurent Nuñez pour &laquo;&nbsp;violation du secret de l'enquête&nbsp;&raquo;, après des révélations diffusées par l'émission &laquo;&nbsp;Complément d'enquête&nbsp;&raquo;.</p>
+  </div>
+  <aside class="essentiel">
+    <h3>L&rsquo;essentiel</h3>
+    <ul>
+      <li>Sébastien Lecornu enchaîne les 49.3 sur le budget de la Sécurité sociale 2027 ; adoption définitive visée au 19 décembre.</li>
+      <li>Ménages et entreprises resserrent leurs dépenses à l'approche de la présidentielle, dans un climat de finances publiques dégradées.</li>
+      <li>PCF et LFI dénoncent un risque de grève pendant les fêtes de fin d'année.</li>
+      <li>Rima Hassan porte plainte contre Laurent Nuñez pour violation du secret de l'enquête.</li>
+    </ul>
+  </aside>
+  <p class="signature">Par la rédaction du Diplomate</p>
+</section>
+
+<section class="article" id="sec-5" data-rubrique="REGARD_DIPLOMATE">
+  <div class="kicker"><span class="rubrique">Le regard du Diplomate</span><span class="dot">&middot;</span><span class="duree">3 min de lecture</span></div>
+  <h2 class="titre">Quand les clients doutent de leur protecteur</h2>
+  <p class="chapeau">Du G20 de Doral à la diplomatie autonome des monarchies du Golfe, une même question affleure : que fait un allié lorsqu'il sent son protecteur se lasser ?</p>
+  <div class="corps">
+    <p>La scène observée à Doral puis prolongée en coulisses &mdash; un président américain qui, en privé, désigne l'allié ukrainien plutôt que l'agresseur russe comme &laquo;&nbsp;l'obstacle&nbsp;&raquo; à la paix &mdash; n'est pas un simple accroc protocolaire. Elle illustre un mécanisme classique des relations de dépendance stratégique : lorsque le protecteur cherche une sortie de crise à moindre coût, c'est souvent le client le plus vulnérable, et non l'adversaire, qui se voit sommé de faire les concessions. Ce déplacement du fardeau diplomatique, documenté de longue date dans les relations de protection asymétriques, ne dit rien de la justesse des torts, mais beaucoup sur la hiérarchie réelle du pouvoir de négociation.</p>
+    <p>La diplomatie bilatérale que nouent de leur propre initiative Doha, Riyad, Abou Dabi et Mascate avec Téhéran peut se lire comme la réponse rationnelle à ce même risque : plutôt que d'attendre un arbitrage américain jugé de plus en plus incertain, les capitales du Golfe gèrent directement leur exposition. Ce réflexe d'autonomisation, qui n'est pas propre au Golfe, est l'un des signes les plus sûrs qu'un ordre régional entre dans une phase de recomposition &mdash; bien avant que les textes diplomatiques ou les communiqués officiels n'en prennent acte. C'est un constat, non un pronostic : l'histoire regorge d'ordres que l'on a crus durablement installés et qui se sont pourtant recomposés en quelques années à peine.</p>
+  </div>
+  <aside class="essentiel">
+    <h3>L&rsquo;essentiel</h3>
+    <ul>
+      <li>Dans une relation de dépendance stratégique, c'est souvent le client le plus vulnérable qui se voit sommé de faire des concessions.</li>
+      <li>L'autonomisation diplomatique du Golfe face à l'Iran est un symptôme d'un ordre régional en recomposition.</li>
+      <li>Point de vue éditorial, non un fait établi.</li>
+    </ul>
+  </aside>
+  <p class="signature">L'éditorial du Diplomate</p>
+</section>
+
+  </main>
+
+  <footer>
+    Le Diplomate &mdash; revue de presse générée automatiquement à partir de sources publiques, à usage d&rsquo;étude des relations internationales.
+  </footer>
+</div>
+
+<p id="speech-source" class="sr-only">Une. Le Golfe reprend la main face à l'Iran, à mesure que s'éloigne la paix voulue par Washington. Qatar, Arabie saoudite, Émirats arabes unis et Oman multiplient les contacts bilatéraux directs avec Téhéran, signe que les capitales du Golfe ne comptent plus seulement sur un hypothétique accord de paix américano-iranien pour garantir leur sécurité. Depuis plusieurs mois, l'administration Trump négocie, par rounds successifs organisés à Oman puis en Arabie saoudite, un accord destiné à mettre fin à l'escalade avec l'Iran et à encadrer son programme nucléaire. Ces pourparlers, déjà fragiles, se sont encore éloignés d'un compromis ces dernières semaines, selon la presse économique et diplomatique, ravivant l'inquiétude des capitales du Golfe directement exposées à d'éventuelles représailles iraniennes. Dans ce contexte, le Qatar, l'Arabie saoudite, les Émirats arabes unis et Oman ont intensifié leurs propres canaux bilatéraux avec Téhéran, cherchant à dissuader directement toute attaque sur leur territoire plutôt que de s'en remettre exclusivement à la médiation américaine. Doha a pris l'initiative : son Premier ministre s'est rendu à Mascate pour engager, avec l'Iran, l'Irak et les pays du Golfe, des discussions sur l'avenir du détroit d'Ormuz, point de passage stratégique pour le commerce pétrolier mondial. Cette diplomatie autonome traduit un constat partagé par plusieurs chancelleries du Golfe : la position américaine à l'égard de l'Iran, faite d'alternances entre escalade militaire et reprise de pourparlers, ne garantit plus une stabilité suffisante pour des États qui, à l'image des Émirats arabes unis, ont déjà averti publiquement que la région n'a pas besoin d'une nouvelle confrontation. Cette évolution s'inscrit dans un mouvement plus large de diversification des partenariats de sécurité des monarchies du Golfe, engagé depuis plusieurs années à mesure que Washington module son engagement militaire direct au Moyen-Orient. Position de la France : aucune réaction officielle française spécifique à cette nouvelle séquence de diplomatie bilatérale golfo-iranienne n'a pu être identifiée à ce stade. Paris avait toutefois affirmé en mars sa disposition à participer à la défense des pays du Golfe visés par des frappes iraniennes, et la diplomatie française avait engagé en juin, avec Doha, des échanges sur les voies de désescalade régionale, sans que le détail de cette nouvelle initiative n'ait, à ce jour, fait l'objet d'un commentaire public du Quai d'Orsay. Géopolitique. Après le G20, Washington persiste à désigner Zelensky comme l'obstacle ; l'ONU, l'Allemagne et l'Argentine sous tension. Trois jours après la clôture houleuse du G20 de Doral, les propos tenus en coulisses par Donald Trump continuent d'alimenter la crise de confiance avec Kyiv. Ailleurs, la course à la succession de l'ONU se poursuit, pendant que l'Allemagne et l'Argentine connaissent chacune une secousse politique majeure. Selon des informations du Washington Post reprises par plusieurs médias, Donald Trump a indiqué en privé à des dirigeants européens, en marge du G20 de Doral déjà couvert dans notre édition du 16 décembre, qu'il considérait désormais Volodymyr Zelensky comme le principal obstacle à un accord de paix avec la Russie. Le président américain avait publiquement résumé sa position en estimant qu'il faut être deux pour danser le tango, renvoyant Kyiv et Moscou dos à dos. Resté à l'écart du sommet, Volodymyr Zelensky a répliqué dans une interview à la chaîne Newsmax en demandant qui, de Vladimir Poutine ou de Donald Trump, est le patron dans la pièce. Le secrétaire d'État Marco Rubio a qualifié ces propos d'ingrats, selon l'AFP. Plusieurs membres du G20, l'Australie, l'Allemagne et le Royaume-Uni notamment, ont depuis réaffirmé leur soutien au président ukrainien, signe que la ligne de Washington ne fait pas consensus parmi les alliés occidentaux de Kyiv. Position de la France : aucune nouvelle réaction officielle française à cet échange entre Washington et Kyiv n'a pu être identifiée à ce stade, au-delà de la réplique d'Emmanuel Macron à Vladimir Poutine lors du sommet lui-même, déjà rapportée dans notre édition précédente. Le mandat d'António Guterres à la tête des Nations unies s'achève le 31 décembre après dix années de mandat, et son successeur doit entrer en fonction dès le 1er janvier 2027. Le Conseil de sécurité reste divisé sur le choix du prochain secrétaire général, la tradition de rotation régionale plaidant cette fois pour un candidat latino-américain, parmi lesquels figureraient Michelle Bachelet et Rebeca Grynspan. Position de la France : Emmanuel Macron a indiqué le 14 décembre que la France restait ouverte à plusieurs candidats et se montrait favorable à ce que le poste revienne à une personnalité latino-américaine, conformément à l'usage de rotation régionale. Le chef de l'État a rappelé que la France, comme les autres membres permanents, ne rend pas publics ses votes au sein du Conseil de sécurité. Paris a par ailleurs explicitement écarté la candidature de Viktor Orbán, le ministre de l'Europe et des Affaires étrangères ayant jugé que le poste ne devait pas devenir un lot de consolation pour un dirigeant battu dans les urnes. En Allemagne, l'élan réformateur du chancelier Friedrich Merz est à l'arrêt après l'élection du premier ministre-président régional d'extrême droite depuis la fin du nazisme, un scrutin qui fragilise la coalition au pouvoir à Berlin et illustre la poussée de l'AfD dans les Länder de l'Est. Position de la France : aucune réaction officielle française identifiée à ce stade. En Argentine, le Congrès a suspendu la tenue des primaires présidentielles de 2027, une décision qui profite au président libéral Javier Milei en lui évitant un test électoral intermédiaire jugé risqué pour la stabilité des marchés avant le scrutin d'octobre. Position de la France : aucune réaction officielle française identifiée à ce stade. Géoéconomie. Déréglementation bancaire, facture énergétique européenne et verrous technologiques sino-américains. Trois dynamiques structurent la géoéconomie du jour : l'essor du crédit bancaire américain et britannique porté par la dérégulation, le poids croissant du coût de l'énergie sur la compétitivité industrielle européenne, et les tensions persistantes autour du contrôle des exportations de semi-conducteurs vers la Chine. Les plus grandes banques américaines et britanniques ont mis à profit un allègement substantiel de leurs exigences de fonds propres pour accroître leur capacité de prêt de 2 200 milliards de dollars sur l'année écoulée, selon un rapport du cabinet Alvarez et Marsal. Cet allègement, porté par la politique de dérégulation de l'administration Trump et par des années de lobbying intense des établissements financiers, devrait in fine libérer environ 3 100 milliards de dollars de capacité de prêt supplémentaire. Ce mouvement accentue une divergence financière croissante entre les banques américaines et britanniques, d'une part, et leurs concurrentes européennes et suisses, toujours soumises à une réglementation plus stricte, d'autre part, une asymétrie qui pourrait peser sur la compétitivité des établissements du continent dans le financement des investissements massifs dans les puces d'intelligence artificielle et les centres de données. En Europe, le coût élevé de l'énergie continue de peser sur la compétitivité industrielle du continent, un sujet qui alimente les débats sur la stratégie de réindustrialisation et sur la dépendance énergétique européenne, dans un contexte de recomposition des flux gaziers et pétroliers mondiaux liée à la guerre en Ukraine et aux tensions au Moyen-Orient. Sur le front technologique, le secrétaire au Commerce américain Howard Lutnick doit s'exprimer devant la commission bancaire du Sénat sur les exportations de puces Nvidia, alors que la presse économique rapporte l'existence d'un marché noir permettant à des entreprises chinoises de contourner les restrictions américaines pour accéder à des modèles d'intelligence artificielle occidentaux. Cette porosité des contrôles à l'exportation illustre les limites des outils de découplage technologique sino-américain, un an après leur durcissement. France. Budget 2027 sous 49.3, menace de grève pendant les fêtes et plainte de Rima Hassan contre Laurent Nuñez. Sur le plan intérieur, le gouvernement Lecornu poursuit au forceps l'adoption du budget de la Sécurité sociale pour 2027, tandis que la perspective de nouvelles mobilisations sociales pendant les fêtes et une plainte déposée par la députée européenne Rima Hassan contre le ministre de l'Intérieur animent le débat politique. Le Premier ministre Sébastien Lecornu a de nouveau engagé la responsabilité de son gouvernement par l'article 49.3 sur le projet de loi de financement de la Sécurité sociale pour 2027, après un premier recours à cet article sur la partie recettes du texte. Les motions de censure déposées par la gauche ont été rejetées, le Rassemblement national ayant fait savoir qu'il ne souhaitait pas provoquer la chute du gouvernement. Le calendrier gouvernemental prévoit encore un recours à la procédure sur les dépenses, puis en lecture définitive, avant une adoption visée pour le 19 décembre. Ce climat budgétaire tendu s'accompagne d'une prudence accrue des ménages et des entreprises français, qui resserrent leurs dépenses à l'approche de l'élection présidentielle de l'an prochain et dans un contexte de finances publiques dégradées, ce qui pèse sur une économie déjà atone, selon la presse économique. Dans ce contexte, des organisations syndicales et les oppositions de gauche dénoncent la perspective de nouvelles mobilisations sociales pendant la période des fêtes de fin d'année. Le Parti communiste et La France insoumise ont accusé le gouvernement de chantage et dénoncé un choix du pourrissement de la situation sociale, dans la continuité d'une journée de grève du secteur public et privé, début décembre, pour la revalorisation des salaires. Sur le plan judiciaire, la députée européenne Rima Hassan a annoncé avoir porté plainte contre le ministre de l'Intérieur Laurent Nuñez pour violation du secret de l'enquête, après des révélations diffusées par l'émission Complément d'enquête. Le regard du Diplomate. Quand les clients doutent de leur protecteur. Du G20 de Doral à la diplomatie autonome des monarchies du Golfe, une même question affleure : que fait un allié lorsqu'il sent son protecteur se lasser ? La scène observée à Doral puis prolongée en coulisses, un président américain qui, en privé, désigne l'allié ukrainien plutôt que l'agresseur russe comme l'obstacle à la paix, n'est pas un simple accroc protocolaire. Elle illustre un mécanisme classique des relations de dépendance stratégique : lorsque le protecteur cherche une sortie de crise à moindre coût, c'est souvent le client le plus vulnérable, et non l'adversaire, qui se voit sommé de faire les concessions. Ce déplacement du fardeau diplomatique, documenté de longue date dans les relations de protection asymétriques, ne dit rien de la justesse des torts, mais beaucoup sur la hiérarchie réelle du pouvoir de négociation. La diplomatie bilatérale que nouent de leur propre initiative Doha, Riyad, Abou Dabi et Mascate avec Téhéran peut se lire comme la réponse rationnelle à ce même risque : plutôt que d'attendre un arbitrage américain jugé de plus en plus incertain, les capitales du Golfe gèrent directement leur exposition. Ce réflexe d'autonomisation, qui n'est pas propre au Golfe, est l'un des signes les plus sûrs qu'un ordre régional entre dans une phase de recomposition, bien avant que les textes diplomatiques ou les communiqués officiels n'en prennent acte. C'est un constat, non un pronostic : l'histoire regorge d'ordres que l'on a crus durablement installés et qui se sont pourtant recomposés en quelques années à peine.</p>
+
+<script>
+(function() {
+  var btn = document.getElementById('listen-btn');
+  var status = document.getElementById('listen-status');
+  var text = document.getElementById('speech-source').textContent;
+  var synth = window.speechSynthesis;
+  var utter = null;
+  var speaking = false;
+
+  if (!synth) {
+    btn.disabled = true;
+    status.textContent = "Synthèse vocale indisponible sur ce navigateur.";
+    return;
+  }
+
+  function pickFrenchVoice() {
+    var voices = synth.getVoices() || [];
+    var fr = voices.find(function(v) { return /fr/i.test(v.lang); });
+    return fr || null;
+  }
+
+  function stop() {
+    synth.cancel();
+    speaking = false;
+    btn.textContent = "\u{1F50A} \u00c9couter";
+    btn.setAttribute('aria-pressed', 'false');
+    status.textContent = "";
+  }
+
+  btn.addEventListener('click', function() {
+    if (speaking) {
+      stop();
+      return;
+    }
+    try {
+      utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'fr-FR';
+      var voice = pickFrenchVoice();
+      if (voice) utter.voice = voice;
+      utter.rate = 0.98;
+      utter.onend = stop;
+      utter.onerror = stop;
+      synth.cancel();
+      synth.speak(utter);
+      speaking = true;
+      btn.textContent = "\u23F9 Arrêter la lecture";
+      btn.setAttribute('aria-pressed', 'true');
+      status.textContent = "Lecture en cours\u2026";
+    } catch (e) {
+      status.textContent = "Lecture vocale impossible.";
+    }
+  });
+
+  if (typeof synth.onvoiceschanged !== 'undefined') {
+    synth.onvoiceschanged = function() {};
+  }
+})();
+</script>
