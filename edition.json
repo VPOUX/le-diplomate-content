@@ -1,106 +1,105 @@
 {
-  "date": "2026-12-17",
-  "numero": 71,
-  "heureGeneration": "08:20",
+  "date": "2026-12-18",
+  "numero": 72,
+  "heureGeneration": "07:45",
   "sections": [
     {
       "ordre": 1,
       "rubrique": "UNE",
-      "titre": "Le Golfe reprend la main face à l'Iran, à mesure que s'éloigne la paix voulue par Washington",
-      "chapeau": "Qatar, Arabie saoudite, Émirats arabes unis et Oman multiplient les contacts bilatéraux directs avec Téhéran, signe que les capitales du Golfe ne comptent plus seulement sur un hypothétique accord de paix américano-iranien pour garantir leur sécurité.",
-      "dureeLectureMin": 6,
+      "titre": "À Washington, les digues institutionnelles cèdent : veto renversé et ministres en guerre ouverte",
+      "chapeau": "En quelques heures, le Congrès américain a infligé à Donald Trump le premier désaveu de veto de son second mandat, tandis que son secrétaire au Commerce, Howard Lutnick, accusait publiquement deux autres membres du cabinet dans le scandale des ventes de puces Nvidia à la Chine.",
+      "dureeLectureMin": 5,
       "corpsArticle": [
-        "Depuis plusieurs mois, l'administration Trump négocie, par rounds successifs organisés à Oman puis en Arabie saoudite, un accord destiné à mettre fin à l'escalade avec l'Iran et à encadrer son programme nucléaire. Ces pourparlers, déjà fragiles, se sont encore éloignés d'un compromis ces dernières semaines, selon la presse économique et diplomatique, ravivant l'inquiétude des capitales du Golfe directement exposées à d'éventuelles représailles iraniennes.",
-        "Dans ce contexte, le Qatar, l'Arabie saoudite, les Émirats arabes unis et Oman ont intensifié leurs propres canaux bilatéraux avec Téhéran, cherchant à dissuader directement toute attaque sur leur territoire plutôt que de s'en remettre exclusivement à la médiation américaine. Doha a pris l'initiative : son Premier ministre s'est rendu à Mascate pour engager, avec l'Iran, l'Irak et les pays du Golfe, des discussions sur l'avenir du détroit d'Ormuz, point de passage stratégique pour le commerce pétrolier mondial.",
-        "Cette diplomatie autonome traduit un constat partagé par plusieurs chancelleries du Golfe : la position américaine à l'égard de l'Iran, faite d'alternances entre escalade militaire et reprise de pourparlers, ne garantit plus une stabilité suffisante pour des États qui, à l'image des Émirats arabes unis, ont déjà averti publiquement que la région \"n'a pas besoin d'une nouvelle confrontation\".",
-        "Cette évolution s'inscrit dans un mouvement plus large de diversification des partenariats de sécurité des monarchies du Golfe, engagé depuis plusieurs années à mesure que Washington module son engagement militaire direct au Moyen-Orient.",
-        "Position de la France : aucune réaction officielle française spécifique à cette nouvelle séquence de diplomatie bilatérale golfo-iranienne n'a pu être identifiée à ce stade. Paris avait toutefois affirmé en mars sa disposition à participer à la défense des pays du Golfe visés par des frappes iraniennes, et la diplomatie française avait engagé en juin, avec Doha, des échanges sur les voies de désescalade régionale, sans que le détail de cette nouvelle initiative n'ait, à ce jour, fait l'objet d'un commentaire public du Quai d'Orsay."
+        "La journée de jeudi a marqué un tournant pour l'administration Trump. Devant une commission sénatoriale, le secrétaire au Commerce Howard Lutnick a publiquement mis en cause le secrétaire au Trésor Scott Bessent et le représentant au Commerce Jamieson Greer, alors qu'il tentait de répondre à la colère bipartisane suscitée par l'autorisation de vente de plus de 850 000 puces Nvidia et AMD à des entreprises chinoises. Selon la presse économique, de hauts responsables avaient pourtant demandé à Lutnick de ne pas mettre en cause nommément ses collègues avant l'audition.",
+        "Cette sortie publique intervient dans un contexte déjà tendu : le limogeage du cofondateur de Nvidia Jensen Huang, après la révélation d'une liaison avec une ancienne dirigeante de Megaspeed, société soupçonnée d'avoir détourné des puces vers la Chine, a jeté une lumière crue sur les liens entre l'industrie des semi-conducteurs et certains responsables de l'administration. Des élus démocrates et républicains ont réclamé des auditions supplémentaires et exigé la conservation de tous les documents relatifs aux décisions d'exportation.",
+        "Quelques heures après cet échange houleux, des élus républicains se sont joints aux démocrates pour renverser, à une large majorité, le veto opposé par Donald Trump à une loi imposant la publication de documents supplémentaires sur l'affaire Jeffrey Epstein. Il s'agit du premier veto présidentiel renversé par le Congrès depuis le retour de Donald Trump à la Maison Blanche, un signal pour les observateurs de Washington d'un relâchement de son emprise sur son propre camp, après la lourde défaite électorale essuyée par les républicains lors des élections de mi-mandat de novembre.",
+        "Sur le fond, le dossier des exportations de puces vers la Chine dépasse la seule politique intérieure américaine : il touche directement à la rivalité technologique sino-américaine, un axe central de la géopolitique mondiale depuis plusieurs années, et à la capacité de Washington à faire respecter ses propres contrôles à l'export - un doute que Pékin, selon la presse spécialisée, n'a pas manqué de souligner publiquement.",
+        "Position de la France : aucune réaction officielle française n'a été identifiée à ce stade sur l'affrontement interne à l'administration américaine ni sur les ventes de puces Nvidia à la Chine. Des analyses spécialisées notent toutefois que des circuits de contournement des contrôles américains transiteraient en partie par l'Europe, ce qui concerne indirectement les intérêts économiques et réglementaires français et européens, sans qu'aucune prise de position gouvernementale n'ait été rendue publique."
       ],
       "essentiel": [
-        "Qatar, Arabie saoudite, Émirats arabes unis et Oman intensifient leurs contacts bilatéraux directs avec l'Iran.",
-        "Objectif affiché : se prémunir contre d'éventuelles représailles iraniennes sans attendre un hypothétique accord américano-iranien.",
-        "Doha a engagé avec l'Iran, l'Irak et les pays du Golfe des discussions sur l'avenir du détroit d'Ormuz.",
-        "Aucune réaction officielle française spécifique identifiée ; Paris avait affirmé en mars sa disponibilité à aider à la défense du Golfe."
+        "Lutnick accuse publiquement Bessent et Greer devant le Sénat sur le dossier des puces Nvidia vendues à la Chine",
+        "Le Congrès renverse pour la première fois un veto de Trump depuis son retour au pouvoir, sur la loi Epstein",
+        "Plus de 850 000 puces Nvidia et AMD autorisées à l'export vers des entreprises chinoises, selon une commission parlementaire",
+        "Aucune réaction officielle française identifiée à ce stade"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 2,
       "rubrique": "GEOPOLITIQUE",
-      "titre": "Après le G20, Washington persiste à désigner Zelensky comme l'obstacle ; l'ONU, l'Allemagne et l'Argentine sous tension",
-      "chapeau": "Trois jours après la clôture houleuse du G20 de Doral, les propos tenus en coulisses par Donald Trump continuent d'alimenter la crise de confiance avec Kyiv. Ailleurs, la course à la succession de l'ONU se poursuit, pendant que l'Allemagne et l'Argentine connaissent chacune une secousse politique majeure.",
-      "dureeLectureMin": 5,
+      "titre": "Allemagne, Philippines, Iran, Gaza : quatre dossiers qui avancent en parallèle",
+      "chapeau": "Au-delà de Washington, plusieurs dossiers de fond progressent cette semaine : une procédure inédite contre l'extrême droite allemande, un procès politique et judiciaire aux Philippines, les séquelles du conflit américano-iranien et les tractations toujours bloquées sur la reconstruction de Gaza.",
+      "dureeLectureMin": 6,
       "corpsArticle": [
-        "Selon des informations du Washington Post reprises par plusieurs médias, Donald Trump a indiqué en privé à des dirigeants européens, en marge du G20 de Doral déjà couvert dans notre édition du 16 décembre, qu'il considérait désormais Volodymyr Zelensky comme le principal obstacle à un accord de paix avec la Russie. Le président américain avait publiquement résumé sa position en estimant qu'\"il faut être deux pour danser le tango\", renvoyant Kyiv et Moscou dos à dos.",
-        "Resté à l'écart du sommet — Donald Trump n'ayant proposé de l'y inviter qu'à la condition que la guerre prenne fin —, Volodymyr Zelensky a répliqué dans une interview à la chaîne Newsmax en demandant qui, de Vladimir Poutine ou de Donald Trump, \"est le patron dans la pièce\". Le secrétaire d'État Marco Rubio a qualifié ces propos d'\"ingrats\", selon l'AFP. Plusieurs membres du G20 — l'Australie, l'Allemagne et le Royaume-Uni notamment — ont depuis réaffirmé leur soutien au président ukrainien, signe que la ligne de Washington ne fait pas consensus parmi les alliés occidentaux de Kyiv.",
-        "Position de la France : aucune nouvelle réaction officielle française à cet échange entre Washington et Kyiv n'a pu être identifiée à ce stade, au-delà de la réplique d'Emmanuel Macron à Vladimir Poutine lors du sommet lui-même, déjà rapportée dans notre édition précédente.",
-        "Le mandat d'António Guterres à la tête des Nations unies s'achève le 31 décembre après dix années de mandat, et son successeur doit entrer en fonction dès le 1er janvier 2027. Le Conseil de sécurité reste divisé sur le choix du prochain secrétaire général, la tradition de rotation régionale plaidant cette fois pour un candidat latino-américain, parmi lesquels figureraient Michelle Bachelet et Rebeca Grynspan.",
-        "Position de la France : Emmanuel Macron a indiqué le 14 décembre que la France restait \"ouverte à plusieurs candidats\" et se montrait favorable à ce que le poste revienne à une personnalité latino-américaine, conformément à l'usage de rotation régionale. Le chef de l'État a rappelé que la France, comme les autres membres permanents, ne rend pas publics ses votes au sein du Conseil de sécurité. Paris a par ailleurs explicitement écarté la candidature de Viktor Orbán, le ministre de l'Europe et des Affaires étrangères ayant jugé que le poste ne devait pas devenir \"un lot de consolation\" pour un dirigeant battu dans les urnes.",
-        "En Allemagne, l'élan réformateur du chancelier Friedrich Merz est à l'arrêt après l'élection du premier ministre-président régional d'extrême droite depuis la fin du nazisme, un scrutin qui fragilise la coalition au pouvoir à Berlin et illustre la poussée de l'AfD dans les Länder de l'Est. Position de la France : aucune réaction officielle française identifiée à ce stade.",
-        "En Argentine, le Congrès a suspendu la tenue des primaires présidentielles de 2027, une décision qui profite au président libéral Javier Milei en lui évitant un test électoral intermédiaire jugé risqué pour la stabilité des marchés avant le scrutin d'octobre. Position de la France : aucune réaction officielle française identifiée à ce stade."
+        "Le Bundesrat, chambre haute du Parlement allemand représentant les seize Länder, doit se prononcer ce 18 décembre sur la création d'un groupe de travail fédéral-régional chargé d'examiner les bases juridiques d'une éventuelle procédure d'interdiction de l'Alternative pour l'Allemagne (AfD). Dix Länder sont à l'origine de cette initiative, qui nécessite une majorité de 35 voix sur 69 pour être lancée ; seule la Cour constitutionnelle fédérale pourrait, in fine, prononcer une interdiction du parti. Le chancelier Friedrich Merz s'est dit sceptique quant aux chances de succès d'une telle procédure, tandis que l'AfD caracole en tête de plusieurs sondages nationaux après sa victoire aux élections régionales de Saxe-Anhalt en septembre.",
+        "Position de la France : aucune réaction officielle française n'a été identifiée concernant spécifiquement ce vote du Bundesrat. Lors de la victoire électorale de l'AfD en septembre, le ministre chargé de l'Europe Benjamin Haddad avait qualifié le résultat de \"moment grave en Europe\", mais aucune déclaration gouvernementale n'a pour l'heure été recensée sur la démarche d'interdiction engagée en décembre.",
+        "Aux Philippines, la vice-présidente Sara Duterte, destituée par la Chambre des représentants, se défend devant le Sénat dans une procédure qu'elle qualifie de \"persécution\" visant à l'écarter de la présidentielle de 2028. Son père, l'ex-président Rodrigo Duterte, est détenu depuis mars 2025 à La Haye dans l'attente de son procès devant la Cour pénale internationale pour des crimes contre l'humanité présumés liés à sa campagne meurtrière contre le trafic de drogue ; sa fille conteste la compétence de la Cour, invoquant le retrait des Philippines du Statut de Rome.",
+        "Position de la France : aucune réaction officielle française identifiée à ce stade sur la destitution de Sara Duterte ou sur l'avancée du dossier Duterte devant la CPI.",
+        "Dans le Golfe, le port iranien de Bandar Abbas, sur le détroit d'Ormuz, continue de subir les conséquences économiques du conflit de dix mois opposant Téhéran à Washington, selon un reportage de la presse économique britannique. Paris et Londres avaient bâti au printemps une coalition de pays non belligérants destinée à sécuriser et déminer le détroit une fois un accord conclu entre Américains et Iraniens, le chef de la diplomatie française Jean-Noël Barrot appelant alors régulièrement à la réouverture complète d'une voie maritime dont le blocage pèse sur les prix mondiaux de l'énergie.",
+        "Position de la France : la position française, réaffirmée à plusieurs reprises au cours de l'année par le Quai d'Orsay, reste la levée du blocage du détroit d'Ormuz par la désescalade diplomatique, via une coalition franco-britannique se voulant complémentaire - et non concurrente - d'une initiative américaine parallèle. Aucune déclaration française plus récente n'a pu être identifiée sur la situation à Bandar Abbas.",
+        "Sur Gaza, le \"Board of Peace\" voulu par l'administration Trump pour superviser la reconstruction du territoire continue de susciter des interrogations, notamment aux Nations unies, sur son articulation avec les structures multilatérales existantes. Paris avait refusé, début 2026, de rejoindre cette instance \"à ce stade\", estimant qu'elle soulevait des questions non résolues sur le rôle de l'ONU, et avait également contesté la légitimité de la Commission européenne à y siéger comme observatrice sans mandat des États membres.",
+        "Position de la France : la France a plaidé pour une reconstruction de Gaza conduite avec les pays arabes, jugeant le plan de la Ligue arabe \"plus réaliste et acceptable\" que le dispositif porté par Washington. Aucune évolution plus récente de cette position n'a pu être confirmée pour décembre 2026."
       ],
       "essentiel": [
-        "Selon le Washington Post, Trump a désigné en privé Zelensky comme le principal obstacle à la paix ; Rubio juge les propos de Zelensky \"ingrats\".",
-        "Australie, Allemagne et Royaume-Uni réaffirment leur soutien à Kyiv, sans ligne occidentale commune.",
-        "La succession d'António Guterres à l'ONU reste disputée ; Macron dit privilégier un candidat latino-américain et écarte Orbán.",
-        "Allemagne : la coalition Merz fragilisée par une percée régionale de l'AfD ; Argentine : Milei obtient l'annulation des primaires 2027."
+        "Le Bundesrat allemand vote ce 18 décembre la création d'un groupe de travail sur une possible interdiction de l'AfD",
+        "Sara Duterte se défend devant le Sénat philippin pendant que son père attend son procès à la CPI",
+        "Bandar Abbas, sur le détroit d'Ormuz, paie toujours le prix du conflit américano-iranien",
+        "Gaza : la France maintient sa réserve envers le \"Board of Peace\" américain et privilégie un plan arabe"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 3,
       "rubrique": "GEOECONOMIE",
-      "titre": "Déréglementation bancaire, facture énergétique européenne et verrous technologiques sino-américains",
-      "chapeau": "Trois dynamiques structurent la géoéconomie du jour : l'essor du crédit bancaire américain et britannique porté par la dérégulation, le poids croissant du coût de l'énergie sur la compétitivité industrielle européenne, et les tensions persistantes autour du contrôle des exportations de semi-conducteurs vers la Chine.",
-      "dureeLectureMin": 4,
+      "titre": "Taux japonais, IPO chinoises et chantiers navals : la semaine géoéconomique",
+      "chapeau": "Entre resserrement monétaire au Japon, gel quasi-total des introductions en Bourse chinoises, sauvetage industriel naval entre Londres et Madrid et explosion des cyberattaques liées à l'intelligence artificielle, la géoéconomie mondiale envoie des signaux contrastés.",
+      "dureeLectureMin": 5,
       "corpsArticle": [
-        "Les plus grandes banques américaines et britanniques ont mis à profit un allègement substantiel de leurs exigences de fonds propres pour accroître leur capacité de prêt de 2 200 milliards de dollars sur l'année écoulée, selon un rapport du cabinet Alvarez & Marsal. Cet allègement, porté par la politique de dérégulation de l'administration Trump et par des années de lobbying intense des établissements financiers, devrait in fine libérer environ 3 100 milliards de dollars de capacité de prêt supplémentaire.",
-        "Ce mouvement accentue une divergence financière croissante entre les banques américaines et britanniques, d'une part, et leurs concurrentes européennes et suisses, toujours soumises à une réglementation plus stricte, d'autre part — une asymétrie qui pourrait peser sur la compétitivité des établissements du continent dans le financement des investissements massifs dans les puces d'intelligence artificielle et les centres de données.",
-        "En Europe, le coût élevé de l'énergie continue de peser sur la compétitivité industrielle du continent, un sujet qui alimente les débats sur la stratégie de réindustrialisation et sur la dépendance énergétique européenne, dans un contexte de recomposition des flux gaziers et pétroliers mondiaux liée à la guerre en Ukraine et aux tensions au Moyen-Orient.",
-        "Sur le front technologique, le secrétaire au Commerce américain Howard Lutnick doit s'exprimer devant la commission bancaire du Sénat sur les exportations de puces Nvidia, alors que la presse économique rapporte l'existence d'un marché noir permettant à des entreprises chinoises de contourner les restrictions américaines pour accéder à des modèles d'intelligence artificielle occidentaux. Cette porosité des contrôles à l'exportation illustre les limites des outils de découplage technologique sino-américain, un an après leur durcissement."
+        "La Banque du Japon a relevé son taux directeur à son plus haut niveau depuis trente et un ans, un quart de point supplémentaire justifié par une inflation japonaise qui accélère à son rythme le plus rapide depuis un an. Cette décision confirme la sortie progressive du Japon de plusieurs décennies de politique monétaire ultra-accommodante, avec des répercussions attendues sur les flux de capitaux mondiaux, le yen servant traditionnellement de monnaie de financement pour des investissements plus risqués ailleurs dans le monde.",
+        "En Chine, les demandes d'introduction en Bourse ont chuté de 94 % au second semestre, les régulateurs n'ayant accepté d'examiner que quinze dossiers de cotation sur la période, selon la presse économique. Cette politique délibérée de rationnement vise à soutenir les cours boursiers existants en limitant l'offre de nouveaux titres, au prix d'un frein marqué au financement par les marchés pour les entreprises chinoises en croissance.",
+        "Le Royaume-Uni a versé 200 millions de livres au groupe espagnol Navantia pour qu'il porte secours au chantier naval nord-irlandais Harland & Wolff, tombé en administration judiciaire en 2024 alors qu'il était partenaire d'un contrat de construction de trois navires pour la Royal Navy. Cet épisode illustre les tensions récurrentes entre impératifs de souveraineté industrielle et défense, et réalités économiques des chantiers navals européens, un sujet suivi de près par l'ensemble des industries de défense du continent, France comprise.",
+        "Enfin, les grandes entreprises américaines déposent un nombre record de déclarations de sinistre auprès de leurs assureurs cyber : le courtier Marsh a reçu 141 déclarations en une semaine, plus de dix fois la moyenne hebdomadaire de 2025, une vague attribuée à la multiplication d'attaques informatiques pilotées par l'intelligence artificielle. Ce phénomène, suivi de près par les autorités de cybersécurité occidentales, questionne la résilience des chaînes d'approvisionnement numériques mondiales face à une menace devenue largement automatisée."
       ],
       "essentiel": [
-        "Les banques américaines et britanniques ont dégagé 2 200 milliards de dollars de capacité de prêt supplémentaire grâce à la dérégulation.",
-        "Cette dérégulation creuse l'écart avec des banques européennes et suisses toujours contraintes par des règles plus strictes.",
-        "Le coût de l'énergie continue de peser sur la compétitivité industrielle européenne.",
-        "Washington examine la porosité des contrôles à l'exportation de puces IA vers la Chine."
+        "La Banque du Japon relève ses taux à leur plus haut niveau depuis 31 ans face à l'accélération de l'inflation",
+        "Les introductions en Bourse chinoises chutent de 94 % au second semestre, sur décision des régulateurs",
+        "Londres paie 200 millions de livres à l'espagnol Navantia pour sauver le chantier naval Harland & Wolff",
+        "Les déclarations de sinistres cyber explosent aux États-Unis, portées par des attaques pilotées par l'IA"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 4,
       "rubrique": "FRANCE",
-      "titre": "Budget 2027 sous 49.3, menace de grève pendant les fêtes et plainte de Rima Hassan contre Laurent Nuñez",
-      "chapeau": "Sur le plan intérieur, le gouvernement Lecornu poursuit au forceps l'adoption du budget de la Sécurité sociale pour 2027, tandis que la perspective de nouvelles mobilisations sociales pendant les fêtes et une plainte déposée par la députée européenne Rima Hassan contre le ministre de l'Intérieur animent le débat politique.",
+      "titre": "Budget sous tension et grande manœuvre dans l'audiovisuel : la semaine française",
+      "chapeau": "Entre un budget 2027 qui n'en finit plus de franchir les motions de censure et une fusion inédite dans le paysage audiovisuel, la France termine sa semaine sur deux dossiers lourds de conséquences pour les mois à venir.",
       "dureeLectureMin": 4,
       "corpsArticle": [
-        "Le Premier ministre Sébastien Lecornu a de nouveau engagé la responsabilité de son gouvernement par l'article 49.3 sur le projet de loi de financement de la Sécurité sociale (PLFSS) pour 2027, après un premier recours à cet article sur la partie \"recettes\" du texte. Les motions de censure déposées par la gauche ont été rejetées, le Rassemblement national ayant fait savoir qu'il ne souhaitait pas provoquer la chute du gouvernement. Le calendrier gouvernemental prévoit encore un recours à la procédure sur les dépenses, puis en lecture définitive, avant une adoption visée pour le 19 décembre.",
-        "Ce climat budgétaire tendu s'accompagne d'une prudence accrue des ménages et des entreprises français, qui resserrent leurs dépenses à l'approche de l'élection présidentielle de l'an prochain et dans un contexte de finances publiques dégradées, ce qui pèse sur une économie déjà atone, selon la presse économique.",
-        "Dans ce contexte, des organisations syndicales et les oppositions de gauche dénoncent la perspective de nouvelles mobilisations sociales pendant la période des fêtes de fin d'année. Le Parti communiste et La France insoumise ont accusé le gouvernement de \"chantage\" et dénoncé un \"choix du pourrissement\" de la situation sociale, dans la continuité d'une journée de grève du secteur public et privé, début décembre, pour la revalorisation des salaires.",
-        "Sur le plan judiciaire, la députée européenne Rima Hassan a annoncé avoir porté plainte contre le ministre de l'Intérieur Laurent Nuñez pour \"violation du secret de l'enquête\", après des révélations diffusées par l'émission \"Complément d'enquête\"."
+        "Le gouvernement de Sébastien Lecornu a engagé sa responsabilité à plusieurs reprises depuis le début du mois de décembre pour faire adopter, texte par texte, les lois budgétaires pour 2027, sans disposer de majorité absolue à l'Assemblée nationale. Le volet recettes de la Sécurité sociale a été validé le 11 décembre après le rejet de deux motions de censure, le Rassemblement national ayant choisi de ne pas les voter après l'abandon par l'exécutif d'un gel partiel des pensions de retraite, finalement réindexées sur l'inflation dès janvier. Quatre motions de censure supplémentaires, déposées par la gauche contre le budget de l'État le 14 décembre, ont également été rejetées.",
+        "L'exécutif vise toujours un déficit public ramené à 5 % du produit intérieur brut en 2027, contre 5,4 % attendus pour 2026, l'effort d'économies ayant été porté de 54 à 58 milliards d'euros au fil des arbitrages. Un calendrier parlementaire serré prévoyait l'examen des derniers textes budgétaires ce vendredi 18 décembre, après le rejet d'ultimes motions de censure déposées par la gauche ; l'issue précise de cette séance n'a pas pu être confirmée au moment de la rédaction de cette édition.",
+        "Dans un tout autre registre, le groupe Bouygues, actionnaire de TF1, et le groupe allemand RTL, actionnaire de M6, ont annoncé le 9 décembre l'ouverture de négociations exclusives en vue du rachat de M6 par TF1, pour une valorisation annoncée de 1,9 milliard d'euros. L'opération, qui ferait naître un nouveau géant français de la télévision, prévoit des synergies estimées à 300 millions d'euros par an ; à son issue, Bouygues détiendrait environ 45 % du nouvel ensemble et RTL Group y resterait actionnaire à hauteur d'environ 15 %. Les applications TF1+ et M6+ resteront séparées pendant la durée des négociations, une éventuelle fusion des offres de streaming n'étant pas envisagée avant 2028. L'Autorité de régulation de la communication audiovisuelle et numérique (Arcom) devra se prononcer une fois le dossier complet déposé, la question du plafond de sept autorisations de chaînes TNT détenues par un même groupe restant un point sensible du dossier."
       ],
       "essentiel": [
-        "Sébastien Lecornu enchaîne les 49.3 sur le budget de la Sécurité sociale 2027 ; adoption définitive visée au 19 décembre.",
-        "Ménages et entreprises resserrent leurs dépenses à l'approche de la présidentielle, dans un climat de finances publiques dégradées.",
-        "PCF et LFI dénoncent un risque de grève pendant les fêtes de fin d'année.",
-        "Rima Hassan porte plainte contre Laurent Nuñez pour violation du secret de l'enquête."
+        "Le gouvernement Lecornu franchit une nouvelle série de motions de censure sur le budget 2027",
+        "Les pensions seront réindexées sur l'inflation dès janvier, après l'abandon d'un gel partiel par l'exécutif",
+        "TF1 et M6 entrent en négociations exclusives pour une fusion valorisée 1,9 milliard d'euros",
+        "L'Arcom devra se prononcer sur le respect du plafond de concentration des chaînes TNT"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 5,
       "rubrique": "REGARD_DIPLOMATE",
-      "titre": "Quand les clients doutent de leur protecteur",
-      "chapeau": "Du G20 de Doral à la diplomatie autonome des monarchies du Golfe, une même question affleure : que fait un allié lorsqu'il sent son protecteur se lasser ?",
+      "titre": "Quand les majorités vacillent, la parole d'un État vacille aussi",
+      "chapeau": "Un veto américain renversé, un gouvernement français qui n'en finit plus de survivre à ses propres textes budgétaires : deux épisodes très différents, qui interrogent tous deux la solidité des engagements qu'un État peut prendre à l'extérieur quand sa base politique intérieure se dérobe.",
       "dureeLectureMin": 3,
       "corpsArticle": [
-        "La scène observée à Doral puis prolongée en coulisses — un président américain qui, en privé, désigne l'allié ukrainien plutôt que l'agresseur russe comme \"l'obstacle\" à la paix — n'est pas un simple accroc protocolaire. Elle illustre un mécanisme classique des relations de dépendance stratégique : lorsque le protecteur cherche une sortie de crise à moindre coût, c'est souvent le client le plus vulnérable, et non l'adversaire, qui se voit sommé de faire les concessions. Ce déplacement du fardeau diplomatique, documenté de longue date dans les relations de protection asymétriques, ne dit rien de la justesse des torts, mais beaucoup sur la hiérarchie réelle du pouvoir de négociation.",
-        "La diplomatie bilatérale que nouent de leur propre initiative Doha, Riyad, Abou Dabi et Mascate avec Téhéran peut se lire comme la réponse rationnelle à ce même risque : plutôt que d'attendre un arbitrage américain jugé de plus en plus incertain, les capitales du Golfe gèrent directement leur exposition. Ce réflexe d'autonomisation, qui n'est pas propre au Golfe, est l'un des signes les plus sûrs qu'un ordre régional entre dans une phase de recomposition — bien avant que les textes diplomatiques ou les communiqués officiels n'en prennent acte. C'est un constat, non un pronostic : l'histoire regorge d'ordres que l'on a crus durablement installés et qui se sont pourtant recomposés en quelques années à peine."
+        "Il y a une leçon de lecture diplomatique à tirer, avec prudence, des deux épisodes institutionnels de la semaine : le premier veto présidentiel renversé du second mandat de Donald Trump, et la succession presque routinière de motions de censure que traverse le gouvernement français sans jamais tomber. Dans les deux cas, l'exécutif continue, formellement, de gouverner ; mais dans les deux cas aussi, des partenaires étrangers observent, et en tirent des conclusions sur la capacité de Washington ou de Paris à tenir, dans la durée, les engagements pris ailleurs - qu'il s'agisse de contrôles à l'exportation, d'alliances militaires ou de trajectoires budgétaires promises à des créanciers et à des partenaires européens.",
+        "C'est un principe ancien des relations internationales, mais qu'il vaut la peine de rappeler : la crédibilité extérieure d'un État se mesure moins à la fermeté de ses déclarations qu'à la stabilité perçue de sa fabrique intérieure. Un gouvernement qui doit engager sa responsabilité à chaque texte, ou un président dont le camp lui-même renverse un veto, n'est pas pour autant hors d'état d'agir sur la scène internationale - l'histoire diplomatique regorge de gouvernements minoritaires ayant tenu des engagements extérieurs durables. Mais ces épisodes invitent les chancelleries à soigneusement distinguer la solidité d'un rapport de force institutionnel donné, de la permanence réelle d'une politique étrangère annoncée : ce n'est, à ce stade, qu'un point de vue éditorial, non une prédiction sur l'issue de ces deux crises."
       ],
       "essentiel": [
-        "Dans une relation de dépendance stratégique, c'est souvent le client le plus vulnérable qui se voit sommé de faire des concessions.",
-        "L'autonomisation diplomatique du Golfe face à l'Iran est un symptôme d'un ordre régional en recomposition.",
-        "Point de vue éditorial, non un fait établi."
+        "Un point de vue éditorial sur la fragilité des majorités et son effet sur la crédibilité extérieure d'un État",
+        "La fabrique intérieure d'une décision compte souvent autant, pour un partenaire étranger, que la décision elle-même"
       ],
       "signature": "L'éditorial du Diplomate"
     }
