@@ -1,102 +1,104 @@
 {
-  "date": "2026-12-23",
-  "numero": 77,
-  "heureGeneration": "06:40",
+  "date": "2026-12-24",
+  "numero": 78,
+  "heureGeneration": "09:15",
   "sections": [
     {
       "ordre": 1,
       "rubrique": "UNE",
-      "titre": "Washington acte la fin de l'aide militaire automatique à Israël, tout en écartant une action immédiate contre l'Iran",
-      "chapeau": "Reçu à Mar-a-Lago pour son premier déplacement aux États-Unis depuis sa prise de fonctions, le nouveau Premier ministre israélien Gadi Eisenkot a entendu Donald Trump exclure toute « action militaire immédiate » contre l'Iran, tout en confirmant la fin programmée de l'enveloppe annuelle d'aide militaire américaine à Israël.",
+      "titre": "Trêve de Noël en Ukraine : la diplomatie affiche une pause, le terrain impose ses frappes",
+      "chapeau": "La Russie a proclamé trois cessez-le-feu pour les fêtes, dont un du 24 au 26 décembre, à la suite d'un accord négocié par Donald Trump. Mais à la veille même de cette trêve, des frappes russes ont fait au moins seize morts en Ukraine, illustrant l'écart persistant entre les annonces diplomatiques et la réalité du front.",
       "dureeLectureMin": 6,
       "corpsArticle": [
-        "Donald Trump a reçu mardi en Floride Gadi Eisenkot, devenu Premier ministre d'Israël le 10 décembre à la suite de Benyamin Netanyahou, pour leur premier échange en personne depuis cette passation de pouvoir. Le président américain a déclaré qu'il n'existait « aucun plan immédiat » de nouvelle action militaire contre l'Iran aux côtés d'Israël, tout en confirmant que l'aide militaire annuelle versée par Washington à Israël, de l'ordre de quatre milliards de dollars, allait prendre fin.",
-        "Cette décision avait été annoncée début novembre par M. Trump, qui avait indiqué vouloir mettre un terme à ce mécanisme reconduit automatiquement depuis des décennies. Les versions diffèrent sur le calendrier exact : certains comptes rendus évoquent une extinction dès la fin de l'année 2026, d'autres un arrêt à partir de 2027, sans que l'articulation avec l'accord en vigueur n'ait été précisée publiquement. Selon plusieurs médias israéliens, M. Eisenkot chercherait à obtenir, à l'occasion de cette visite, un nouvel accord-cadre reconduisant un soutien financier américain sur une durée de cinq à dix ans.",
-        "Le resserrement de l'aide budgétaire ne s'accompagne pas d'un désengagement sur le plan des ventes d'armement : l'administration américaine continue d'instruire des dossiers bilatéraux, dont une autorisation préliminaire pour la vente de deux escadrons d'avions de chasse F-15, dont le financement — budget israélien ou aide militaire américaine — reste à trancher. Washington semble ainsi vouloir conserver un levier sur la relance de ventes d'armes au cas par cas, plutôt que de maintenir un flux automatique et pluriannuel.",
-        "Cette évolution marque un changement de nature dans une relation bilatérale longtemps présentée comme acquise : l'aide militaire américaine à Israël, décorrélée depuis des décennies des aléas politiques, devient un objet de négociation explicite, au moment même où Israël traverse une transition de gouvernement et où le dossier iranien reste ouvert.",
-        "Position de la France : aucune réaction officielle française identifiée à ce stade, ni sur la rencontre Trump-Eisenkot, ni sur l'annonce relative à la fin de l'aide militaire américaine à Israël."
+        "Le ministère russe de la Défense a confirmé la tenue de trois pauses humanitaires dans les combats contre l'Ukraine : du 24 au 26 décembre pour Noël catholique, du 31 décembre au 2 janvier pour le Nouvel An, puis du 6 au 8 janvier pour Noël orthodoxe. Cette annonce fait suite à un échange téléphonique du 11 décembre entre Donald Trump et Vladimir Poutine, à l'issue duquel le président américain avait affirmé avoir obtenu l'accord du dirigeant russe sur des trêves couvrant les fêtes de fin d'année. Volodymyr Zelensky avait aussitôt confirmé le soutien de Kyiv au principe d'une trêve de Noël, la qualifiant plus tard de « très bonne chance » d'aboutir à un cessez-le-feu permanent, à condition que la Russie le veuille réellement.",
+        "Sur le terrain, cependant, les bombardements n'ont pas attendu l'entrée en vigueur de la trêve pour se poursuivre. Des autorités locales ukrainiennes ont fait état d'incendies et de coupures de courant à Kyiv dans les heures précédant le cessez-le-feu, et plusieurs sources ont rapporté au moins seize morts à la suite de frappes russes survenues juste avant le début de la pause de deux jours. Ces frappes ont de nouveau visé des infrastructures énergétiques ukrainiennes, selon le schéma observé lors des hivers précédents du conflit.",
+        "La portée de cette trêve reste par ailleurs strictement conditionnelle : Moscou a explicitement averti qu'elle « répondrait » si l'Ukraine venait à violer le cessez-le-feu ou à frapper des cibles à l'intérieur du territoire russe, ce qui fait de cette pause un arrangement révocable plutôt qu'un engagement inconditionnel. L'histoire récente du conflit invite également à la prudence : plusieurs trêves annoncées par Moscou lors des hivers précédents n'avaient été que partiellement respectées, et l'appel du pape Léon XIV à une trêve générale pour les fêtes n'a, selon plusieurs comptes rendus, pas été suivi d'effet au-delà des fenêtres négociées par Washington.",
+        "Ce climat de confiance limitée est renforcé par un autre développement : SpaceX a confirmé pour la première fois avoir restreint l'accès de l'Ukraine à son système Starshield, utilisé par les forces ukrainiennes pour leurs communications militaires. Cet épisode rappelle que des infrastructures privées, échappant largement aux calendriers diplomatiques officiels, pèsent désormais directement sur les capacités opérationnelles ukrainiennes.",
+        "Position de la France : Emmanuel Macron avait indiqué, le 11 décembre, que Volodymyr Zelensky se disait « prêt » à respecter une trêve pendant les fêtes. Aucune déclaration officielle française distincte n'a toutefois été identifiée à ce stade sur la fenêtre du 24-26 décembre proprement dite ni sur les frappes signalées à la veille de son entrée en vigueur. Paris s'associe en revanche à la position du Conseil européen, dont le président Antonio Costa a salué la perspective de ces trêves comme une occasion de « donner une chance à la diplomatie »."
       ],
       "essentiel": [
-        "Donald Trump reçoit à Mar-a-Lago le nouveau Premier ministre israélien Gadi Eisenkot, en poste depuis le 10 décembre",
-        "Il exclut une « action militaire immédiate » contre l'Iran mais confirme la fin de l'aide militaire annuelle américaine (environ 4 milliards de dollars) à Israël",
-        "M. Eisenkot chercherait à négocier un nouvel accord-cadre de soutien financier sur 5 à 10 ans ; les ventes d'armes au cas par cas, elles, se poursuivent (F-15)",
-        "Aucune réaction officielle française identifiée à ce stade"
+        "La Russie proclame trois trêves pour les fêtes (24-26/12, 31/12-2/1, 6-8/1), à la suite d'un accord négocié par Donald Trump",
+        "Des frappes russes ont fait au moins seize morts en Ukraine juste avant l'entrée en vigueur du cessez-le-feu de Noël",
+        "Moscou prévient qu'elle « répondra » à toute violation ukrainienne, rendant la trêve strictement conditionnelle",
+        "SpaceX confirme avoir restreint l'accès de l'Ukraine à son système satellitaire Starshield"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 2,
       "rubrique": "GEOPOLITIQUE",
-      "titre": "Irlande : la réunification gagne du terrain dans les sondages ; à Hong Kong, nouvelles inquiétudes sur la santé de Jimmy Lai",
-      "chapeau": "Les sondages publiés ces derniers jours montrent une progression du soutien à une réunification de l'île d'Irlande, tandis qu'à Hong Kong, la presse britannique fait état de préoccupations croissantes sur l'état de santé du magnat emprisonné Jimmy Lai.",
-      "dureeLectureMin": 5,
+      "titre": "Israël-Iran, Liban, Yémen, Nigeria : les autres foyers sous tension",
+      "chapeau": "Au-delà de l'Ukraine, plusieurs dossiers diplomatiques restent ouverts : un rapprochement UE-Israël s'esquisse, le Liban affronte l'expiration prochaine du mandat de la Finul, le Yémen voit sa capitale de facto encerclée, et le Nigeria plonge dans l'incertitude électorale.",
+      "dureeLectureMin": 6,
       "corpsArticle": [
-        "Plusieurs enquêtes d'opinion récentes indiquent une progression du soutien à la réunification de l'île d'Irlande, dans un contexte où les partisans du maintien dans le Royaume-Uni expriment des craintes croissantes quant à un avenir hors de l'Union. Ce mouvement de fond, encore incertain dans son issue, coïncide avec un apaisement partiel de la crise budgétaire qui opposait Belfast à Londres : les quatre partis de l'exécutif de Stormont se seraient accordés sur une offre britannique de 1,5 milliard de livres sterling sur trois ans, désamorçant un contentieux financier mais sans trancher la question constitutionnelle de fond.",
-        "Position de la France : aucune réaction officielle française identifiée à ce stade sur l'évolution du débat concernant l'avenir constitutionnel de l'Irlande du Nord, Paris s'abstenant traditionnellement de commenter les affaires intérieures relevant de la souveraineté britannique et irlandaise.",
-        "À Hong Kong, la newsletter Financial Times de ce jour évoque une hospitalisation du magnat de presse emprisonné Jimmy Lai, information que nous n'avons pas pu confirmer de manière indépendante à l'heure de la rédaction. M. Lai, âgé de 79 ans, a été condamné en février 2026 à vingt ans de prison à l'issue d'un procès pour des infractions à la loi sur la sécurité nationale ; des organisations de défense de la presse font état depuis plusieurs mois d'une dégradation de son état de santé en détention, ce que les autorités hongkongaises démentent, affirmant lui fournir des soins « adéquats ».",
-        "Position de la France : en décembre 2025, Paris s'était associée à une déclaration commune des ministres des Affaires étrangères du G7 appelant les autorités de Hong Kong à mettre un terme aux poursuites engagées contre M. Lai et à le libérer immédiatement. Aucune nouvelle prise de position française n'a été identifiée à ce stade sur son état de santé."
+        "La Commission européenne a annoncé être parvenue à une « feuille de route » destinée à restaurer des relations UE-Israël mises à mal ces dernières années, dans la foulée du changement de gouvernement intervenu à Jérusalem le 10 décembre avec l'arrivée de Gadi Eisenkot à la tête de l'exécutif israélien. Cette annonce intervient quelques jours après la visite de M. Eisenkot à Mar-a-Lago, où Donald Trump a exclu toute « action militaire immédiate » contre l'Iran tout en confirmant la fin programmée de l'aide militaire annuelle automatique versée par Washington à Israël. Position de la France : le 22 décembre, en amont de cette rencontre, Emmanuel Macron a déclaré qu'un « retour à la guerre » avec l'Iran n'était pas la solution, plaidant pour des négociations diplomatiques ; il a également exprimé l'espoir que les échanges entre MM. Trump et Eisenkot facilitent la réouverture de routes humanitaires vers Gaza, le soutien à la population palestinienne et une stabilisation progressive du territoire.",
+        "Au Liban, le Hezbollah a bloqué plusieurs routes à Beyrouth dans un climat de tension croissante, le Premier ministre libanais accusant le mouvement soutenu par l'Iran d'attiser la « discorde » après l'incendie d'un sapin de Noël, que le Hezbollah a pour sa part pris ses distances. Cette crispation intervient alors que le mandat de la Force intérimaire des Nations unies au Liban (Finul) doit expirer le 31 décembre 2026, ouvrant une période d'incertitude sur le dispositif international de stabilisation dans le pays. Position de la France : Emmanuel Macron a plaidé, le 21 décembre, pour la mise en place d'une nouvelle mission internationale au Liban appelée à succéder à la Finul une fois son mandat arrivé à échéance.",
+        "Au Yémen, les forces houthistes ont quasiment achevé l'encerclement d'Aden, capitale de facto du gouvernement internationalement reconnu, dans ce que plusieurs observateurs décrivent comme une bataille susceptible de déterminer l'issue du conflit yéménite pour les années à venir. Position de la France : aucune réaction officielle française n'a été identifiée à ce stade sur cette offensive houthiste.",
+        "Au Nigeria, une cour d'appel a confirmé une décision invalidant la candidature présidentielle du principal opposant Atiku Abubakar, au motif que son parti aurait été irrégulièrement constitué, plongeant la campagne électorale dans un désarroi supplémentaire à quelques mois du scrutin. Position de la France : aucune réaction officielle française n'a été identifiée à ce stade sur ce contentieux électoral nigérian."
       ],
       "essentiel": [
-        "Les sondages montrent une progression du soutien à la réunification de l'Irlande ; les unionistes s'inquiètent d'un avenir hors du Royaume-Uni",
-        "L'Irlande du Nord se rapprocherait d'un accord budgétaire avec Londres (1,5 milliard de livres sur trois ans), apaisant une partie du blocage à Stormont",
-        "Selon la Financial Times de ce jour, Jimmy Lai aurait été hospitalisé à Hong Kong ; information non confirmée de façon indépendante à l'heure de la rédaction",
-        "Position de la France : association à une déclaration du G7 en décembre 2025 demandant sa libération ; aucune nouvelle réaction officielle identifiée sur son état de santé"
+        "La Commission européenne annonce une feuille de route pour restaurer ses relations avec Israël après le changement de gouvernement à Jérusalem",
+        "Emmanuel Macron juge qu'un retour à la guerre contre l'Iran « n'est pas la solution » et plaide pour une nouvelle mission internationale au Liban",
+        "Les forces houthistes encerclent quasiment Aden, capitale de facto du gouvernement yéménite reconnu",
+        "Au Nigeria, la justice confirme l'invalidation de la candidature du principal opposant, Atiku Abubakar"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 3,
       "rubrique": "GEOECONOMIE",
-      "titre": "L'AIE alerte sur une transformation durable de la sécurité énergétique mondiale, alors que le plus grand opérateur électrique américain peine à couvrir ses besoins",
-      "chapeau": "L'Agence internationale de l'énergie estime qu'il n'existe « aucune trajectoire crédible » de retour à la situation antérieure à la guerre en Iran, tandis qu'aux États-Unis, l'opérateur de réseau PJM échoue à sécuriser l'intégralité de l'approvisionnement électrique qu'il visait pour les prochaines années.",
-      "dureeLectureMin": 6,
+      "titre": "Trêve commerciale sino-américaine, puces IA et choc énergétique : la géoéconomie sous tension",
+      "chapeau": "Washington et Pékin prolongent leur trêve tarifaire tout en durcissant les restrictions sur les semi-conducteurs, tandis que l'Agence internationale de l'énergie alerte sur un choc pétrolier durable lié à la guerre en Iran et que les États-Unis anticipent des gains liés à l'interdiction européenne du gaz russe.",
+      "dureeLectureMin": 5,
       "corpsArticle": [
-        "L'Agence internationale de l'énergie (AIE) continue d'alerter sur les effets durables de la guerre en Iran sur le système énergétique mondial. Son directeur exécutif, Fatih Birol, a qualifié la crise du détroit d'Ormuz de « plus grande menace pour la sécurité énergétique de l'histoire » et a estimé qu'il n'existait « aucune trajectoire crédible » de retour à la situation antérieure. Selon les projections de l'Agence, les flux pétroliers transitant par le détroit pourraient reculer d'environ 20 millions de barils par jour avant le conflit à 8,5 millions en 2030, et sous les 2 millions d'ici 2035.",
-        "Cette reconfiguration pousse un nombre croissant de pays à privilégier la sécurité de leurs approvisionnements énergétiques, quitte à payer une prime sur les marchés plutôt que de s'exposer à des ruptures, selon l'AIE. Les filières solaire et nucléaire apparaissent comme les principales bénéficiaires de cette réorientation des priorités d'investissement, dans un contexte où la crise a par ailleurs ralenti certaines décisions d'investissement de court terme et renchéri le coût du financement à long terme sur les marchés.",
-        "Le même enjeu de sécurité d'approvisionnement se pose, sous une autre forme, aux États-Unis : PJM Interconnection, le plus grand gestionnaire de réseau électrique du pays, qui dessert une grande partie du Midwest et de la côte est, n'est pas parvenu à sécuriser la totalité de la capacité qu'il visait lors de sa dernière enchère, avec un déficit de 16,3 gigawatts par rapport à son objectif de fiabilité. L'opérateur attribue en partie ce résultat aux plafonds de prix en vigueur, dans un contexte de demande électrique tirée vers le haut par l'essor des centres de données liés à l'intelligence artificielle.",
-        "Sur les marchés financiers, la Financial Times relève par ailleurs un retour des investisseurs chinois vers les actions américaines, alors même que les réserves chinoises de bons du Trésor américain sont tombées à leur niveau le plus bas depuis 2008 — un indice supplémentaire des recompositions en cours dans l'allocation mondiale des capitaux sur fond de tensions commerciales et technologiques persistantes entre Washington et Pékin."
+        "Les États-Unis et la Chine ont confirmé une prolongation de six mois de leur trêve commerciale issue de l'accord de Busan, qui suspend l'application réciproque de droits de douane supplémentaires. Le secrétaire au Trésor américain Scott Bessent a précisé que les deux pays avaient convenu de reporter l'échéance de cet accord à juillet. Les analystes y voient moins un changement stratégique qu'une pause tactique, permettant à Washington de diversifier ses approvisionnements en terres rares critiques et à Pékin de ménager une économie confrontée à des pressions déflationnistes.",
+        "Dans le même temps, le Congrès américain, à majorité républicaine, a fait adopter un ensemble de mesures de contrôle à l'exportation visant à durcir l'accès de la Chine aux semi-conducteurs avancés destinés à l'intelligence artificielle, au grand dam de la Maison Blanche. Les valeurs boursières des fabricants de puces ont chuté sur cette annonce. Pékin a réagi vivement, son ministère du Commerce qualifiant l'approche américaine de « vile par nature » et convoquant les principaux fabricants chinois de puces mémoire pour évaluer l'ampleur de la menace pesant sur leurs approvisionnements.",
+        "Sur le front énergétique, l'Agence internationale de l'énergie (AIE) a averti que le choc d'offre pétrolière provoqué par la guerre en Iran ferait planer une « ombre sombre et durable » sur les marchés mondiaux. Son directeur a estimé qu'un « nouveau monde » avait émergé, dans lequel les pays privilégient désormais la sécurité de leurs approvisionnements énergétiques, quitte à payer une prime, plutôt que le seul critère du prix.",
+        "Enfin, l'interdiction par l'Union européenne des importations de gaz naturel liquéfié russe ouvre, selon des estimations américaines, la voie à un gain commercial pouvant atteindre 45 milliards de dollars pour les exportateurs américains de GNL. L'ambassadeur des États-Unis en Belgique a indiqué à la presse qu'il existait un « immense vide » que Washington entendait combler."
       ],
       "essentiel": [
-        "L'AIE juge qu'il n'existe « aucune trajectoire crédible » de retour à la situation énergétique antérieure à la guerre en Iran, qualifiée de plus grande menace pour la sécurité énergétique de l'histoire",
-        "Les flux pétroliers par le détroit d'Ormuz pourraient chuter de 20 à 8,5 millions de barils/jour d'ici 2030, puis sous les 2 millions d'ici 2035",
-        "Aux États-Unis, l'opérateur PJM Interconnection échoue à sécuriser 16,3 gigawatts lors de sa dernière enchère, sur fond de demande électrique tirée par l'IA",
-        "Les investisseurs chinois reviennent vers les actions américaines alors que les réserves chinoises de bons du Trésor US tombent à leur plus bas niveau depuis 2008"
+        "Washington et Pékin prolongent de six mois leur trêve tarifaire issue de l'accord de Busan, jusqu'en juillet",
+        "Le Congrès américain impose nationalement de nouvelles restrictions sur les exportations de puces IA vers la Chine, Pékin dénonçant une approche « vile »",
+        "L'AIE alerte sur une « ombre sombre et durable » pesant sur les marchés pétroliers à la suite de la guerre en Iran",
+        "Washington anticipe jusqu'à 45 milliards de dollars de gains liés à l'interdiction européenne du gaz russe"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 4,
       "rubrique": "FRANCE",
-      "titre": "Le budget 2027 en voie de promulgation avant la fin de l'année, échéance de l'identité numérique européenne le 24 décembre",
-      "chapeau": "Après son adoption le 18 décembre, le budget 2027 doit être promulgué avant la fin de l'année — une première depuis la dissolution de 2024 — tandis que la France doit se conformer le 24 décembre à l'échéance européenne sur l'identité numérique.",
+      "titre": "Budget bloqué, commerce affaibli et vigilance sécuritaire à la veille des fêtes",
+      "chapeau": "La France aborde Noël sans loi de finances votée, après une mobilisation sociale qui a pesé sur le commerce, dans un contexte de vigilance accrue face aux risques de cybersécurité et d'une échéance européenne sur l'identité numérique.",
       "dureeLectureMin": 5,
       "corpsArticle": [
-        "Le gouvernement de Sébastien Lecornu a obtenu l'adoption définitive, le 18 décembre, des budgets de l'État et de la Sécurité sociale pour 2027, après avoir surmonté une nouvelle série de motions de censure. Le Premier ministre s'est félicité du fait que les deux textes seront promulgués avant la fin de l'année, une première depuis la dissolution de l'Assemblée nationale en 2024. L'exécutif vise un déficit public ramené à 5 % du produit intérieur brut en 2027, et un déficit de la Sécurité sociale réduit à 13,7 milliards d'euros, contre 22,3 milliards en 2026.",
-        "Sur un tout autre registre, la France doit se conformer le 24 décembre à l'échéance fixée par la réglementation européenne sur l'identité numérique, en s'appuyant sur l'application France Identité pour répondre aux exigences du nouveau cadre commun aux États membres.",
-        "Par ailleurs, l'avocat de Jordan Bardella a indiqué qu'il pourrait élargir sa plainte pour diffamer à Mediapart et au Monde, après la publication par ces deux titres de nouveaux éléments le concernant. Dans un registre judiciaire distinct, la mort en détention de Francis Heaulme, condamné à plusieurs reprises pour des meurtres commis dans les années 1980 et 1990 et surnommé par la presse le « routard du crime », a été annoncée cette semaine, alors qu'il purgeait ses peines de prison."
+        "Le budget 2026 reste bloqué à l'approche des fêtes, la France ne disposant toujours pas de loi de finances votée. Cette impasse budgétaire, qui s'ajoute aux incertitudes déjà exprimées sur l'exercice 2027, prolonge une période d'instabilité parlementaire qui pèse sur la visibilité économique du pays en fin d'année.",
+        "La mobilisation sociale du 19 décembre, qui avait conduit les autorités à renforcer la sécurisation des centres-villes, des centres commerciaux et des gares, a laissé des traces sur l'activité commerciale : selon la Confédération du commerce de détail, le chiffre d'affaires des commerces a chuté d'environ 40 % le dernier samedi avant Noël, par rapport à la même période en 2025.",
+        "Un bilan sécuritaire de fin d'année évoque par ailleurs une fuite de données ayant affecté environ 3,5 millions de foyers, ainsi qu'un niveau de menace terroriste jugé élevé pour la période des fêtes, incitant les autorités à maintenir un dispositif de vigilance renforcé.",
+        "Sur un registre plus administratif, l'échéance européenne relative au portefeuille d'identité numérique (EUDI Wallet) arrive à son terme le 24 décembre ; la France mise sur son application France Identité pour se conformer à cette obligation, dans un calendrier de mise en œuvre que plusieurs partenaires européens jugent encore perfectible.",
+        "Sur un registre plus anecdotique, un vol Air France reliant Paris à Miami a dû être dérouté vers l'Islande après un incident survenu à bord, entraînant l'évacuation de ses 309 passagers par mesure de précaution."
       ],
       "essentiel": [
-        "Les budgets de l'État et de la Sécurité sociale pour 2027, adoptés le 18 décembre, doivent être promulgués avant la fin de l'année — une première depuis la dissolution de 2024",
-        "Objectifs : déficit public ramené à 5 % du PIB, déficit de la Sécurité sociale réduit à 13,7 milliards d'euros contre 22,3 milliards en 2026",
-        "La France doit respecter le 24 décembre l'échéance européenne sur l'identité numérique, via l'application France Identité",
-        "L'avocat de Jordan Bardella envisage d'élargir sa plainte à Mediapart et au Monde ; mort en détention du tueur en série Francis Heaulme"
+        "Le budget 2026 reste bloqué, faute de loi de finances votée avant les fêtes",
+        "La mobilisation du 19 décembre a fait chuter d'environ 40 % le chiffre d'affaires du commerce le dernier samedi avant Noël",
+        "Un bilan sécuritaire de fin d'année évoque une fuite de données touchant 3,5 millions de foyers et une menace terroriste jugée élevée",
+        "L'échéance européenne de l'identité numérique tombe le 24 décembre ; la France s'appuie sur l'application France Identité"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 5,
       "rubrique": "REGARD_DIPLOMATE",
-      "titre": "Quand les garanties jadis automatiques redeviennent négociables",
-      "chapeau": "Trois dossiers du jour, sans rapport apparent, dessinent pourtant une même tendance : celle de protections longtemps considérées comme acquises — aide militaire, approvisionnement énergétique, accès technologique — qui redeviennent des objets de négociation explicite.",
+      "titre": "Ce que dit une trêve, au-delà du mot",
+      "chapeau": "Entre l'Ukraine, la relation commerciale sino-américaine et le Liban, l'année 2026 se referme sur un mot qui revient partout : la trêve. Un mot qu'il convient de lire avec autant de prudence que d'attention.",
       "dureeLectureMin": 4,
       "corpsArticle": [
-        "L'annonce de la fin de l'aide militaire automatique des États-Unis à Israël, la course mondiale à la sécurisation des approvisionnements énergétiques décrite par l'AIE, et les tensions persistantes autour de l'accès aux technologies critiques ont, en apparence, peu en commun. Elles illustrent pourtant un même mouvement : des arrangements longtemps perçus comme stables, voire permanents, se révèlent in fine conditionnés aux intérêts de la partie qui détient le rapport de force. Une alliance militaire ancienne peut voir son volet financier renégocié ; un approvisionnement énergétique mondialisé peut cesser d'être considéré comme acquis dès lors qu'une route stratégique est fragilisée ; un accès technologique peut être resserré du jour au lendemain au nom d'un risque réévalué.",
-        "Pour qui étudie la diplomatie, la leçon — et il s'agit ici d'un point de vue éditorial, non d'un constat factuel absolu — tient moins au contenu de chaque dossier qu'à une habitude de lecture à cultiver : face à toute relation présentée comme « solide » ou « historique », il est utile de se demander ce qui est concrètement garanti, par quel instrument, pour quelle durée, et renouvelable selon les termes de qui. La permanence, en relations internationales, est souvent moins une donnée qu'une hypothèse de travail — révisable dès lors que change le calcul d'intérêt de celui qui a la main."
+        "Trois dossiers de cette édition, en apparence très différents, partagent un même mot : trêve. Celle de Noël en Ukraine, assortie d'un avertissement russe sur toute « réponse » à une violation ukrainienne. Celle, commerciale, entre Washington et Pékin, prolongée de six mois mais décrite par les analystes eux-mêmes comme une pause tactique plutôt qu'un changement stratégique. Celle, enfin, que l'Union européenne tente d'esquisser avec Israël après un changement de gouvernement, sans qu'elle efface les tensions accumulées ces dernières années. Dans chacun de ces cas, le mot désigne moins un accord de fond qu'un aménagement temporaire du rapport de force existant — ce que l'actualité du jour illustre avec une certaine constance, des frappes survenues à la veille même du cessez-le-feu ukrainien jusqu'aux restrictions chinoises sur les semi-conducteurs annoncées en plein assouplissement tarifaire.",
+        "Pour qui s'intéresse à la lecture diplomatique de l'actualité, la leçon n'est pas que les trêves seraient dénuées de valeur : elles ouvrent souvent, de fait, des fenêtres utiles — humanitaires en Ukraine, économiques entre la Chine et les États-Unis, politiques entre l'Union européenne et Israël. Mais une trêve ne se lit jamais seule : elle se lit à travers ses clauses de sortie, ses bénéficiaires du temps ainsi gagné, et son articulation avec les rapports de force qu'elle suspend sans les trancher. Avant de demander si une trêve « tient », il est souvent plus instructif de se demander ce que chaque partie achète avec le temps qu'elle vient de gagner. C'est, du moins, le point de vue — discutable et appelé à être révisé — que suggère cette fin d'année 2026."
       ],
       "essentiel": [
-        "Aide militaire, énergie, technologies critiques : trois dossiers du jour illustrent la renégociation d'arrangements longtemps perçus comme acquis",
-        "Point de vue éditorial : la permanence en relations internationales est souvent une hypothèse de travail plutôt qu'une donnée stable",
-        "Pour la lecture diplomatique : toujours distinguer la déclaration de solidarité de l'instrument concret qui l'accompagne"
+        "Une trêve annoncée n'est pas une trêve observée : elle se lit à travers ses clauses de sortie, pas seulement son intitulé",
+        "D'Ukraine à la relation sino-américaine en passant par le Liban, 2026 se referme sur des pauses tactiques plus que sur des résolutions durables",
+        "Lire une trêve suppose de se demander ce que chaque partie achète avec le temps ainsi gagné"
       ],
       "signature": "L'éditorial du Diplomate"
     }
