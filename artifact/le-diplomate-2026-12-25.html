@@ -1,0 +1,319 @@
+<!doctype html>
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Le Diplomate — 25 décembre 2026</title>
+<meta name="claude:search" content="Édition du 25 décembre 2026 du Diplomate, une revue de presse quotidienne de géopolitique et de géoéconomie pour des études diplomatiques, écrite en français. Présentée comme une page de journal papier avec cinq rubriques (Une, Géopolitique, Géoéconomie, France, Regard du Diplomate) et un bouton pour écouter l'article en cours à voix haute.">
+<style>
+/* Layout: colonnes façon broadsheet, papier texturé, lecture longue sur mobile en une seule colonne */
+:root{
+  --paper:#f2ead9;
+  --paper-2:#e9dfc9;
+  --ink:#201a12;
+  --ink-soft:#4a4336;
+  --rule:#b8ab8c;
+  --accent:#7a2318;
+  --accent-soft:#c0e0cc;
+  --tag-bg:#201a12;
+  --tag-fg:#f2ead9;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#181410;
+    --paper-2:#211b15;
+    --ink:#ece3d2;
+    --ink-soft:#b8ac95;
+    --rule:#5a5040;
+    --accent:#e2a08f;
+    --accent-soft:#2b3a30;
+    --tag-bg:#ece3d2;
+    --tag-fg:#181410;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#181410;
+  --paper-2:#211b15;
+  --ink:#ece3d2;
+  --ink-soft:#b8ac95;
+  --rule:#5a5040;
+  --accent:#e2a08f;
+  --accent-soft:#2b3a30;
+  --tag-bg:#ece3d2;
+  --tag-fg:#181410;
+  color-scheme: dark;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:
+    radial-gradient(ellipse at top left, rgba(0,0,0,0.04), transparent 60%),
+    repeating-linear-gradient(0deg, rgba(0,0,0,0.015) 0px, rgba(0,0,0,0.015) 1px, transparent 1px, transparent 3px),
+    var(--paper);
+  color:var(--ink);
+  font-family:'Source Serif 4', Georgia, 'Times New Roman', serif;
+  padding-left:max(16px, env(safe-area-inset-left,0px));
+  padding-right:max(16px, env(safe-area-inset-right,0px));
+}
+h1,h2,h3{font-family:'Fraunces','Source Serif 4',Georgia,serif; text-wrap:balance; margin:0}
+.masthead-band{
+  position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); z-index:10; background:var(--paper);
+}
+
+.wrap{max-width:860px; margin:0 auto; padding-bottom:56px}
+
+/* Masthead */
+.masthead{
+  margin-top:calc(-1 * env(safe-area-inset-top,0px));
+  padding-top:calc(env(safe-area-inset-top,0px) + 22px);
+  text-align:center;
+  border-bottom:3px double var(--ink);
+  padding-bottom:14px;
+  margin-bottom:18px;
+}
+.masthead .kicker{
+  font-family:'Space Grotesk',sans-serif; letter-spacing:.18em; text-transform:uppercase;
+  font-size:.72rem; color:var(--ink-soft);
+}
+.masthead h1{
+  font-size:clamp(2.2rem,8vw,3.4rem); font-weight:600; letter-spacing:-0.01em; margin:.15em 0;
+}
+.masthead .meta{
+  display:flex; justify-content:center; gap:1.2em; flex-wrap:wrap;
+  font-family:'Space Grotesk',sans-serif; font-size:.78rem; color:var(--ink-soft); letter-spacing:.03em;
+}
+
+/* Listen button */
+.listen-bar{
+  display:flex; align-items:center; justify-content:center; gap:10px; margin:16px 0 22px;
+}
+.listen-btn{
+  font-family:'Space Grotesk',sans-serif; font-size:.85rem; letter-spacing:.03em;
+  background:var(--tag-bg); color:var(--tag-fg); border:none; border-radius:999px;
+  padding:.65em 1.3em; cursor:pointer; display:inline-flex; align-items:center; gap:.5em;
+  transition:transform .15s ease, opacity .15s ease;
+}
+.listen-btn:active{transform:scale(.97)}
+.listen-btn[aria-pressed="true"]{background:var(--accent); color:var(--paper)}
+.listen-hint{font-family:'Space Grotesk',sans-serif; font-size:.72rem; color:var(--ink-soft)}
+
+/* Section */
+.section{margin-bottom:40px}
+.section + .section{border-top:1px solid var(--rule); padding-top:30px}
+.rubrique-tag{
+  display:inline-block; font-family:'Space Grotesk',sans-serif; font-size:.72rem; letter-spacing:.14em;
+  text-transform:uppercase; background:var(--tag-bg); color:var(--tag-fg); padding:.3em .7em; border-radius:3px;
+  margin-bottom:.8em;
+}
+.section h2{font-size:clamp(1.5rem,5vw,2.1rem); font-weight:600; line-height:1.15}
+.chapeau{font-size:1.08rem; color:var(--ink-soft); font-style:italic; margin:.7em 0 1.1em; max-width:65ch}
+.duree{font-family:'Space Grotesk',sans-serif; font-size:.74rem; color:var(--ink-soft); letter-spacing:.04em; margin-bottom:1.1em}
+.corps p{font-size:1.04rem; line-height:1.65; max-width:68ch; margin:0 0 1.1em}
+.corps p:first-of-type:first-letter{
+  float:left; font-family:'Fraunces',serif; font-size:3.4em; line-height:.82; padding:.05em .08em 0 0; color:var(--accent);
+}
+.essentiel{
+  background:var(--paper-2); border-left:3px solid var(--accent); border-radius:2px;
+  padding:1em 1.2em; margin:1.3em 0 0; max-width:68ch;
+}
+.essentiel .label{
+  font-family:'Space Grotesk',sans-serif; font-size:.7rem; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-soft); display:block; margin-bottom:.5em;
+}
+.essentiel ul{margin:0; padding-left:1.2em}
+.essentiel li{font-size:.95rem; line-height:1.5; margin-bottom:.4em; font-family:'Space Grotesk',sans-serif}
+.signature{
+  margin-top:1.1em; font-family:'Space Grotesk',sans-serif; font-size:.78rem; letter-spacing:.03em; color:var(--ink-soft); font-style:normal;
+}
+.signature::before{content:"— "}
+
+.editorial h2{color:var(--accent)}
+.editorial{position:relative}
+.editorial::before{
+  content:"";position:absolute; left:-18px; top:0; bottom:0; width:3px; background:var(--accent); opacity:.5;
+}
+
+footer{
+  text-align:center; font-family:'Space Grotesk',sans-serif; font-size:.72rem; color:var(--ink-soft);
+  padding-top:24px; border-top:1px solid var(--rule); margin-top:10px;
+}
+
+@media (max-width:480px){
+  .corps p:first-of-type:first-letter{font-size:2.8em}
+}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+
+<div class="masthead-band"></div>
+<div class="wrap">
+
+  <div class="masthead">
+    <div class="kicker">Revue de géopolitique &amp; de diplomatie</div>
+    <h1>Le Diplomate</h1>
+    <div class="meta">
+      <span id="meta-date">Vendredi 25 décembre 2026</span>
+      <span>·</span>
+      <span>N° 79</span>
+      <span>·</span>
+      <span id="meta-heure">Édition de 07:35</span>
+    </div>
+  </div>
+
+  <div class="listen-bar">
+    <button class="listen-btn" id="listenBtn" aria-pressed="false">
+      <span id="listenIcon">🔊</span><span id="listenLabel">Écouter cette rubrique</span>
+    </button>
+  </div>
+  <div style="text-align:center;margin-top:-10px;margin-bottom:10px" class="listen-hint">La lecture suit la rubrique affichée à l'écran.</div>
+
+  <main id="sections"></main>
+
+  <footer>
+    Le Diplomate — édition générée automatiquement à partir de sources publiques (Reuters, Financial Times, AFP, presse française) à des fins d'étude. Les positions officielles françaises citées sont sourcées ; leur absence est signalée explicitement.
+  </footer>
+</div>
+
+<script id="edition-data" type="application/json">
+{"date": "2026-12-25", "numero": 79, "heureGeneration": "07:35", "sections": [{"ordre": 1, "rubrique": "UNE", "titre": "Cuba : Washington accélère ses préparatifs militaires, le Congrès tente de reprendre la main", "chapeau": "Selon le New York Times, la planification de frappes militaires ou d'opérations clandestines contre Cuba s'est accélérée ces derniers jours, les drones de l'île figurant parmi les cibles envisagées. Des sénateurs démocrates ont déposé une résolution de guerre pour contraindre Donald Trump à obtenir l'aval du Congrès avant toute action, et certains élus républicains partagent désormais cette réserve.", "dureeLectureMin": 7, "corpsArticle": ["Le dossier cubain a pris, à la veille de Noël, une tournure plus pressante. Le New York Times a rapporté que la planification de frappes militaires ou d'opérations clandestines contre La Havane s'est intensifiée ces derniers jours, les capacités de drones de l'île figurant parmi les cibles potentielles envisagées par Washington. Donald Trump n'a, selon plusieurs sources concordantes, pas arrêté de décision finale, mais il a durci sa rhétorique à l'égard du régime cubain, évoquant la perspective d'un « État failli » qu'il faudrait aider à « sauver ».", "Cette escalade rhétorique et opérationnelle a déclenché une réaction parlementaire inhabituelle. Plusieurs sénateurs démocrates ont déposé une résolution invoquant le War Powers Act pour empêcher le président de lancer une action militaire contre Cuba sans l'approbation préalable du Congrès. Le sénateur Jack Reed a jugé, le 20 décembre sur ABC News, que la situation cubaine ne justifie pas une réponse militaire américaine et que des frappes sans feu vert du Congrès seraient anticonstitutionnelles. Le sénateur Peter Welch a de son côté rejeté l'argument du « sauvetage » d'un État failli avancé par le président. Une initiative similaire à la Chambre des représentants vise à bloquer le financement de toute opération militaire contre l'île, sans grande chance d'aboutir tant que les deux chambres restent à majorité républicaine.", "Fait notable, cette inquiétude déborde largement le clivage partisan. Le sénateur républicain Jerry Moran a lui aussi estimé que les États-Unis ne devraient pas agir à Cuba sans que le Congrès ne se prononce, et la future présidence de la commission des forces armées du Sénat a rappelé que Donald Trump devait consulter les élus avant toute opération. La Maison Blanche répond que le président agit dans le cadre de ses prérogatives de commandant en chef pour protéger les intérêts américains par des opérations militaires limitées, et les républicains du Congrès accusent les démocrates de instrumentaliser ces résolutions à des fins strictement politiques.", "Sur le terrain diplomatique, La Havane a averti qu'une intervention provoquerait un « bain de sang aux conséquences incalculables », tandis que Pékin a réaffirmé son opposition ferme à toute action américaine contre l'île. Washington a par ailleurs annoncé la tenue d'exercices militaires à proximité de Cuba, dans un climat de tension maximale autour de l'île.", "Position de la France : aucune réaction officielle française n'a pu être identifiée à ce stade sur l'escalade des derniers jours. Il convient néanmoins de noter que la France a renforcé ces derniers mois sa présence navale dans la Caraïbe, officiellement dans le cadre de la coopération internationale contre les trafics criminels et pour protéger ses territoires ultramarins, au premier rang desquels la Guadeloupe et la Martinique. Des analystes de l'Institut de relations internationales et stratégiques (IRIS) soulignent que la présence navale et aérienne américaine croissante dans la Caraïbe méridionale inquiète les gouvernements insulaires de la région, en raison des risques de débordement ou de flux migratoires massifs en cas d'instabilité prolongée à Cuba — un paramètre qui concernerait directement les départements français d'Amérique en cas de crise aiguë."], "essentiel": ["Le New York Times révèle une accélération de la planification de frappes ou d'opérations clandestines contre Cuba, les drones de l'île étant une cible envisagée", "Des sénateurs démocrates déposent une résolution de guerre pour imposer l'aval du Congrès avant toute action militaire ; des républicains partagent cette réserve", "La Maison Blanche invoque les prérogatives de commandant en chef de Donald Trump ; La Havane évoque un « bain de sang » en cas d'intervention", "Aucune réaction officielle française identifiée ; la proximité de la Guadeloupe et de la Martinique place toutefois Paris en position d'observateur directement concerné"], "signature": "Par la rédaction du Diplomate"}, {"ordre": 2, "rubrique": "GEOPOLITIQUE", "titre": "Puces IA, Ukraine : deux dossiers sous tension où la main de Washington hésite", "chapeau": "A Washington, Donald Trump dispose jusqu'au 1er janvier pour statuer sur une loi durcissant les contrôles à l'exportation de puces d'intelligence artificielle vers la Chine, dont il redoute qu'elle ne déclenche une guerre commerciale. Côté Ukraine, le processus de négociation avec la Russie, relancé à plusieurs reprises depuis le printemps, marque de nouveau le pas.", "dureeLectureMin": 7, "corpsArticle": ["Le Congrès américain a adopté, le 22 décembre, un texte durcissant sensiblement les contrôles à l'exportation de semi-conducteurs avancés vers la Chine : restrictions renforcées sur les puces d'intelligence artificielle les plus performantes, mesures anti-contournement, encadrement plus strict des équipements de fabrication de puces y compris chez les alliés des États-Unis, et sanctions alourdies en cas de violation. Le texte a été transmis à la Maison Blanche le 21 décembre, ouvrant un délai jusqu'au 1er janvier pour que Donald Trump le promulgue ou y oppose son veto.", "Le président s'est publiquement démarqué de son propre camp sur ce dossier. Il a laissé entendre, le 23 décembre, qu'il n'avait pas encore arrêté sa décision, tout en jugeant que cette législation risquait de « provoquer une guerre commerciale à grande échelle, et pire encore » avec Pékin, avec lequel Washington vient tout juste de reconduire une trêve tarifaire fragile. Plusieurs informations de presse indiquent que le Congrès disposerait des voix nécessaires pour passer outre un éventuel veto présidentiel, ce qui ouvrirait une confrontation institutionnelle inhabituelle entre l'exécutif et le législatif sur un sujet aussi sensible que la sécurité économique nationale. Pékin, de son côté, a accusé Washington d'« abuser des contrôles à l'exportation pour contenir et réprimer la Chine » et menacé de mesures de rétorsion.", "Sur le dossier ukrainien, les tentatives de relance des pourparlers engagées depuis l'automne peinent à aboutir. L'émissaire américain Jared Kushner a reconnu qu'il restait un travail « considérable » pour mettre fin à la guerre, à l'issue d'une réunion le 9 décembre réunissant les États-Unis, l'Ukraine, les cinq grandes puissances européennes, l'Union européenne et l'OTAN, consacrée notamment à la future taille et aux capacités des forces armées ukrainiennes. Le Kremlin a, de son côté, fait savoir que le processus de négociation était actuellement au point mort, et aucune date n'est fixée pour une reprise des pourparlers trilatéraux entre Kyiv, Moscou et Washington avant la fin de l'année.", "Position de la France sur les puces IA : aucune prise de position officielle du Quai d'Orsay n'a pu être identifiée sur ce dossier bilatéral sino-américain, qui ne relève pas directement d'un contentieux impliquant Paris, même si la France suit de près, via l'Union européenne, les répercussions possibles sur ses propres approvisionnements en semi-conducteurs et sur la compétitivité de son écosystème d'intelligence artificielle. Position de la France sur l'Ukraine : Paris réaffirme sa doctrine constante de soutien à Kyiv « jusqu'à une paix juste et durable », selon les termes employés par le ministère de l'Europe et des Affaires étrangères lors des pourparlers d'Abou Dhabi du 10 novembre dernier, auxquels la France était représentée. Le gouvernement avait alors salué les efforts américains de relance des négociations et la recherche de trêves partielles comme première étape vers un cessez-le-feu complet et inconditionnel — une position que rien n'indique avoir changé depuis, en l'absence de nouvelle déclaration de l'Élysée ou du Quai d'Orsay sur l'impasse actuelle."], "essentiel": ["Le Congrès adopte un durcissement des contrôles à l'exportation de puces IA vers la Chine ; Trump dispose jusqu'au 1er janvier pour promulguer ou opposer son veto", "Trump redoute une « guerre commerciale à grande échelle » ; le Congrès semble disposer des voix pour passer outre un veto", "Les pourparlers russo-ukrainiens marquent le pas : Moscou évoque un processus au point mort, Kushner un travail « considérable » restant à accomplir", "Aucune position française identifiée sur les puces IA ; sur l'Ukraine, Paris maintient sa ligne de soutien à Kyiv « jusqu'à une paix juste et durable »"], "signature": "Par la rédaction du Diplomate"}, {"ordre": 3, "rubrique": "GEOECONOMIE", "titre": "Trêve commerciale prolongée, facture énergétique alourdie : la géoéconomie de la fracture", "chapeau": "Washington et Pékin prolongent de six mois leur trêve tarifaire issue de l'accord de Busan, tandis que l'Agence internationale de l'énergie chiffre à 680 milliards de dollars le surcoût supporté en 2026 par les pays importateurs d'énergie, conséquence directe de la guerre en Iran et des frappes ukrainiennes sur les infrastructures pétrolières russes.", "dureeLectureMin": 6, "corpsArticle": ["Le secrétaire au Trésor américain Scott Bessent a annoncé, le 23 décembre, une prolongation de six mois de la trêve commerciale sino-américaine issue de l'accord de Busan, repoussant son expiration au 10 juillet 2027. Cette reconduction fige les niveaux tarifaires actuels et évite, pour l'instant, une nouvelle escalade des droits de douane entre les deux premières économies mondiales. Selon Bessent, Pékin respecte son engagement d'achats de soja américain mais reste en retard sur d'autres produits agricoles ainsi que sur les terres rares, un point de friction persistant qui illustre les limites de la normalisation commerciale en cours depuis l'accord initial d'octobre 2025. Des sources chinoises n'ont pas confirmé publiquement, à ce stade, l'ensemble des termes annoncés côté américain.", "Le dossier des semi-conducteurs continue par ailleurs de peser sur cette relation bilatérale, la législation adoptée par le Congrès sur les contrôles à l'exportation de puces IA (voir notre rubrique Géopolitique) venant rappeler que la rivalité technologique reste le point de friction le plus structurant entre les deux pays, bien au-delà des seuls droits de douane.", "Sur le plan énergétique, les chiffres publiés ces derniers jours donnent la mesure du choc traversé en 2026 : les pays importateurs d'énergie ont dû débourser environ 680 milliards de dollars de plus que l'année précédente pour leurs approvisionnements en combustibles fossiles. Cette hausse s'explique par la conjonction de la guerre déclenchée contre l'Iran et des frappes ukrainiennes répétées contre les infrastructures pétrolières russes, deux facteurs qui ont durablement perturbé l'offre mondiale. Cette donnée confirme les alertes émises plus tôt par l'Agence internationale de l'énergie sur une « ombre sombre et durable » planant sur les marchés pétroliers.", "Sur les matières premières stratégiques, la domination chinoise sur les terres rares demeure un facteur de vulnérabilité majeur pour les chaînes d'approvisionnement occidentales : Pékin contrôlerait environ 61 % de l'extraction mondiale et 91 % des capacités de raffinage de ces métaux essentiels aux semi-conducteurs, aux moteurs électriques et aux technologies de défense. Les restrictions chinoises, étendues en 2025 aux produits manufacturés à l'étranger contenant des matériaux d'origine chinoise, continuent de peser sur les industries européennes et américaines, qui peinent à construire des chaînes alternatives « de la mine à l'aimant » hors de Chine."], "essentiel": ["Washington et Pékin prolongent de six mois leur trêve tarifaire issue de l'accord de Busan, jusqu'au 10 juillet 2027", "La Chine respecte ses achats de soja mais reste en retard sur les terres rares et d'autres produits agricoles, selon Bessent", "L'AIE chiffre à 680 milliards de dollars le surcoût 2026 pour les pays importateurs d'énergie, lié à la guerre en Iran et aux frappes sur les infrastructures russes", "La Chine conserve une domination écrasante sur les terres rares (61 % de l'extraction, 91 % du raffinage), fragilisant les chaînes d'approvisionnement occidentales"], "signature": "Par la rédaction du Diplomate"}, {"ordre": 4, "rubrique": "FRANCE", "titre": "Le budget 2027 définitivement adopté, l'identité numérique européenne entre en vigueur", "chapeau": "Après une séquence parlementaire tendue marquée par le rejet de quatorze motions de censure, la France dispose enfin d'un budget pour 2027. Le même jour que cette échéance budgétaire se profile une autre date : celle de l'identité numérique européenne, entrée en vigueur le 24 décembre.", "dureeLectureMin": 5, "corpsArticle": ["Le Parlement a définitivement adopté, le 18 décembre, les budgets de l'État et de la Sécurité sociale pour 2027, après le rejet de quatorze motions de censure déposées notamment par les groupes de gauche. Le ministre de l'Économie Roland Lescure a salué un texte destiné à ramener le déficit public à 5 % du produit intérieur brut en 2027, un objectif présenté comme un « pari gagné » par le Premier ministre Sébastien Lecornu au terme d'un parcours parlementaire chaotique. La version finale intègre plusieurs amendements gouvernementaux issus des annonces faites en réponse à la mobilisation étudiante de l'automne, dont la création de 30 000 places supplémentaires dans l'enseignement supérieur à la rentrée 2027.", "Cette adoption clôt, pour l'instant, une séquence budgétaire qui aura duré plusieurs mois et traversé plusieurs tentatives infructueuses de commission mixte paritaire avant qu'un compromis ne se dégage début décembre. Elle intervient après une année marquée par une mobilisation sociale répétée contre les precédents projets de budget, dont une partie s'est également manifestée par des grèves sectorielles, notamment à France Télévisions, confronté à de nouvelles économies budgétaires pour 2027.", "Par ailleurs, le 24 décembre marquait l'échéance fixée par l'Union européenne pour la mise en œuvre du portefeuille européen d'identité numérique. La France a choisi de s'appuyer sur son application France Identité, déjà déployée, pour répondre à cette obligation réglementaire commune aux Vingt-Sept, qui vise à permettre aux citoyens européens de s'identifier et de partager leurs documents officiels de façon sécurisée dans l'ensemble de l'Union.", "Ces deux échéances, l'une budgétaire et l'autre réglementaire, interviennent alors que le climat sécuritaire de fin d'année reste marqué par une vigilance accrue, entre risques de cybersécurité pour les entreprises et collectivités et un niveau de menace terroriste toujours jugé élevé par les autorités à l'approche des fêtes."], "essentiel": ["Le budget 2027 (État et Sécurité sociale) est définitivement adopté le 18 décembre après le rejet de quatorze motions de censure", "Objectif affiché : ramener le déficit public à 5 % du PIB en 2027 ; 30 000 places supplémentaires créées dans le supérieur", "L'identité numérique européenne entre en vigueur le 24 décembre ; la France s'appuie sur l'application France Identité", "Le climat de fin d'année reste marqué par une vigilance sécuritaire élevée, entre cybermenaces et risque terroriste"], "signature": "Par la rédaction du Diplomate"}, {"ordre": 5, "rubrique": "REGARD_DIPLOMATE", "titre": "Quand la géographie rattrape la diplomatie", "chapeau": "De Cuba à la Caraïbe française, l'actualité du jour rappelle qu'aucune crise lointaine n'est vraiment lointaine pour un pays qui, comme la France, possède des territoires dispersés sur toutes les mers du globe.", "dureeLectureMin": 4, "corpsArticle": ["Il y a, dans la diplomatie, une tentation récurrente : traiter les crises comme des dossiers abstraits, mesurables en rapports de force, en lois votées ou en trêves signées, et oublier qu'elles se déroulent toujours quelque part, avec des voisins. L'escalade autour de Cuba en offre une illustration nette. Vue de Washington ou même de Paris, elle peut sembler une affaire hémisphérique américaine parmi d'autres. Vue de Pointe-à-Pitre ou de Fort-de-France, à quelques centaines de kilomètres des côtes cubaines, elle prend un tout autre relief : risques migratoires, instabilité régionale, nécessité pour la marine française déjà mobilisée contre les trafics de repenser son dispositif. La France n'a, à ce stade, exprimé aucune position officielle sur la crise cubaine elle-même — ce silence est une donnée en soi, qui mériterait d'être interrogé à mesure que la situation évolue.", "C'est une leçon de lecture diplomatique plus générale : la position d'un État sur une crise lointaine ne se déduit pas seulement de ses déclarations, mais aussi de sa géographie et de ses silences. Un pays aux territoires dispersés, comme la France, est rarement un spectateur neutre, même lorsqu'il ne dit rien. Il en va de même, à une tout autre échelle, pour les contrôles à l'exportation de puces ou les trêves tarifaires : des décisions prises à Washington ou Pékin, en apparence bilatérales, redessinent en réalité des chaînes de valeur et des dépendances dont l'Europe, y compris la France, n'est jamais pleinement extérieure. Lire la diplomatie, c'est toujours, aussi, lire une carte."], "essentiel": ["Les crises présentées comme bilatérales ou lointaines ont presque toujours des ramifications géographiques concrètes pour des pays aux territoires dispersés", "L'absence de réaction officielle française sur un dossier comme Cuba est elle-même une donnée à observer, pas seulement une lacune d'information", "Lire une crise internationale suppose de croiser les déclarations avec la géographie et les intérêts tacites de chaque acteur"], "signature": "L'éditorial du Diplomate"}]}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var data = JSON.parse(document.getElementById('edition-data').textContent);
+  var container = document.getElementById('sections');
+  var sections = data.sections.slice().sort(function(a,b){return a.ordre-b.ordre});
+
+  var RUBRIQUE_LABELS = {
+    UNE: "La Une",
+    GEOPOLITIQUE: "Géopolitique",
+    GEOECONOMIE: "Géoéconomie",
+    FRANCE: "France",
+    REGARD_DIPLOMATE: "Le regard du Diplomate"
+  };
+
+  sections.forEach(function(s, idx){
+    var el = document.createElement('article');
+    el.className = 'section' + (s.rubrique === 'REGARD_DIPLOMATE' ? ' editorial' : '');
+    el.id = 'section-' + idx;
+
+    var tag = document.createElement('span');
+    tag.className = 'rubrique-tag';
+    tag.textContent = RUBRIQUE_LABELS[s.rubrique] || s.rubrique;
+    el.appendChild(tag);
+
+    var h2 = document.createElement('h2');
+    h2.textContent = s.titre;
+    el.appendChild(h2);
+
+    if (s.chapeau) {
+      var chap = document.createElement('p');
+      chap.className = 'chapeau';
+      chap.textContent = s.chapeau;
+      el.appendChild(chap);
+    }
+
+    var duree = document.createElement('div');
+    duree.className = 'duree';
+    duree.textContent = (s.dureeLectureMin || 1) + ' min de lecture';
+    el.appendChild(duree);
+
+    var corps = document.createElement('div');
+    corps.className = 'corps';
+    (s.corpsArticle || []).forEach(function(p){
+      var pEl = document.createElement('p');
+      pEl.textContent = p;
+      corps.appendChild(pEl);
+    });
+    el.appendChild(corps);
+
+    if (s.essentiel && s.essentiel.length) {
+      var box = document.createElement('div');
+      box.className = 'essentiel';
+      var label = document.createElement('span');
+      label.className = 'label';
+      label.textContent = "L'essentiel";
+      box.appendChild(label);
+      var ul = document.createElement('ul');
+      s.essentiel.forEach(function(pt){
+        var li = document.createElement('li');
+        li.textContent = pt;
+        ul.appendChild(li);
+      });
+      box.appendChild(ul);
+      el.appendChild(box);
+    }
+
+    if (s.signature) {
+      var sig = document.createElement('div');
+      sig.className = 'signature';
+      sig.textContent = s.signature;
+      el.appendChild(sig);
+    }
+
+    container.appendChild(el);
+  });
+
+  // --- Lecture à voix haute (window.speechSynthesis), jamais de démarrage automatique ---
+  var btn = document.getElementById('listenBtn');
+  var icon = document.getElementById('listenIcon');
+  var label = document.getElementById('listenLabel');
+  var synth = window.speechSynthesis;
+  var speaking = false;
+
+  function currentSectionIndex(){
+    var els = Array.prototype.slice.call(document.querySelectorAll('.section'));
+    var best = 0, bestDist = Infinity;
+    els.forEach(function(e, i){
+      var r = e.getBoundingClientRect();
+      var dist = Math.abs(r.top - 120);
+      if (r.top < window.innerHeight * 0.6 && dist < bestDist) { bestDist = dist; best = i; }
+    });
+    return best;
+  }
+
+  function textForSection(idx){
+    var s = sections[idx];
+    if (!s) return '';
+    var parts = [s.titre];
+    if (s.chapeau) parts.push(s.chapeau);
+    (s.corpsArticle || []).forEach(function(p){ parts.push(p); });
+    return parts.join('. ');
+  }
+
+  function stopSpeaking(){
+    if (synth) synth.cancel();
+    speaking = false;
+    btn.setAttribute('aria-pressed', 'false');
+    icon.textContent = '🔊';
+    label.textContent = 'Écouter cette rubrique';
+  }
+
+  function startSpeaking(){
+    if (!synth) {
+      label.textContent = 'Lecture vocale indisponible';
+      return;
+    }
+    synth.cancel();
+    var idx = currentSectionIndex();
+    var text = textForSection(idx);
+    if (!text) return;
+    var utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'fr-FR';
+    utter.rate = 1.0;
+    utter.onend = stopSpeaking;
+    utter.onerror = stopSpeaking;
+    synth.speak(utter);
+    speaking = true;
+    btn.setAttribute('aria-pressed', 'true');
+    icon.textContent = '⏸';
+    label.textContent = 'Arrêter la lecture';
+  }
+
+  btn.addEventListener('click', function(){
+    if (speaking) { stopSpeaking(); } else { startSpeaking(); }
+  });
+
+  window.addEventListener('beforeunload', function(){ if (synth) synth.cancel(); });
+})();
+</script>
