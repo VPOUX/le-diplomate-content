@@ -1,0 +1,319 @@
+<!doctype html>
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Le Diplomate — 26 décembre 2026</title>
+<meta name="claude:search" content="Édition du 26 décembre 2026 du Diplomate, une revue de presse quotidienne de géopolitique et de géoéconomie pour des études diplomatiques, écrite en français. Présentée comme une page de journal papier avec cinq rubriques (Une, Géopolitique, Géoéconomie, France, Regard du Diplomate) et un bouton pour écouter l'article en cours à voix haute.">
+<style>
+/* Layout: colonnes façon broadsheet, papier texturé, lecture longue sur mobile en une seule colonne */
+:root{
+  --paper:#f2ead9;
+  --paper-2:#e9dfc9;
+  --ink:#201a12;
+  --ink-soft:#4a4336;
+  --rule:#b8ab8c;
+  --accent:#7a2318;
+  --accent-soft:#c0e0cc;
+  --tag-bg:#201a12;
+  --tag-fg:#f2ead9;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#181410;
+    --paper-2:#211b15;
+    --ink:#ece3d2;
+    --ink-soft:#b8ac95;
+    --rule:#5a5040;
+    --accent:#e2a08f;
+    --accent-soft:#2b3a30;
+    --tag-bg:#ece3d2;
+    --tag-fg:#181410;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#181410;
+  --paper-2:#211b15;
+  --ink:#ece3d2;
+  --ink-soft:#b8ac95;
+  --rule:#5a5040;
+  --accent:#e2a08f;
+  --accent-soft:#2b3a30;
+  --tag-bg:#ece3d2;
+  --tag-fg:#181410;
+  color-scheme: dark;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:
+    radial-gradient(ellipse at top left, rgba(0,0,0,0.04), transparent 60%),
+    repeating-linear-gradient(0deg, rgba(0,0,0,0.015) 0px, rgba(0,0,0,0.015) 1px, transparent 1px, transparent 3px),
+    var(--paper);
+  color:var(--ink);
+  font-family:'Source Serif 4', Georgia, 'Times New Roman', serif;
+  padding-left:max(16px, env(safe-area-inset-left,0px));
+  padding-right:max(16px, env(safe-area-inset-right,0px));
+}
+h1,h2,h3{font-family:'Fraunces','Source Serif 4',Georgia,serif; text-wrap:balance; margin:0}
+.masthead-band{
+  position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); z-index:10; background:var(--paper);
+}
+
+.wrap{max-width:860px; margin:0 auto; padding-bottom:56px}
+
+/* Masthead */
+.masthead{
+  margin-top:calc(-1 * env(safe-area-inset-top,0px));
+  padding-top:calc(env(safe-area-inset-top,0px) + 22px);
+  text-align:center;
+  border-bottom:3px double var(--ink);
+  padding-bottom:14px;
+  margin-bottom:18px;
+}
+.masthead .kicker{
+  font-family:'Space Grotesk',sans-serif; letter-spacing:.18em; text-transform:uppercase;
+  font-size:.72rem; color:var(--ink-soft);
+}
+.masthead h1{
+  font-size:clamp(2.2rem,8vw,3.4rem); font-weight:600; letter-spacing:-0.01em; margin:.15em 0;
+}
+.masthead .meta{
+  display:flex; justify-content:center; gap:1.2em; flex-wrap:wrap;
+  font-family:'Space Grotesk',sans-serif; font-size:.78rem; color:var(--ink-soft); letter-spacing:.03em;
+}
+
+/* Listen button */
+.listen-bar{
+  display:flex; align-items:center; justify-content:center; gap:10px; margin:16px 0 22px;
+}
+.listen-btn{
+  font-family:'Space Grotesk',sans-serif; font-size:.85rem; letter-spacing:.03em;
+  background:var(--tag-bg); color:var(--tag-fg); border:none; border-radius:999px;
+  padding:.65em 1.3em; cursor:pointer; display:inline-flex; align-items:center; gap:.5em;
+  transition:transform .15s ease, opacity .15s ease;
+}
+.listen-btn:active{transform:scale(.97)}
+.listen-btn[aria-pressed="true"]{background:var(--accent); color:var(--paper)}
+.listen-hint{font-family:'Space Grotesk',sans-serif; font-size:.72rem; color:var(--ink-soft)}
+
+/* Section */
+.section{margin-bottom:40px}
+.section + .section{border-top:1px solid var(--rule); padding-top:30px}
+.rubrique-tag{
+  display:inline-block; font-family:'Space Grotesk',sans-serif; font-size:.72rem; letter-spacing:.14em;
+  text-transform:uppercase; background:var(--tag-bg); color:var(--tag-fg); padding:.3em .7em; border-radius:3px;
+  margin-bottom:.8em;
+}
+.section h2{font-size:clamp(1.5rem,5vw,2.1rem); font-weight:600; line-height:1.15}
+.chapeau{font-size:1.08rem; color:var(--ink-soft); font-style:italic; margin:.7em 0 1.1em; max-width:65ch}
+.duree{font-family:'Space Grotesk',sans-serif; font-size:.74rem; color:var(--ink-soft); letter-spacing:.04em; margin-bottom:1.1em}
+.corps p{font-size:1.04rem; line-height:1.65; max-width:68ch; margin:0 0 1.1em}
+.corps p:first-of-type:first-letter{
+  float:left; font-family:'Fraunces',serif; font-size:3.4em; line-height:.82; padding:.05em .08em 0 0; color:var(--accent);
+}
+.essentiel{
+  background:var(--paper-2); border-left:3px solid var(--accent); border-radius:2px;
+  padding:1em 1.2em; margin:1.3em 0 0; max-width:68ch;
+}
+.essentiel .label{
+  font-family:'Space Grotesk',sans-serif; font-size:.7rem; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-soft); display:block; margin-bottom:.5em;
+}
+.essentiel ul{margin:0; padding-left:1.2em}
+.essentiel li{font-size:.95rem; line-height:1.5; margin-bottom:.4em; font-family:'Space Grotesk',sans-serif}
+.signature{
+  margin-top:1.1em; font-family:'Space Grotesk',sans-serif; font-size:.78rem; letter-spacing:.03em; color:var(--ink-soft); font-style:normal;
+}
+.signature::before{content:"— "}
+
+.editorial h2{color:var(--accent)}
+.editorial{position:relative}
+.editorial::before{
+  content:"";position:absolute; left:-18px; top:0; bottom:0; width:3px; background:var(--accent); opacity:.5;
+}
+
+footer{
+  text-align:center; font-family:'Space Grotesk',sans-serif; font-size:.72rem; color:var(--ink-soft);
+  padding-top:24px; border-top:1px solid var(--rule); margin-top:10px;
+}
+
+@media (max-width:480px){
+  .corps p:first-of-type:first-letter{font-size:2.8em}
+}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+
+<div class="masthead-band"></div>
+<div class="wrap">
+
+  <div class="masthead">
+    <div class="kicker">Revue de géopolitique &amp; de diplomatie</div>
+    <h1>Le Diplomate</h1>
+    <div class="meta">
+      <span id="meta-date">Samedi 26 décembre 2026</span>
+      <span>·</span>
+      <span>N° 80</span>
+      <span>·</span>
+      <span id="meta-heure">Édition de 07:50</span>
+    </div>
+  </div>
+
+  <div class="listen-bar">
+    <button class="listen-btn" id="listenBtn" aria-pressed="false">
+      <span id="listenIcon">🔊</span><span id="listenLabel">Écouter cette rubrique</span>
+    </button>
+  </div>
+  <div style="text-align:center;margin-top:-10px;margin-bottom:10px" class="listen-hint">La lecture suit la rubrique affichée à l'écran.</div>
+
+  <main id="sections"></main>
+
+  <footer>
+    Le Diplomate — édition générée automatiquement à partir de sources publiques (Reuters, Financial Times, AFP, presse française) à des fins d'étude. Les positions officielles françaises citées sont sourcées ; leur absence est signalée explicitement.
+  </footer>
+</div>
+
+<script id="edition-data" type="application/json">
+{"date": "2026-12-26", "numero": 80, "heureGeneration": "07:50", "sections": [{"ordre": 1, "rubrique": "UNE", "titre": "Ukraine : des missiles russes frappent Kyiv dès la fin de la trêve de Noël, la Finlande reste sous tension", "chapeau": "La trêve de 48 heures conclue pour Noël entre la Russie et l'Ukraine a expiré vendredi à 23h01, heure de Kyiv ; des missiles balistiques russes ont frappé la capitale ukrainienne environ une heure plus tard. Cet épisode intervient trois jours après que la Finlande a abattu un engin volant venu de Russie au-dessus de son territoire, un épisode qui continue d'alimenter l'inquiétude sur le flanc oriental de l'OTAN.", "dureeLectureMin": 7, "corpsArticle": ["La trêve de Noël conclue entre Moscou et Kyiv, entrée en vigueur le 24 décembre à 23h01 heure locale, a expiré au même horaire le lendemain soir. Selon des témoins cités par l'Agence France-Presse, deux explosions ont été entendues à Kyiv de part et d'autre de minuit, marquant la reprise des hostilités à peine plus d'une heure après la fin officielle du cessez-le-feu. Le maire de la capitale, Vitali Klitschko, a fait état de dégâts sur une infrastructure, avant qu'une nouvelle alerte aux missiles ne soit déclenchée et que des dommages soient signalés sur un immeuble résidentiel.", "Durant les 48 heures de la trêve, chaque partie a accusé l'autre de manquements : l'armée américaine avait indiqué vendredi que Moscou et Kyiv avaient suspendu leurs frappes de longue portée les plus massives, tout en relevant que les combats s'étaient poursuivis sur la ligne de front, l'état-major ukrainien recensant 101 attaques russes le jour de Noël. Kyiv avait demandé une prolongation de la trêve ; le porte-parole du Kremlin, Dmitri Peskov, a indiqué le 25 décembre que Vladimir Poutine n'avait reçu aucune proposition concrète en ce sens. Deux nouvelles trêves de 48 heures sont prévues les 30 décembre et 5 janvier, selon le même format.", "Cette reprise des frappes intervient trois jours après un épisode distinct mais révélateur du climat sécuritaire en Europe du Nord : mercredi 23 décembre, des chasseurs F/A-18 Hornet finlandais ont abattu, dans le centre du pays, un engin volant entré dans l'espace aérien finlandais en provenance de Russie. Le chef de l'armée de l'air finlandaise a confirmé la provenance russe de l'engin sans pouvoir préciser, à ce stade, s'il s'agissait d'un drone ou d'un missile. Les garde-frontières finlandais ont ouvert une enquête préliminaire pour violation présumée du territoire et sont en contact avec leurs homologues russes ; Moscou n'avait pas réagi publiquement au moment des premiers comptes rendus. Le Premier ministre finlandais Petteri Orpo a jugé que la situation sécuritaire du pays restait stable malgré l'incident. Helsinki a par ailleurs annoncé l'intégration de sa défense antiaérienne au système commun de l'OTAN, avec une surveillance renforcée à partir du début de 2027.", "Position de la France : le Quai d'Orsay a condamné, dans un communiqué daté du 23 décembre, les frappes russes des 22 et 23 décembre sur Kyiv, son agglomération et Zaporijjia, qui avaient fait au moins dix morts civils, dont plusieurs enfants, à la veille de l'annonce du cessez-le-feu ; le ministère y jugeait que ces frappes démontraient « l'absence totale de volonté [russe] de négocier de bonne foi ». Aucune réaction officielle française n'a en revanche pu être identifiée à ce stade concernant spécifiquement les frappes survenues après l'expiration de la trêve dans la nuit du 25 au 26 décembre, ni concernant l'incident finlandais du 23 décembre."], "essentiel": ["La trêve de Noël russo-ukrainienne a expiré vendredi à 23h01 heure de Kyiv ; des missiles balistiques russes ont frappé la capitale environ une heure plus tard", "Chaque camp accuse l'autre d'avoir violé la trêve ; Moscou a rejeté une demande ukrainienne de prolongation ; deux nouvelles trêves de 48 heures sont prévues les 30 décembre et 5 janvier", "Trois jours plus tôt, la Finlande a abattu un engin volant venu de Russie au-dessus de son territoire ; la nature exacte de l'engin (drone ou missile) reste incertaine", "Le Quai d'Orsay avait condamné le 23 décembre les frappes russes de la veille ; aucune réaction officielle française n'a été identifiée sur les développements des 25-26 décembre ni sur l'incident finlandais"], "signature": "Par la rédaction du Diplomate"}, {"ordre": 2, "rubrique": "GEOPOLITIQUE", "titre": "Cuba, puces d'intelligence artificielle : Washington maintient la pression sur deux fronts distincts", "chapeau": "Deux dossiers sans rapport direct illustrent la manière dont l'administration Trump combine simultanément la pression militaire et le levier technologique : l'impasse institutionnelle persistante autour d'une éventuelle action américaine contre Cuba, et l'annonce d'une prochaine signature présidentielle durcissant les contrôles à l'exportation de puces d'intelligence artificielle vers la Chine.", "dureeLectureMin": 6, "corpsArticle": ["Le dossier cubain reste bloqué dans une impasse institutionnelle. En avril 2026, le Sénat américain, à majorité républicaine, avait rejeté par 51 voix contre 47 une résolution invoquant le War Powers Act pour empêcher Donald Trump de lancer une action militaire contre Cuba sans l'aval du Congrès ; seul le démocrate John Fetterman avait voté avec la majorité pour écarter la résolution, tandis que les républicains Susan Collins et Rand Paul avaient voté avec les démocrates. Donald Trump a depuis répété que « Cuba est la prochaine étape » et évoqué l'« honneur » qu'il aurait à agir sur l'île. Les tentatives démocrates de contraindre l'exécutif à solliciter un vote du Congrès ont, à ce jour, toutes échoué, tant au Sénat qu'à la Chambre des représentants, faute de majorité.", "Position de la France sur Cuba : aucune réaction officielle française n'a pu être identifiée à ce stade. La France maintient néanmoins une présence navale renforcée dans la Caraïbe, officiellement dans le cadre de la lutte contre les trafics illicites et de la protection de ses territoires ultramarins, la Guadeloupe et la Martinique étant directement exposées à tout débordement régional en cas de crise prolongée à Cuba.", "Sur un tout autre front, Donald Trump a indiqué à NBC News qu'il signerait l'Export Controls Modernization Act, un texte adopté à l'unanimité par le Congrès — 331 voix contre 0 à la Chambre des représentants, après un vote unanime au Sénat — qui durcit les règles d'exportation des puces d'intelligence artificielle les plus avancées, dont celles de Nvidia, vers la Chine et les pays jugés à risque. Le président a reconnu que ce texte « peut causer beaucoup de problèmes » mais a écarté l'idée d'y opposer son veto. Le ministère chinois du Commerce a averti que ces restrictions provoqueraient des « chocs massifs » sur les chaînes d'approvisionnement mondiales et promis des « contre-mesures résolues », dans un contexte de trêve commerciale sino-américaine déjà fragile ; les valeurs boursières de plusieurs fabricants de semi-conducteurs ont reculé à l'annonce.", "Position de la France sur les puces IA : aucune réaction officielle française n'a pu être identifiée à ce stade. On notera que la France soumet elle-même, depuis mars 2024, à autorisation préalable l'exportation hors Union européenne de technologies quantiques et de composants électroniques avancés, dont les semi-conducteurs — une mesure qui s'inscrit dans une tendance plus large, documentée notamment par l'Institut Montaigne, où le contrôle à l'exportation devient un instrument central de la rivalité de puissance, une évolution que l'Europe, selon cette analyse, subirait davantage qu'elle ne la façonnerait."], "essentiel": ["Le Sénat américain avait rejeté en avril (51-47) une résolution de guerre limitant une action militaire contre Cuba ; Donald Trump répète que « Cuba est la prochaine étape »", "Trump annonce la signature prochaine d'une loi durcissant l'exportation de puces IA vers la Chine, votée à l'unanimité par le Congrès (331-0 à la Chambre)", "Pékin menace de « contre-mesures résolues » et évoque des « chocs massifs » sur les chaînes d'approvisionnement mondiales", "Aucune réaction officielle française identifiée sur ces deux dossiers à ce stade"], "signature": "Par la rédaction du Diplomate"}, {"ordre": 3, "rubrique": "GEOECONOMIE", "titre": "Facture énergétique, minerais congolais, réarmement européen : les lignes de fracture économiques de fin d'année", "chapeau": "Trois indicateurs résument l'état de la géoéconomie mondiale en cette fin d'année 2026 : le coût persistant de la guerre pour les pays importateurs d'énergie, la difficulté de Washington à concurrencer Pékin dans les minerais stratégiques d'Afrique centrale, et l'accélération du réarmement européen, dont bénéficie notamment le constructeur suédois Saab.", "dureeLectureMin": 6, "corpsArticle": ["Selon un rapport du Centre de recherche sur l'énergie et l'air pur (CREA), les pays importateurs de combustibles fossiles ont payé plus de 330 milliards de dollars de surcoût au cours des six mois qui ont suivi le déclenchement de la crise du détroit d'Ormuz, fin février 2026 — soit environ 55 milliards de dollars supplémentaires par mois, un choc de prix que le CREA qualifie du plus important et durable depuis la guerre du Golfe de 1990. L'Union européenne a supporté la charge la plus lourde, avec 78 milliards de dollars de surcoût, devant la Chine (35 milliards) et l'Inde (22 milliards). Le CREA précise que son estimation est prudente, car elle exclut notamment le fret et les primes de risque de guerre ; les frappes ukrainiennes répétées contre les infrastructures pétrolières russes continuent, en parallèle, d'alimenter la volatilité des prix.", "En Afrique centrale, la Chine conserve une position dominante dans l'exploitation minière en République démocratique du Congo, malgré les efforts de Washington pour obtenir sa part des ressources stratégiques du pays. Un an après la conclusion d'un accord sur les minerais négocié sous l'impulsion de Donald Trump, les États-Unis n'ont réalisé, selon la presse économique, que des progrès limités pour sécuriser un accès durable aux gisements congolais.", "Le réarmement européen continue, par ailleurs, de profiter aux industriels du continent. Le groupe suédois Saab a signé avec l'agence suédoise du matériel de défense (FMV) un contrat portant sur 16 avions de combat Gripen E destinés à l'Ukraine, pour une valeur avoisinant 2,5 milliards d'euros, financée notamment par un prêt européen de soutien à l'Ukraine. Saab prévoit de près doubler sa production annuelle de Gripen, pour la porter à 25-30 appareils par an, dans un contexte où plusieurs pays membres de l'OTAN cherchent à diversifier leurs sources d'approvisionnement en avions de combat face à l'allongement des délais de livraison des appareils américains.", "Position de la France : aucune réaction officielle française n'a pu être identifiée spécifiquement sur ces trois dossiers à ce stade ; la France demeure toutefois elle-même engagée, via Dassault Aviation et le programme Rafale, dans la même dynamique de réarmement européen et de compétition à l'exportation que Saab avec le Gripen."], "essentiel": ["Le CREA chiffre à plus de 330 milliards de dollars le surcoût payé par les importateurs d'énergie en six mois depuis la crise d'Ormuz, l'UE en tête avec 78 milliards", "Washington peine à concurrencer la Chine dans les minerais de RDC, un an après son accord avec Kinshasa", "Saab signe un contrat de 16 Gripen E pour l'Ukraine (environ 2,5 milliards d'euros) et prévoit de doubler sa production annuelle", "Aucune réaction officielle française identifiée sur ces dossiers à ce stade"], "signature": "Par la rédaction du Diplomate"}, {"ordre": 4, "rubrique": "FRANCE", "titre": "Budgets 2027 adoptés par 49.3 : Sébastien Lecornu clôt l'année avant l'échéance présidentielle", "chapeau": "Le Parlement a définitivement adopté, le 18 décembre, les budgets de l'État et de la Sécurité sociale pour 2027, après que le Premier ministre Sébastien Lecornu a engagé la responsabilité du gouvernement sur les deux textes et surmonté quatorze motions de censure déposées depuis le 11 décembre.", "dureeLectureMin": 5, "corpsArticle": ["C'est la première fois depuis la dissolution de juin 2024 que les deux textes budgétaires sont adoptés avant la fin de l'année civile. Le gouvernement a eu recours à l'article 49.3 de la Constitution, qui permet l'adoption d'un texte sans vote sauf censure du gouvernement ; les motions de censure déposées par les oppositions de gauche ont toutes été rejetées, les 11, 14, 16 et 18 décembre.", "Le projet de loi de finances vise un déficit public ramené à 5 % du produit intérieur brut en 2027, contre 5,4 % attendus pour 2026. Le déficit de la Sécurité sociale est quant à lui prévu à 13,7 milliards d'euros pour 2027, contre environ 23 milliards pour l'exercice 2026, selon les prévisions actualisées du projet de loi de financement de la Sécurité sociale.", "Cette séquence budgétaire s'inscrit dans un contexte où Sébastien Lecornu, reconduit à Matignon depuis octobre 2025, doit composer avec un calendrier resserré à l'approche de l'élection présidentielle. Par ailleurs, le 24 décembre marquait l'échéance fixée par le règlement européen sur l'identité numérique : la France s'appuie sur son application France Identité, déjà déployée, pour répondre à cette obligation commune aux Vingt-Sept."], "essentiel": ["Les budgets 2027 de l'État et de la Sécurité sociale ont été définitivement adoptés le 18 décembre via l'article 49.3, après le rejet de quatorze motions de censure", "Le déficit public visé est de 5 % du PIB en 2027, contre 5,4 % en 2026 ; celui de la Sécurité sociale doit reculer à 13,7 milliards d'euros", "C'est la première fois depuis la dissolution de 2024 que les deux budgets sont adoptés avant la fin de l'année civile", "Le 24 décembre marquait aussi l'entrée en vigueur du portefeuille européen d'identité numérique, auquel la France répond via l'application France Identité"], "signature": "Par la rédaction du Diplomate"}, {"ordre": 5, "rubrique": "REGARD_DIPLOMATE", "titre": "Les trêves qui expirent à l'heure dite : une leçon de lecture diplomatique", "chapeau": "D'une trêve calendaire qui s'achève à la minute près à des instruments de puissance plus discrets que les armes, l'actualité du jour invite à une même vigilance de lecture.", "dureeLectureMin": 4, "corpsArticle": ["Il y a quelque chose de presque clinique dans la manière dont la trêve de Noël russo-ukrainienne a pris fin : expiration à 23h01 heure de Kyiv, puis missiles une heure plus tard. Ce n'est pas la première fois qu'un cessez-le-feu s'achève ainsi, à l'heure près, comme si la diplomatie et la guerre obéissaient à des horloges synchronisées mais disjointes. Cette précision invite à la prudence dans la lecture de ce type d'accords : une trêve calendaire, annoncée et bornée dans le temps dès sa conclusion, n'est pas une désescalade — c'est une pause tactique, consentie par les deux parties parce qu'elle sert, pour un temps, leurs intérêts respectifs (regroupement des forces, gestion de l'opinion, calendrier religieux ou diplomatique), avant de reprendre son cours dès que ces intérêts s'estompent. Le lecteur de l'actualité diplomatique gagne à distinguer plus systématiquement les trêves de circonstance, bornées dans le temps dès leur annonce, des processus de négociation véritables, dont l'objectif est précisément de ne pas avoir de date de fin fixée à l'avance.", "Cette même journée illustre, par ailleurs, la multiplication d'instruments de puissance qui ne passent plus par la force militaire classique : contrôles à l'exportation de semi-conducteurs, menaces de « contre-mesures », compétition pour l'accès aux minerais stratégiques. Ces outils, moins spectaculaires qu'un missile, redessinent pourtant tout autant les rapports de force entre États. Quant au constat, répété à plusieurs reprises dans cette édition, qu'aucune réaction officielle française n'est identifiable sur plusieurs de ces dossiers le jour même où ils se nouent, il ne doit pas être lu comme un signe de passivité : c'est aussi, bien souvent, le rythme propre d'une diplomatie qui choisit ses mots avant de les rendre publics. Ce n'est là, en tout état de cause, qu'un point de vue éditorial, et non une évaluation de l'action diplomatique française elle-même."], "essentiel": ["Une trêve calendaire, bornée dans le temps dès son annonce, n'équivaut pas à une désescalade : elle reste une pause tactique", "Les instruments non militaires (contrôles à l'export, menaces de contre-mesures, compétition minière) redessinent les rapports de force aussi sûrement que la force armée", "L'absence de réaction officielle française sur un dossier donné ne doit pas être lue comme un signe de passivité, mais souvent comme le rythme propre d'une diplomatie prudente"], "signature": "L'éditorial du Diplomate"}]}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var data = JSON.parse(document.getElementById('edition-data').textContent);
+  var container = document.getElementById('sections');
+  var sections = data.sections.slice().sort(function(a,b){return a.ordre-b.ordre});
+
+  var RUBRIQUE_LABELS = {
+    UNE: "La Une",
+    GEOPOLITIQUE: "Géopolitique",
+    GEOECONOMIE: "Géoéconomie",
+    FRANCE: "France",
+    REGARD_DIPLOMATE: "Le regard du Diplomate"
+  };
+
+  sections.forEach(function(s, idx){
+    var el = document.createElement('article');
+    el.className = 'section' + (s.rubrique === 'REGARD_DIPLOMATE' ? ' editorial' : '');
+    el.id = 'section-' + idx;
+
+    var tag = document.createElement('span');
+    tag.className = 'rubrique-tag';
+    tag.textContent = RUBRIQUE_LABELS[s.rubrique] || s.rubrique;
+    el.appendChild(tag);
+
+    var h2 = document.createElement('h2');
+    h2.textContent = s.titre;
+    el.appendChild(h2);
+
+    if (s.chapeau) {
+      var chap = document.createElement('p');
+      chap.className = 'chapeau';
+      chap.textContent = s.chapeau;
+      el.appendChild(chap);
+    }
+
+    var duree = document.createElement('div');
+    duree.className = 'duree';
+    duree.textContent = (s.dureeLectureMin || 1) + ' min de lecture';
+    el.appendChild(duree);
+
+    var corps = document.createElement('div');
+    corps.className = 'corps';
+    (s.corpsArticle || []).forEach(function(p){
+      var pEl = document.createElement('p');
+      pEl.textContent = p;
+      corps.appendChild(pEl);
+    });
+    el.appendChild(corps);
+
+    if (s.essentiel && s.essentiel.length) {
+      var box = document.createElement('div');
+      box.className = 'essentiel';
+      var label = document.createElement('span');
+      label.className = 'label';
+      label.textContent = "L'essentiel";
+      box.appendChild(label);
+      var ul = document.createElement('ul');
+      s.essentiel.forEach(function(pt){
+        var li = document.createElement('li');
+        li.textContent = pt;
+        ul.appendChild(li);
+      });
+      box.appendChild(ul);
+      el.appendChild(box);
+    }
+
+    if (s.signature) {
+      var sig = document.createElement('div');
+      sig.className = 'signature';
+      sig.textContent = s.signature;
+      el.appendChild(sig);
+    }
+
+    container.appendChild(el);
+  });
+
+  // --- Lecture à voix haute (window.speechSynthesis), jamais de démarrage automatique ---
+  var btn = document.getElementById('listenBtn');
+  var icon = document.getElementById('listenIcon');
+  var label = document.getElementById('listenLabel');
+  var synth = window.speechSynthesis;
+  var speaking = false;
+
+  function currentSectionIndex(){
+    var els = Array.prototype.slice.call(document.querySelectorAll('.section'));
+    var best = 0, bestDist = Infinity;
+    els.forEach(function(e, i){
+      var r = e.getBoundingClientRect();
+      var dist = Math.abs(r.top - 120);
+      if (r.top < window.innerHeight * 0.6 && dist < bestDist) { bestDist = dist; best = i; }
+    });
+    return best;
+  }
+
+  function textForSection(idx){
+    var s = sections[idx];
+    if (!s) return '';
+    var parts = [s.titre];
+    if (s.chapeau) parts.push(s.chapeau);
+    (s.corpsArticle || []).forEach(function(p){ parts.push(p); });
+    return parts.join('. ');
+  }
+
+  function stopSpeaking(){
+    if (synth) synth.cancel();
+    speaking = false;
+    btn.setAttribute('aria-pressed', 'false');
+    icon.textContent = '🔊';
+    label.textContent = 'Écouter cette rubrique';
+  }
+
+  function startSpeaking(){
+    if (!synth) {
+      label.textContent = 'Lecture vocale indisponible';
+      return;
+    }
+    synth.cancel();
+    var idx = currentSectionIndex();
+    var text = textForSection(idx);
+    if (!text) return;
+    var utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'fr-FR';
+    utter.rate = 1.0;
+    utter.onend = stopSpeaking;
+    utter.onerror = stopSpeaking;
+    synth.speak(utter);
+    speaking = true;
+    btn.setAttribute('aria-pressed', 'true');
+    icon.textContent = '⏸';
+    label.textContent = 'Arrêter la lecture';
+  }
+
+  btn.addEventListener('click', function(){
+    if (speaking) { stopSpeaking(); } else { startSpeaking(); }
+  });
+
+  window.addEventListener('beforeunload', function(){ if (synth) synth.cancel(); });
+})();
+</script>
