@@ -1,0 +1,319 @@
+<!doctype html>
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Le Diplomate — 27 décembre 2026</title>
+<meta name="claude:search" content="Édition du 27 décembre 2026 du Diplomate, une revue de presse quotidienne de géopolitique et de géoéconomie pour des études diplomatiques, écrite en français. Présentée comme une page de journal papier avec cinq rubriques (Une, Géopolitique, Géoéconomie, France, Regard du Diplomate) et un bouton pour écouter l'article en cours à voix haute.">
+<style>
+/* Layout: colonnes façon broadsheet, papier texturé, lecture longue sur mobile en une seule colonne */
+:root{
+  --paper:#f2ead9;
+  --paper-2:#e9dfc9;
+  --ink:#201a12;
+  --ink-soft:#4a4336;
+  --rule:#b8ab8c;
+  --accent:#7a2318;
+  --accent-soft:#c0e0cc;
+  --tag-bg:#201a12;
+  --tag-fg:#f2ead9;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#181410;
+    --paper-2:#211b15;
+    --ink:#ece3d2;
+    --ink-soft:#b8ac95;
+    --rule:#5a5040;
+    --accent:#e2a08f;
+    --accent-soft:#2b3a30;
+    --tag-bg:#ece3d2;
+    --tag-fg:#181410;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#181410;
+  --paper-2:#211b15;
+  --ink:#ece3d2;
+  --ink-soft:#b8ac95;
+  --rule:#5a5040;
+  --accent:#e2a08f;
+  --accent-soft:#2b3a30;
+  --tag-bg:#ece3d2;
+  --tag-fg:#181410;
+  color-scheme: dark;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:
+    radial-gradient(ellipse at top left, rgba(0,0,0,0.04), transparent 60%),
+    repeating-linear-gradient(0deg, rgba(0,0,0,0.015) 0px, rgba(0,0,0,0.015) 1px, transparent 1px, transparent 3px),
+    var(--paper);
+  color:var(--ink);
+  font-family:'Source Serif 4', Georgia, 'Times New Roman', serif;
+  padding-left:max(16px, env(safe-area-inset-left,0px));
+  padding-right:max(16px, env(safe-area-inset-right,0px));
+}
+h1,h2,h3{font-family:'Fraunces','Source Serif 4',Georgia,serif; text-wrap:balance; margin:0}
+.masthead-band{
+  position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); z-index:10; background:var(--paper);
+}
+
+.wrap{max-width:860px; margin:0 auto; padding-bottom:56px}
+
+/* Masthead */
+.masthead{
+  margin-top:calc(-1 * env(safe-area-inset-top,0px));
+  padding-top:calc(env(safe-area-inset-top,0px) + 22px);
+  text-align:center;
+  border-bottom:3px double var(--ink);
+  padding-bottom:14px;
+  margin-bottom:18px;
+}
+.masthead .kicker{
+  font-family:'Space Grotesk',sans-serif; letter-spacing:.18em; text-transform:uppercase;
+  font-size:.72rem; color:var(--ink-soft);
+}
+.masthead h1{
+  font-size:clamp(2.2rem,8vw,3.4rem); font-weight:600; letter-spacing:-0.01em; margin:.15em 0;
+}
+.masthead .meta{
+  display:flex; justify-content:center; gap:1.2em; flex-wrap:wrap;
+  font-family:'Space Grotesk',sans-serif; font-size:.78rem; color:var(--ink-soft); letter-spacing:.03em;
+}
+
+/* Listen button */
+.listen-bar{
+  display:flex; align-items:center; justify-content:center; gap:10px; margin:16px 0 22px;
+}
+.listen-btn{
+  font-family:'Space Grotesk',sans-serif; font-size:.85rem; letter-spacing:.03em;
+  background:var(--tag-bg); color:var(--tag-fg); border:none; border-radius:999px;
+  padding:.65em 1.3em; cursor:pointer; display:inline-flex; align-items:center; gap:.5em;
+  transition:transform .15s ease, opacity .15s ease;
+}
+.listen-btn:active{transform:scale(.97)}
+.listen-btn[aria-pressed="true"]{background:var(--accent); color:var(--paper)}
+.listen-hint{font-family:'Space Grotesk',sans-serif; font-size:.72rem; color:var(--ink-soft)}
+
+/* Section */
+.section{margin-bottom:40px}
+.section + .section{border-top:1px solid var(--rule); padding-top:30px}
+.rubrique-tag{
+  display:inline-block; font-family:'Space Grotesk',sans-serif; font-size:.72rem; letter-spacing:.14em;
+  text-transform:uppercase; background:var(--tag-bg); color:var(--tag-fg); padding:.3em .7em; border-radius:3px;
+  margin-bottom:.8em;
+}
+.section h2{font-size:clamp(1.5rem,5vw,2.1rem); font-weight:600; line-height:1.15}
+.chapeau{font-size:1.08rem; color:var(--ink-soft); font-style:italic; margin:.7em 0 1.1em; max-width:65ch}
+.duree{font-family:'Space Grotesk',sans-serif; font-size:.74rem; color:var(--ink-soft); letter-spacing:.04em; margin-bottom:1.1em}
+.corps p{font-size:1.04rem; line-height:1.65; max-width:68ch; margin:0 0 1.1em}
+.corps p:first-of-type:first-letter{
+  float:left; font-family:'Fraunces',serif; font-size:3.4em; line-height:.82; padding:.05em .08em 0 0; color:var(--accent);
+}
+.essentiel{
+  background:var(--paper-2); border-left:3px solid var(--accent); border-radius:2px;
+  padding:1em 1.2em; margin:1.3em 0 0; max-width:68ch;
+}
+.essentiel .label{
+  font-family:'Space Grotesk',sans-serif; font-size:.7rem; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-soft); display:block; margin-bottom:.5em;
+}
+.essentiel ul{margin:0; padding-left:1.2em}
+.essentiel li{font-size:.95rem; line-height:1.5; margin-bottom:.4em; font-family:'Space Grotesk',sans-serif}
+.signature{
+  margin-top:1.1em; font-family:'Space Grotesk',sans-serif; font-size:.78rem; letter-spacing:.03em; color:var(--ink-soft); font-style:normal;
+}
+.signature::before{content:"— "}
+
+.editorial h2{color:var(--accent)}
+.editorial{position:relative}
+.editorial::before{
+  content:"";position:absolute; left:-18px; top:0; bottom:0; width:3px; background:var(--accent); opacity:.5;
+}
+
+footer{
+  text-align:center; font-family:'Space Grotesk',sans-serif; font-size:.72rem; color:var(--ink-soft);
+  padding-top:24px; border-top:1px solid var(--rule); margin-top:10px;
+}
+
+@media (max-width:480px){
+  .corps p:first-of-type:first-letter{font-size:2.8em}
+}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+
+<div class="masthead-band"></div>
+<div class="wrap">
+
+  <div class="masthead">
+    <div class="kicker">Revue de géopolitique &amp; de diplomatie</div>
+    <h1>Le Diplomate</h1>
+    <div class="meta">
+      <span id="meta-date">Dimanche 27 décembre 2026</span>
+      <span>·</span>
+      <span>N° 81</span>
+      <span>·</span>
+      <span id="meta-heure">Édition de 07:40</span>
+    </div>
+  </div>
+
+  <div class="listen-bar">
+    <button class="listen-btn" id="listenBtn" aria-pressed="false">
+      <span id="listenIcon">🔊</span><span id="listenLabel">Écouter cette rubrique</span>
+    </button>
+  </div>
+  <div style="text-align:center;margin-top:-10px;margin-bottom:10px" class="listen-hint">La lecture suit la rubrique affichée à l'écran.</div>
+
+  <main id="sections"></main>
+
+  <footer>
+    Le Diplomate — édition générée automatiquement à partir de sources publiques (Reuters, Financial Times, AFP, presse française) à des fins d'étude. Les positions officielles françaises citées sont sourcées ; leur absence est signalée explicitement.
+  </footer>
+</div>
+
+<script id="edition-data" type="application/json">
+{"date": "2026-12-27", "numero": 81, "heureGeneration": "07:40", "sections": [{"ordre": 1, "rubrique": "UNE", "titre": "Ukraine : la trêve de Noël déjà fragilisée par de nouvelles frappes russes", "chapeau": "Trois cessez-le-feu de courte durée doivent rythmer les fêtes entre la Russie et l'Ukraine, sous l'égide de Washington. Mais la trêve de Noël, entrée en vigueur le 24 décembre après une nuit de frappes meurtrières sur Kyiv et Zaporijjia, montre déjà des signes de fragilité, alors que de nouvelles frappes ont visé le pays ces derniers jours.", "dureeLectureMin": 5, "corpsArticle": ["Dans la nuit du 22 au 23 décembre, quelques heures seulement avant l'entrée en vigueur de la première d'une série de trêves de courte durée négociées sous l'égide des États-Unis, la Russie a lancé une salve de missiles balistiques, de missiles de croisière et de drones sur plusieurs villes ukrainiennes. Les frappes ont visé en priorité Kyiv, sa région et Zaporijjia, faisant au moins dix morts parmi les civils, dont plusieurs enfants, selon les autorités ukrainiennes.", "Le calendrier prévoit trois fenêtres de cessez-le-feu pendant les fêtes : du 24 au 26 décembre pour Noël, du 31 décembre au 2 janvier pour le Nouvel An, puis du 6 au 8 janvier. Moscou a affirmé respecter la trêve dès son entrée en vigueur, sans confirmation immédiate de Kyiv, tandis que le porte-parole du Kremlin, Dmitri Peskov, a conditionné son respect à une réciprocité ukrainienne. Donald Trump a pour sa part salué l'entrée en vigueur du cessez-le-feu, en indiquant attendre des deux parties qu'elles honorent leurs engagements.", "Mais à peine la trêve de Noël achevée, de nouvelles frappes russes ont de nouveau touché le territoire ukrainien, laissant une partie de Kyiv privée d'électricité et d'eau et faisant au moins un mort et une dizaine de blessés, selon les informations rapportées par la presse britannique dans son édition de ce dimanche. Ces frappes renouvelées, alors que s'ouvre la fenêtre séparant les trêves de Noël et du Nouvel An, relancent les interrogations sur la capacité de Washington à transformer ces pauses ponctuelles en cessez-le-feu durable.", "Le président Zelensky a par ailleurs indiqué avoir fait savoir à l'administration américaine que l'Ukraine était disposée à prolonger la trêve au-delà du 8 janvier, un geste qui, selon des analystes cités par la presse occidentale, vise autant à tester la bonne foi russe qu'à consolider le soutien international à Kyiv à l'approche de nouvelles échéances diplomatiques.", "Position de la France : le Quai d'Orsay a réagi dès le 23 décembre aux frappes ayant précédé la trêve de Noël, estimant qu'elles constituaient une nouvelle preuve que la Russie n'avait aucune volonté réelle de négocier. Paris a dénoncé des frappes délibérément dirigées contre les populations civiles et réaffirmé son soutien à l'Ukraine « jusqu'à l'établissement d'une paix juste et durable ». Au moment de la publication de cette édition, aucune déclaration officielle française n'a pu être identifiée en réaction spécifique aux frappes survenues après la fin de la trêve de Noël ; la position exprimée le 23 décembre demeure donc la référence la plus récente de la diplomatie française sur ce dossier."], "essentiel": ["Trois trêves courtes (Noël, Nouvel An, 6-8 janvier) négociées sous l'égide de Washington entre Moscou et Kyiv.", "Des frappes russes meurtrières ont précédé la trêve de Noël (au moins 10 morts) puis repris après son terme.", "Kyiv se dit prête à prolonger le cessez-le-feu au-delà du 8 janvier ; Moscou conditionne son respect à la réciprocité.", "Paris dénonce depuis le 23 décembre l'absence de volonté russe de négocier et réaffirme son soutien à l'Ukraine."], "signature": "Par la rédaction du Diplomate"}, {"ordre": 2, "rubrique": "GEOPOLITIQUE", "titre": "Golfe et Moyen-Orient : la guerre larvée autour du détroit d'Ormuz continue de s'intensifier", "chapeau": "Les attaques contre les navires marchands se multiplient dans et autour du détroit d'Ormuz, avec un pic d'intensité inédit à la mi-décembre. En Irak, les tensions entre les milices pro-iraniennes et le pouvoir de Bagdad s'aggravent, sur fond de risque pour les intérêts occidentaux.", "dureeLectureMin": 6, "corpsArticle": ["Le conflit qui oppose depuis plusieurs mois l'Iran et les États-Unis autour du détroit d'Ormuz continue de s'intensifier. Selon l'Organisation maritime internationale, plus de 150 incidents visant des navires commerciaux avaient été recensés début décembre dans et autour de ce couloir stratégique, par lequel transite une part majeure du pétrole mondial. Les 16 et 17 décembre ont marqué ce que plusieurs médias spécialisés décrivent comme la journée la plus intense d'attaques contre des pétroliers depuis le début du conflit, avec jusqu'à huit navires touchés en l'espace de 24 heures.", "Les conséquences se mesurent déjà sur l'environnement : des observations satellite font état de nappes de pollution pétrolière dont la surface aurait quadruplé sur certaines périodes par rapport à l'année précédente, du fait des navires immobilisés, des infrastructures pétrolières endommagées et des épaves accumulées dans la zone. Le trafic commercial dans le détroit reste inférieur d'environ 80 % à son niveau d'avant-conflit, selon les données hebdomadaires de l'organisme britannique de sécurité maritime UKMTO. Les cours du Brent ont de nouveau progressé fin décembre après une nouvelle vague d'attaques.", "En Irak, la situation sécuritaire reste tendue autour des milices chiites pro-iraniennes, au premier rang desquelles le Kataëb Hezbollah, en conflit ouvert avec le pouvoir à Bagdad qui cherche à placer ces groupes armés sous un commandement unifié. Des informations de presse évoquent une absorption programmée de certaines brigades du Kataëb Hezbollah au sein d'unités rattachées à l'establishment chiite irakien, dans un contexte de défiance persistante à l'égard des intérêts américains présents dans le pays.", "Position de la France : la dernière position publique connue de Paris sur le dossier d'Ormuz, portée notamment par le ministre de l'Europe et des Affaires étrangères, consiste à réclamer la levée du blocus et la libre circulation dans le détroit, tout en maintenant une posture strictement défensive. La France affirme ne pas avoir choisi cette guerre et ne pas y prendre part militairement, sa priorité étant la protection de ses ressortissants et de ses intérêts dans la région. Paris et Londres ont proposé, à la tête d'une coalition maritime non belligérante, une mission multinationale de sécurisation de la navigation, complémentaire d'une initiative américaine similaire, et le porte-avions Charles-de-Gaulle a été positionné en mer d'Arabie dans cette perspective. Sur l'escalade des tensions en Irak avec le Kataëb Hezbollah, aucune réaction officielle française récente n'a pu être identifiée à ce stade."], "essentiel": ["Plus de 150 attaques contre des navires recensées autour du détroit d'Ormuz, avec un pic le 16-17 décembre.", "Pollution pétrolière en forte hausse, trafic commercial toujours inférieur de 80 % à son niveau d'avant-conflit.", "En Irak, tensions croissantes entre le pouvoir de Bagdad et les milices pro-iraniennes, dont le Kataëb Hezbollah.", "Paris maintient une posture défensive sur Ormuz et propose, avec Londres, une mission de sécurisation maritime."], "signature": "Par la rédaction du Diplomate"}, {"ordre": 3, "rubrique": "GEOECONOMIE", "titre": "Minerais critiques, blocs commerciaux et nouvelle BCE : la carte du monde économique se redessine", "chapeau": "Un an après l'accord minier entre Washington et Kinshasa, la Chine garde la haute main sur les ressources de la République démocratique du Congo. À l'échelle mondiale, un négociant agroalimentaire alerte sur la « balkanisation » des échanges alimentaires entre blocs américain et chinois, tandis que la Banque centrale européenne s'apprête à changer de présidence dans un contexte budgétaire tendu.", "dureeLectureMin": 6, "corpsArticle": ["Un an après la signature des accords de Washington entre les États-Unis et la République démocratique du Congo, le bilan reste modeste pour l'administration américaine. Une première cargaison de cuivre congolais a certes rejoint la réserve américaine de minerais critiques, et quelques partenariats ponctuels ont été conclus, notamment dans le tungstène. Mais les entreprises chinoises continueraient de détenir ou d'exploiter jusqu'à 80 % de la production congolaise de minerais critiques, selon des estimations reprises par la presse spécialisée. Des analystes redoutent qu'un rapprochement entre Washington et Pékin, amorcé après la rencontre entre Donald Trump et Xi Jinping en octobre, ne se fasse in fine aux dépens de Kinshasa, qui cherche surtout à attirer des investissements et à transformer davantage ses minerais sur place.", "Au-delà du seul Congo, un dirigeant du négociant agroalimentaire Olam Agri a mis en garde contre une « balkanisation » plus large des chaînes d'approvisionnement alimentaires, les États-Unis et la Chine construisant chacun leur propre bloc commercial reposant sur des partenaires distincts. Ce découplage progressif des marchés agricoles mondiaux s'ajoute à celui déjà observé dans les semi-conducteurs et les technologies critiques, et pourrait peser durablement sur la volatilité des prix alimentaires mondiaux.", "Sur le plan monétaire, la Banque centrale européenne s'apprête à connaître un changement de présidence en février, avec l'arrivée de Pablo Hernández de Cos. Les économistes interrogés par la presse économique anglo-saxonne évoquent un véritable « baptême du feu » pour le nouveau président, qui devra composer avec le risque d'une crise de la dette souveraine dans plusieurs États membres et une inflation qui reste une source d'inquiétude pour les marchés.", "Position de la France : aucune réaction officielle française n'a pu être identifiée à ce stade concernant spécifiquement le bilan de l'accord américano-congolais sur les minerais critiques ou les propos sur la « balkanisation » des échanges alimentaires. Sur le volet monétaire, la France, comme les autres États membres de la zone euro, sera directement concernée par la succession à la tête de la BCE, mais aucune prise de position gouvernementale distincte n'a été identifiée au moment de la rédaction de cette édition."], "essentiel": ["Un an après l'accord Washington-Kinshasa, la Chine garde une position dominante sur les minerais critiques congolais.", "Un dirigeant d'Olam Agri alerte sur une « balkanisation » des échanges alimentaires entre blocs américain et chinois.", "Pablo Hernández de Cos prendra la présidence de la BCE en février, dans un contexte de risque de crise de la dette.", "Aucune réaction officielle française identifiée sur ces trois dossiers à ce stade."], "signature": "Par la rédaction du Diplomate"}, {"ordre": 4, "rubrique": "FRANCE", "titre": "Budget, présidentielle 2027 et affaire des animateurs périscolaires suspendus à Paris", "chapeau": "À l'approche de la nouvelle année, la vie politique française reste dominée par les arbitrages budgétaires et les premiers jalons de la campagne présidentielle de 2027, tandis qu'une affaire de sécurité des enfants dans les activités périscolaires parisiennes continue de susciter l'émoi.", "dureeLectureMin": 4, "corpsArticle": ["Le gouvernement de Sébastien Lecornu reste concentré sur la préparation du budget 2027, sujet qui continue de dominer l'agenda politique à l'approche de la nouvelle année. Début décembre, le Premier ministre avait présenté une série de mesures destinées aux lycéens et aux étudiants, dans un contexte budgétaire contraint qui oblige l'exécutif à des arbitrages délicats entre maîtrise de la dépense publique et maintien des politiques sociales et éducatives.", "Sur le plan politique, la campagne pour l'élection présidentielle de 2027 s'est déjà largement engagée. Plusieurs candidats déclarés ou pressentis multiplient les prises de parole médiatiques, à l'image du candidat communiste Fabien Roussel, invité début décembre à détailler ses propositions. Cette précocité de la séquence électorale, un an avant le scrutin, illustre la recomposition en cours du paysage politique français.", "Par ailleurs, la Ville de Paris fait face à une affaire sensible concernant la sécurité des enfants dans le cadre périscolaire : selon les chiffres communiqués par la mairie, 281 animateurs ont été suspendus depuis le début de l'année 2026, dont 108 en raison de suspicions de faits à caractère sexuel. Cette multiplication des suspensions, révélée par la presse, relance le débat sur les procédures de contrôle et de recrutement du personnel encadrant les activités périscolaires dans la capitale."], "essentiel": ["Le budget 2027 reste au cœur de l'agenda du gouvernement Lecornu, dans un contexte de contrainte budgétaire forte.", "La campagne présidentielle de 2027 s'engage déjà, plus d'un an avant le scrutin.", "Paris : 281 animateurs périscolaires suspendus depuis début 2026, dont 108 pour suspicion de faits sexuels."], "signature": "Par la rédaction du Diplomate"}, {"ordre": 5, "rubrique": "REGARD_DIPLOMATE", "titre": "Des trêves qui ne tiennent pas : la diplomatie sans garanties", "chapeau": "Entre les cessez-le-feu de façade en Ukraine et le blocage prolongé du détroit d'Ormuz, l'actualité du jour illustre une même leçon : un accord annoncé n'est jamais qu'une promesse, que seuls des mécanismes de vérification et des rapports de force concrets permettent de transformer en paix réelle.", "dureeLectureMin": 3, "corpsArticle": ["Les trêves de Noël entre la Russie et l'Ukraine, rompues avant même d'avoir commencé puis de nouveau mises à l'épreuve dès leur terme, rappellent une règle ancienne de la diplomatie : un cessez-le-feu négocié sous la pression du temps, sans mécanisme de vérification indépendant ni sanction crédible en cas de violation, ne vaut souvent que ce que son signataire le plus faible est en mesure d'en exiger. Le fait que Washington ait pu présenter ces pauses successives comme une avancée, alors même que les bombardements se poursuivaient à leurs marges, illustre combien l'annonce d'un accord peut parfois servir davantage la communication diplomatique que la protection effective des populations civiles.", "Le même constat vaut, sous une forme différente, pour le détroit d'Ormuz : plus de 150 attaques recensées, un trafic maritime toujours amputé de 80 %, et des propositions de coalition multinationale qui restent, des mois durant, à l'état de déclaration d'intention faute d'un accord politique permettant leur déploiement effectif. Dans les deux cas, la diplomatie occidentale semble buter sur la même difficulté : formuler des positions de principe fermes — exiger la fin des frappes, réclamer la libération du détroit — sans disposer des leviers de contrainte nécessaires pour les faire respecter. C'est une leçon qu'il convient de garder à l'esprit à chaque nouvelle annonce de trêve ou de coalition : la valeur d'un engagement international se mesure moins à sa formulation qu'aux moyens de vérification et de dissuasion qui l'accompagnent. Ceci reste un point de vue éditorial, non un constat définitif."], "essentiel": ["Les trêves successives en Ukraine montrent les limites des cessez-le-feu sans mécanisme de vérification.", "Le blocage prolongé d'Ormuz illustre le même écart entre déclarations de principe et moyens de contrainte réels.", "Point de vue éditorial : la valeur d'un accord diplomatique se mesure à ses garanties, non à son annonce."], "signature": "L'éditorial du Diplomate"}]}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var data = JSON.parse(document.getElementById('edition-data').textContent);
+  var container = document.getElementById('sections');
+  var sections = data.sections.slice().sort(function(a,b){return a.ordre-b.ordre});
+
+  var RUBRIQUE_LABELS = {
+    UNE: "La Une",
+    GEOPOLITIQUE: "Géopolitique",
+    GEOECONOMIE: "Géoéconomie",
+    FRANCE: "France",
+    REGARD_DIPLOMATE: "Le regard du Diplomate"
+  };
+
+  sections.forEach(function(s, idx){
+    var el = document.createElement('article');
+    el.className = 'section' + (s.rubrique === 'REGARD_DIPLOMATE' ? ' editorial' : '');
+    el.id = 'section-' + idx;
+
+    var tag = document.createElement('span');
+    tag.className = 'rubrique-tag';
+    tag.textContent = RUBRIQUE_LABELS[s.rubrique] || s.rubrique;
+    el.appendChild(tag);
+
+    var h2 = document.createElement('h2');
+    h2.textContent = s.titre;
+    el.appendChild(h2);
+
+    if (s.chapeau) {
+      var chap = document.createElement('p');
+      chap.className = 'chapeau';
+      chap.textContent = s.chapeau;
+      el.appendChild(chap);
+    }
+
+    var duree = document.createElement('div');
+    duree.className = 'duree';
+    duree.textContent = (s.dureeLectureMin || 1) + ' min de lecture';
+    el.appendChild(duree);
+
+    var corps = document.createElement('div');
+    corps.className = 'corps';
+    (s.corpsArticle || []).forEach(function(p){
+      var pEl = document.createElement('p');
+      pEl.textContent = p;
+      corps.appendChild(pEl);
+    });
+    el.appendChild(corps);
+
+    if (s.essentiel && s.essentiel.length) {
+      var box = document.createElement('div');
+      box.className = 'essentiel';
+      var label = document.createElement('span');
+      label.className = 'label';
+      label.textContent = "L'essentiel";
+      box.appendChild(label);
+      var ul = document.createElement('ul');
+      s.essentiel.forEach(function(pt){
+        var li = document.createElement('li');
+        li.textContent = pt;
+        ul.appendChild(li);
+      });
+      box.appendChild(ul);
+      el.appendChild(box);
+    }
+
+    if (s.signature) {
+      var sig = document.createElement('div');
+      sig.className = 'signature';
+      sig.textContent = s.signature;
+      el.appendChild(sig);
+    }
+
+    container.appendChild(el);
+  });
+
+  // --- Lecture à voix haute (window.speechSynthesis), jamais de démarrage automatique ---
+  var btn = document.getElementById('listenBtn');
+  var icon = document.getElementById('listenIcon');
+  var label = document.getElementById('listenLabel');
+  var synth = window.speechSynthesis;
+  var speaking = false;
+
+  function currentSectionIndex(){
+    var els = Array.prototype.slice.call(document.querySelectorAll('.section'));
+    var best = 0, bestDist = Infinity;
+    els.forEach(function(e, i){
+      var r = e.getBoundingClientRect();
+      var dist = Math.abs(r.top - 120);
+      if (r.top < window.innerHeight * 0.6 && dist < bestDist) { bestDist = dist; best = i; }
+    });
+    return best;
+  }
+
+  function textForSection(idx){
+    var s = sections[idx];
+    if (!s) return '';
+    var parts = [s.titre];
+    if (s.chapeau) parts.push(s.chapeau);
+    (s.corpsArticle || []).forEach(function(p){ parts.push(p); });
+    return parts.join('. ');
+  }
+
+  function stopSpeaking(){
+    if (synth) synth.cancel();
+    speaking = false;
+    btn.setAttribute('aria-pressed', 'false');
+    icon.textContent = '🔊';
+    label.textContent = 'Écouter cette rubrique';
+  }
+
+  function startSpeaking(){
+    if (!synth) {
+      label.textContent = 'Lecture vocale indisponible';
+      return;
+    }
+    synth.cancel();
+    var idx = currentSectionIndex();
+    var text = textForSection(idx);
+    if (!text) return;
+    var utter = new SpeechSynthesisUtterance(text);
+    utter.lang = 'fr-FR';
+    utter.rate = 1.0;
+    utter.onend = stopSpeaking;
+    utter.onerror = stopSpeaking;
+    synth.speak(utter);
+    speaking = true;
+    btn.setAttribute('aria-pressed', 'true');
+    icon.textContent = '⏸';
+    label.textContent = 'Arrêter la lecture';
+  }
+
+  btn.addEventListener('click', function(){
+    if (speaking) { stopSpeaking(); } else { startSpeaking(); }
+  });
+
+  window.addEventListener('beforeunload', function(){ if (synth) synth.cancel(); });
+})();
+</script>
