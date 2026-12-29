@@ -1,101 +1,100 @@
 {
-  "date": "2026-12-28",
-  "numero": 82,
-  "heureGeneration": "07:40",
+  "date": "2026-12-29",
+  "numero": 83,
+  "heureGeneration": "07:35",
   "sections": [
     {
       "ordre": 1,
       "rubrique": "UNE",
-      "titre": "Un missile russe abattu en Finlande : l'Alliance face à un nouveau palier d'escalade",
-      "chapeau": "Helsinki a très probablement intercepté un missile de croisière russe chargé d'explosifs, un fait inédit dans la région nordique et balte depuis le début de la guerre en Ukraine. La France a exprimé sa pleine solidarité avec la Finlande.",
+      "titre": "Cuba : Trump s'engage dans un bras de fer avec le Congrès après de nouvelles frappes",
+      "chapeau": "Les frappes américaines de lundi contre l'île, troisième opération militaire majeure de Washington en moins d'un an, provoquent une levée de boucliers au Congrès, où démocrates et une partie des républicains réclament un droit de regard sur toute nouvelle escalade.",
       "dureeLectureMin": 5,
       "corpsArticle": [
-        "Dans la nuit du 23 décembre, un engin volant a pénétré l'espace aérien finlandais et a été intercepté par un avion de chasse de l'armée de l'air finlandaise, à une trentaine de kilomètres du dépôt de munitions de Haapajärvi. D'abord décrit comme un drone, l'objet a finalement été identifié par le président finlandais Alexander Stubb, le 25 décembre, comme étant « très probablement » un missile de croisière russe du type Kh-101, et il contenait des explosifs.",
-        "Selon plusieurs agences de presse, il s'agirait du premier missile de ce type intercepté dans la région nordique et balte depuis le déclenchement de la guerre en Ukraine en 2022. Le président Stubb a précisé ne disposer d'aucune preuve que la Finlande ait été délibérément visée, une formulation prudente qui laisse ouverte la question de l'intention russe tout en actant la gravité matérielle de l'incident.",
-        "Helsinki a convoqué l'ambassadeur de Russie et la ministre finlandaise des Affaires étrangères, Elina Valtonen, a demandé des explications à Moscou. Le secrétaire général de l'OTAN, Mark Rutte, a exprimé sa « pleine solidarité » avec la Finlande, dénonçant un « nouvel incident dangereux » découlant de la guerre menée par la Russie contre l'Ukraine. L'Union européenne a tenu des propos similaires.",
-        "Cet épisode s'inscrit dans une série d'incidents aériens attribués à la Russie sur le flanc est et nord de l'OTAN : des débris de missiles de croisière russes étaient déjà tombés sur le territoire polonais en juillet et en novembre, des faits que Varsovie avait qualifiés de provocations, tandis que la Pologne a appelé ses alliés à envisager l'interception systématique des missiles et drones menaçant l'espace aérien de l'Alliance. La Moldavie a également fait état de violations répétées de son espace aérien par des appareils russes ces derniers jours.",
-        "Position de la France : le ministère de l'Europe et des Affaires étrangères a publié, le 25 décembre, un communiqué condamnant « avec la plus grande fermeté » la violation de l'espace aérien finlandais et exprimant « sa pleine solidarité avec la Finlande ». Paris y réaffirme, aux côtés de ses partenaires, son engagement dans la défense collective au sein de l'OTAN face à ce qu'il qualifie d'« actions irresponsables de la Russie »."
+        "Le président américain Donald Trump s'expose à un affrontement institutionnel avec le Congrès après les frappes menées lundi contre Cuba, la troisième opération militaire américaine d'ampleur en moins d'un an après l'Iran et la capture du président vénézuélien Nicolás Maduro il y a près d'un an. L'administration américaine vise ouvertement un changement de régime à La Havane et a déjà identifié d'éventuels successeurs pour diriger l'île.",
+        "Hakeem Jeffries, appelé à devenir président de la Chambre des représentants lorsque les démocrates en prendront le contrôle le 3 janvier, a annoncé que son camp déposerait une résolution visant à faire cesser « toute hostilité militaire » dès l'ouverture de la nouvelle législature. Des sénateurs démocrates, dont Tim Kaine, Ruben Gallego et Adam Schiff, ont de leur côté déjà déposé une résolution sur les pouvoirs de guerre, dans l'espoir d'un vote avant la fin de l'année. Une tentative d'accélérer son examen a toutefois été bloquée au Sénat par les républicains.",
+        "La contestation dépasse les clivages partisans : plusieurs élus républicains, dont le sénateur Bill Cassidy, ont rappelé que toute action militaire d'ampleur devait recevoir l'aval du Congrès en l'absence de menace imminente contre les États-Unis, tandis que d'autres, comme le sénateur Eric Schmitt, défendent le maintien de toutes les options pour l'exécutif. L'administration Trump considère pour sa part que la War Powers Resolution de 1973, qui encadre l'usage unilatéral de la force armée par le président, est inconstitutionnelle.",
+        "Sur le plan diplomatique, le Conseil de sécurité des Nations unies doit tenir une réunion d'urgence sur la situation cubaine. Trump a lui-même évoqué un « court » délai laissé à La Havane pour négocier avant toute nouvelle action, sans préciser ce que recouvrirait une telle négociation alors que l'autorité réelle sur l'île reste disputée entre plusieurs figures du pouvoir cubain.",
+        "Le dossier illustre une tension de fond entre l'exécutif américain et un Congrès qui, à l'approche du changement de majorité à la Chambre, cherche à reprendre pied sur les questions de guerre et de paix — un rapport de force dont l'issue conditionnera la marge de manœuvre de Washington dans l'hémisphère pour les deux prochaines années."
       ],
       "essentiel": [
-        "Un missile de croisière russe Kh-101, chargé d'explosifs, a très probablement été abattu par la Finlande le 23 décembre.",
-        "Premier missile de ce type intercepté dans la région nordique et balte depuis 2022, selon la presse.",
-        "L'OTAN et l'UE expriment leur pleine solidarité ; Helsinki a convoqué l'ambassadeur russe.",
-        "La France condamne « avec la plus grande fermeté » et réaffirme son engagement dans la défense collective de l'OTAN."
+        "Troisième opération militaire majeure des États-Unis en moins d'un an, après l'Iran et le Venezuela",
+        "Jeffries promet une résolution dès la prise de contrôle démocrate de la Chambre le 3 janvier",
+        "Le Sénat bloque une tentative démocrate d'accélérer un vote sur les pouvoirs de guerre",
+        "L'administration juge la War Powers Resolution de 1973 inconstitutionnelle"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 2,
       "rubrique": "GEOPOLITIQUE",
-      "titre": "Cuba sous tension militaire, la Serbie à l'heure du changement",
-      "chapeau": "Washington intensifie sa planification face à La Havane, tandis que le mouvement étudiant serbe pourrait conquérir la présidence après avoir déjà remporté les législatives.",
+      "titre": "Israël, Gibraltar, Chine-Royaume-Uni : trois fronts diplomatiques sous tension",
       "dureeLectureMin": 6,
       "corpsArticle": [
-        "Le New York Times a rapporté le 22 décembre une intensification de la planification américaine en vue de frappes possibles, militaires ou clandestines, contre Cuba. Des renforts de personnel et de moyens affluent vers la base de Guantánamo pour des exercices que des responsables américains présentent comme sans lien direct avec une opération contre La Havane ; environ 3 000 militaires américains sont déjà présents sur place. Plusieurs analyses évoquent des cibles potentielles limitées — armements, défenses antiaériennes et drones que Cuba aurait acquis auprès de la Russie et de l'Iran —, ce qui rendrait une frappe ciblée plus probable qu'une opération terrestre de grande ampleur.",
-        "Le président cubain Miguel Díaz-Canel a averti qu'une intervention américaine provoquerait un « bain de sang aux conséquences incalculables », tandis que l'ambassadeur de Cuba auprès de l'ONU a jugé absurde l'idée que son pays représente une menace pour les États-Unis, accusant Washington de fabriquer un prétexte. Le futur porte-parole de la Maison Blanche, Mike Waltz, a pour sa part indiqué que l'option militaire n'était pas la seule envisagée par l'administration.",
-        "Position de la France : aucune réaction officielle française n'est identifiable à ce stade concernant cette nouvelle phase de tensions américano-cubaines. Le ministre de l'Europe et des Affaires étrangères, Jean-Noël Barrot, avait toutefois évoqué en février 2026, devant le Sénat, les risques d'instabilité dans la zone caraïbe liés aux opérations américaines visant le Venezuela, sans prise de position spécifique sur Cuba depuis.",
-        "En Serbie, le mouvement de contestation né après l'effondrement meurtrier d'un auvent de gare à Novi Sad (16 morts, novembre 2024) a déjà renversé le rapport de force politique : la liste étudiante a remporté les élections législatives anticipées du 25 octobre avec 140 sièges contre 104 pour le parti du président sortant, Aleksandar Vučić, qui avait reconnu sa défaite et démissionné de la présidence pour briguer le poste de premier ministre. Selon la Financial Times, le professeur de chimie Radomir Saičić serait en position de succéder à Vučić à l'issue d'une élection présidentielle tenue dimanche 27 décembre, dont les résultats définitifs restent à confirmer par la commission électorale serbe.",
-        "Position de la France : après les législatives d'octobre, le Quai d'Orsay avait salué « la mobilisation historique des citoyennes et des citoyens serbes » et Emmanuel Macron avait félicité la liste étudiante pour sa victoire, réaffirmant l'amitié de la France pour la Serbie et sa volonté d'accompagner Belgrade sur sa trajectoire européenne. Concernant le scrutin présidentiel de ce week-end, aucune réaction officielle française spécifique n'est identifiable à ce stade."
+        "ISRAËL — Le gouvernement du nouveau Premier ministre Gadi Eisenkot, formé le 10 décembre après des mois de crise politique, traverse déjà une épreuve de force intérieure que la presse israélienne qualifie d'« intifada Netanyahou ». L'ancien Premier ministre, écarté du pouvoir, multiplie les critiques publiques et les initiatives pour fragiliser la coalition tout juste constituée, dans un climat de défiance aiguë entre les deux hommes qui s'est illustré ces derniers mois par des échanges d'accusations réciproques — Eisenkot jugeant Netanyahu inapte à gouverner, l'entourage de ce dernier qualifiant d'« irresponsables » les mises en garde de son rival sur la conduite des opérations de sécurité.",
+        "Position de la France : à l'arrivée de Gadi Eisenkot au pouvoir, Emmanuel Macron avait salué l'ouverture d'un « nouveau chapitre » dans la relation franco-israélienne, après des relations notoirement tendues avec le gouvernement précédent. Aucune réaction officielle française spécifique à la crise interne actuelle entre Eisenkot et Netanyahu n'a toutefois été identifiée à ce stade.",
+        "GIBRALTAR — La cheffe du gouvernement du Rocher, Gemma Arias-Vásquez, a averti le futur gouvernement de droite espagnol qu'elle n'accepterait aucune discussion sur la souveraineté du territoire, après que les élections en Espagne ont remis la question à l'agenda politique. Cette fermeté intervient alors que Londres a réaffirmé son soutien à la position gibraltarienne face au chef de file du Parti populaire espagnol, Alberto Núñez Feijóo, en invoquant le respect de l'accord UE-Royaume-Uni sur le statut du territoire signé en 2026.",
+        "Position de la France : aucune réaction officielle française n'a été identifiée sur ce dossier, qui relève d'un différend bilatéral entre le Royaume-Uni et l'Espagne, tiers au cadre de l'accord UE-Royaume-Uni.",
+        "ROYAUME-UNI/CHINE — Le Parlement britannique a refusé d'inviter le premier ministre chinois Li Qiang à s'exprimer devant les députés et pairs lors de sa visite prévue le mois prochain, maintenant ainsi l'interdiction visant les hauts responsables chinois en représailles aux sanctions prises par Pékin contre plusieurs parlementaires britanniques. Le geste illustre la persistance des tensions entre Londres et Pékin malgré la reprise des contacts diplomatiques de haut niveau.",
+        "Position de la France : aucune réaction officielle française n'a été identifiée, ce différend relevant des relations bilatérales entre le Royaume-Uni et la Chine."
       ],
       "essentiel": [
-        "Washington intensifie sa planification de frappes possibles contre Cuba ; renforts à Guantánamo, sans confirmation officielle d'une opération.",
-        "La Havane dénonce un prétexte fabriqué ; la Maison Blanche dit que l'option militaire n'est pas la seule envisagée.",
-        "En Serbie, un chimiste porté par le mouvement étudiant serait en position de succéder à Vučić après l'élection présidentielle du 27 décembre.",
-        "Aucune réaction officielle française identifiée sur Cuba ni sur la présidentielle serbe ; la France avait salué les législatives d'octobre."
+        "Israël : le nouveau gouvernement Eisenkot affronte une fronde interne menée par Netanyahu",
+        "Macron avait salué un « nouveau chapitre » franco-israélien à l'arrivée d'Eisenkot, sans réaction connue sur la crise actuelle",
+        "Gibraltar refuse toute négociation de souveraineté face à Madrid, Londres apporte son soutien",
+        "Le Parlement britannique maintient son refus d'accueillir le premier ministre chinois Li Qiang"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 3,
       "rubrique": "GEOECONOMIE",
-      "titre": "Puces, denrées et or : la fragmentation des chaînes mondiales s'accélère",
-      "chapeau": "Washington durcit son arsenal de contrôle des exportations technologiques vers la Chine, tandis qu'un grand négociant agricole alerte sur une « guerre alimentaire » et que la chute de l'or déstabilise le marché indien du crédit gagé.",
+      "titre": "Sanctions russes, bras de fer technologique avec la Chine : la guerre économique s'intensifie",
       "dureeLectureMin": 5,
       "corpsArticle": [
-        "Le département de la Justice américain a dévoilé le 8 décembre un acte d'accusation visant Shuwei « Sam » Shao, un dirigeant chinois lié à la société singapourienne Megaspeed, accusé d'avoir détourné vers la Chine jusqu'à 2,5 milliards de dollars de serveurs équipés de puces Nvidia, en violation des contrôles américains à l'exportation. Megaspeed, qui se présente comme un fournisseur légitime de cloud computing, est décrite par l'accusation comme ayant aussi facilité ce détournement. Shao serait en Chine, hors de portée de la justice américaine ; Jensen Huang, le patron de Nvidia, a réaffirmé ne pas croire que Megaspeed ait détourné des puces de son entreprise.",
-        "Dans le même temps, le Congrès américain a adopté à l'unanimité, le 21 décembre à la Chambre des représentants (331 voix contre 0) après un vote unanime du Sénat, une loi de modernisation des contrôles à l'exportation incluant un mécanisme de vérification de la localisation des puces d'intelligence artificielle exportées. Donald Trump s'est dit prêt à la signer malgré ses réserves, estimant qu'elle « peut causer beaucoup de problèmes ». En l'absence de signature présidentielle, le texte pourrait néanmoins devenir loi automatiquement début janvier, les sessions parlementaires continues de la période des fêtes excluant un veto de poche. Pékin a dénoncé un texte qui s'écarte de l'entente conclue entre les deux présidents et a menacé de contre-mesures, évoquant un risque de « chaos » dans les chaînes d'approvisionnement mondiales ; des acteurs européens, dont le néerlandais ASML, s'inquiètent de l'extension de ces contrôles aux chaînes d'approvisionnement alliées.",
-        "Sur le front agricole, le directeur général d'Olam Agri, Sunny Verghese, a mis en garde contre des « guerres alimentaires » à venir, pointant la multiplication de barrières commerciales — comme l'interdiction indonésienne d'exporter de l'huile de palme ou les restrictions indiennes sur le riz — qui aggravent l'inflation alimentaire mondiale. Plus largement, plusieurs analyses décrivent un basculement du commerce agricole mondial vers deux blocs rivaux, américain et chinois, le Brésil s'imposant comme fournisseur dominant de matières premières en gros au détriment des États-Unis dans plusieurs marchés.",
-        "Enfin, la chute du cours de l'or déstabilise le marché indien du crédit gagé sur bijoux, estimé à 100 milliards de dollars : la baisse des prix provoque des appels de marge touchant des millions d'emprunteurs et ajoute une pression supplémentaire sur les ménages de la première économie la plus peuplée du monde."
+        "L'Union européenne a adopté le 17 décembre son 22e paquet de sanctions contre la Russie, le plus large depuis le début du conflit ukrainien sur certains volets. Le texte ajoute 81 personnes et 80 entités à la liste de gel des avoirs, cible le système financier russe, les revenus tirés de l'énergie et le complexe militaro-industriel, et étend pour la première fois les critères de désignation aux opérateurs et facilitateurs de la « flotte fantôme » de pétroliers utilisée par Moscou pour contourner l'embargo. Le Conseil a par ailleurs porté la durée de validité du régime de sanctions économiques jusqu'en 2029 et gelé le plafond du prix du pétrole russe à 44,10 dollars le baril pour un an.",
+        "Sur le front technologique, le Congrès américain a adopté le 21 décembre, par 331 voix contre zéro à la Chambre après un vote unanime au Sénat, l'Export Controls Modernization Act, qui inscrit dans la loi des contrôles à l'exportation jusqu'ici fondés sur de simples règles administratives — notamment ceux visant les semi-conducteurs avancés destinés à la Chine. Donald Trump n'a pas encore signé le texte, qu'il a critiqué publiquement sans toutefois exclure de le promulguer.",
+        "Selon des sources citées par la presse économique, Pékin étudierait en retour un durcissement sensible de ses propres contrôles à l'exportation de terres rares, pouvant aller jusqu'à un embargo plus large que les restrictions déjà en vigueur, mais seulement si le texte américain venait à être promulgué. Aucun responsable chinois n'a confirmé publiquement cette option à ce stade, et un accord sur une prolongation de la trêve commerciale bilatérale aurait par ailleurs été annoncé fin décembre.",
+        "Ces tensions s'ajoutent à une fragmentation croissante des chaînes d'approvisionnement mondiales : un négociant de premier plan a récemment alerté sur une « balkanisation » de l'approvisionnement alimentaire mondial, tandis que le secteur du transport maritime profite paradoxalement de l'instabilité géopolitique — les plus grandes compagnies de pétroliers s'apprêtent à voir leurs profits doubler en 2026, portées par la hausse des taux de fret liée aux conflits et aux conditions météorologiques extrêmes qui perturbent les routes commerciales. En Chine, les marchés actions ont par ailleurs connu leur pire année depuis la pandémie, sous l'effet d'un dégagement marqué sur les valeurs technologiques."
       ],
       "essentiel": [
-        "Un dirigeant lié à Megaspeed inculpé pour avoir détourné vers la Chine jusqu'à 2,5 milliards de dollars de puces Nvidia.",
-        "Le Congrès américain adopte à l'unanimité un durcissement des contrôles à l'exportation de puces ; la Chine menace de contre-mesures.",
-        "Olam Agri alerte sur des « guerres alimentaires » entre blocs commerciaux rivaux américain et chinois.",
-        "La chute de l'or fragilise le marché indien du crédit gagé sur bijoux, estimé à 100 milliards de dollars."
+        "22e paquet de sanctions UE contre la Russie : flotte fantôme, validité prolongée jusqu'en 2029",
+        "Le Congrès américain légifère sur les contrôles à l'exportation visant les semi-conducteurs vers la Chine",
+        "Pékin envisagerait un durcissement de ses exportations de terres rares en représailles",
+        "Fragmentation des chaînes d'approvisionnement : alerte sur la « balkanisation » alimentaire, essor du fret pétrolier"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 4,
       "rubrique": "FRANCE",
-      "titre": "Budget adopté au 49.3, grèves des fêtes : la France sort l'année sous tension sociale",
-      "chapeau": "Le gouvernement Lecornu a fait adopter son budget 2027 par un recours répété à l'article 49.3, tandis que des mouvements de grève ont perturbé une partie du trafic aérien pendant les fêtes.",
-      "dureeLectureMin": 3,
+      "titre": "Budget 2027 définitivement adopté, drame du périscolaire parisien, mort du « routard du crime »",
+      "dureeLectureMin": 4,
       "corpsArticle": [
-        "Le Premier ministre Sébastien Lecornu a engagé la responsabilité de son gouvernement par un 49.3, le 8 décembre, sur la première partie du projet de loi de financement de la Sécurité sociale (PLFSS) pour 2027. Le texte, comme celui du budget de l'État, a été définitivement adopté le 18 décembre, après que le gouvernement a survécu à plusieurs motions de censure déposées par La France insoumise et le Parti socialiste. Le compromis retient notamment l'indexation des pensions de retraite sur l'inflation et vise un déficit de la Sécurité sociale ramené à environ 13,7 milliards d'euros en 2027, contre un déficit nettement supérieur en 2026, ainsi qu'un déficit public ramené à 5 % du PIB.",
-        "Les fêtes de fin d'année ont par ailleurs été marquées par des mouvements sociaux dans le secteur aérien : si les pilotes d'Air France ont levé leur préavis de grève le 12 décembre, le personnel navigant commercial a maintenu le sien jusqu'au 26 décembre, et des agents d'Aéroports de Paris affiliés à la CGT et à FO ont également fait grève à la mi-décembre. Aucune compagnie n'avait annoncé d'annulation de vol à ce stade, les préavis pouvant toutefois être activés jusqu'au dernier moment."
+        "Le budget de l'État pour 2027 a été définitivement adopté à la mi-décembre, après le rejet de quatorze motions de censure déposées par la gauche. Le ministre de l'Économie Roland Lescure a défendu un texte visant à ramener le déficit public à 5 % du PIB en 2027, contre 5,4 % en 2026, tandis que le déficit de la Sécurité sociale devrait reculer à 13,7 milliards d'euros, contre 22,3 milliards cette année. Le gouvernement de Sébastien Lecornu visait une promulgation des textes budgétaires avant le 31 décembre pour une entrée en vigueur au 1er janvier.",
+        "À Paris, un bilan communiqué par la mairie fait état de 281 animateurs périscolaires suspendus depuis le début de l'année 2026, dont 108 pour des suspicions de faits à caractère sexuel. Ce chiffre, qui illustre l'ampleur des signalements dans ce secteur, relance le débat sur les contrôles et les procédures de recrutement encadrant l'encadrement des enfants en dehors du temps scolaire.",
+        "Par ailleurs, Francis Heaulme, surnommé le « routard du crime », est mort en détention alors qu'il purgeait ses peines pour une série de meurtres commis dans les années 1980 et 1990 et pour lesquels il avait été arrêté en 1992. Sa mort met un terme à l'une des affaires criminelles les plus longues et les plus médiatisées de la justice française contemporaine."
       ],
       "essentiel": [
-        "Budget 2027 de la Sécurité sociale et de l'État définitivement adoptés le 18 décembre après un recours au 49.3.",
-        "Le gouvernement Lecornu survit à plusieurs motions de censure de LFI et du PS.",
-        "Indexation des pensions sur l'inflation retenue ; déficit public visé à 5 % du PIB.",
-        "Grèves dans le secteur aérien pendant les fêtes (personnel navigant commercial, agents d'ADP)."
+        "Budget 2027 adopté après 14 motions de censure rejetées, déficit visé à 5 % du PIB",
+        "Déficit de la Sécurité sociale attendu en recul, à 13,7 milliards d'euros",
+        "281 animateurs périscolaires suspendus à Paris depuis le début 2026, dont 108 pour suspicion de faits sexuels",
+        "Mort en détention de Francis Heaulme, le « routard du crime »"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 5,
       "rubrique": "REGARD_DIPLOMATE",
-      "titre": "L'art du « très probablement » : ce que dit le langage calibré de la diplomatie",
-      "dureeLectureMin": 2,
+      "titre": "Le pouvoir de dire non",
+      "dureeLectureMin": 3,
       "corpsArticle": [
-        "Un fil discret relie l'incident finlandais, les tensions sur Cuba et les démentis entourant l'affaire Megaspeed : dans chacun de ces dossiers, les responsables choisissent des formules volontairement mesurées — « très probablement », « pas nécessairement liées à une opération », « nous ne croyons pas ». Ce vocabulaire de l'incertitude calibrée n'est pas une faiblesse rhétorique : c'est un outil diplomatique à part entière, qui permet d'affirmer une réalité matérielle grave — un missile explosif tombé sur le sol national, une base militaire renforcée, des puces détournées — tout en laissant à chacun une porte de sortie avant l'escalade. La fermeté de la condamnation française envers la Russie, exprimée sans ambiguïté, coexiste ainsi avec la prudence de Helsinki sur l'intention de Moscou : deux registres qui se complètent plus qu'ils ne se contredisent.",
-        "Cette grammaire du probable s'applique aussi, différemment, aux processus que l'on ne maîtrise pas de l'extérieur. Face à la transition serbe, la France a choisi de saluer un processus électoral plutôt que d'en préjuger l'issue ; face à Cuba, elle s'est pour l'instant abstenue de toute prise de position publique. Ce silence n'est pas nécessairement une indifférence : il peut aussi traduire la conviction, ancienne dans la tradition diplomatique française, que la retenue verbale préserve des marges de manœuvre futures, là où une déclaration prématurée les referme. Lire la presse internationale avec cette grille — distinguer ce qui est affirmé de ce qui est sciemment laissé ouvert — est sans doute l'un des réflexes les plus utiles qu'un observateur des relations internationales puisse cultiver au quotidien."
+        "Trois scènes distinctes de ce début de semaine — un président américain affrontant son Congrès sur Cuba, un Premier ministre israélien assailli par son propre prédécesseur, une dirigeante gibraltarienne opposant une fin de non-recevoir à un grand voisin — racontent, chacune à sa façon, la même histoire : celle du pouvoir de dire non face à une volonté plus forte. En diplomatie comme en politique intérieure, la capacité d'un acteur à résister à une pression qu'il ne peut égaler en force brute reste l'un des instruments les plus anciens et les plus sous-estimés de l'ordre international. Elle ne repose presque jamais sur un rapport de force matériel, mais sur un mélange de légitimité institutionnelle, de constance rhétorique et de pari sur le coût politique que l'adversaire devra assumer s'il force le passage.",
+        "Ce constat invite à une lecture prudente des rapports de force apparents. Un Congrès minoritaire qui dépose une résolution qu'il sait vouée à l'échec immédiat, une cheffe de gouvernement d'un territoire de 34 000 habitants qui tient tête à un État membre du G20, une alliance commerciale qui préfère graduer ses sanctions plutôt que de les porter d'un coup à leur maximum : dans chacun de ces cas, l'enjeu n'est pas de gagner tout de suite, mais de fixer, dans la durée, les limites que l'autre partie ne pourra franchir sans en payer le prix. C'est un pari sur le temps long — et c'est précisément ce que les professionnels de la diplomatie apprennent à lire sous le vacarme de l'actualité immédiate, qui, lui, ne retient que l'instant du rapport de force et non la patience de celui qui, en apparence, le perd."
       ],
       "essentiel": [
-        "Le langage diplomatique calibré (« très probablement », absence de preuve d'intention) sert à affirmer sans fermer la porte à la désescalade.",
-        "La fermeté publique et la prudence sur l'intention de l'adversaire ne sont pas contradictoires mais complémentaires.",
-        "Le silence officiel sur un dossier (Cuba) ne traduit pas nécessairement une indifférence, mais parfois une volonté de préserver des marges de manœuvre."
+        "Trois crises de la semaine illustrent le pouvoir de résistance institutionnelle face à la force brute",
+        "La résistance diplomatique se joue sur la durée, pas sur le rapport de force immédiat",
+        "Point de vue éditorial, à lire comme tel"
       ],
       "signature": "L'éditorial du Diplomate"
     }
