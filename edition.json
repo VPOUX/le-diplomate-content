@@ -1,100 +1,108 @@
 {
-  "date": "2026-12-29",
-  "numero": 83,
-  "heureGeneration": "07:35",
+  "date": "2026-12-30",
+  "numero": 84,
+  "heureGeneration": "08:10",
   "sections": [
     {
       "ordre": 1,
       "rubrique": "UNE",
-      "titre": "Cuba : Trump s'engage dans un bras de fer avec le Congrès après de nouvelles frappes",
-      "chapeau": "Les frappes américaines de lundi contre l'île, troisième opération militaire majeure de Washington en moins d'un an, provoquent une levée de boucliers au Congrès, où démocrates et une partie des républicains réclament un droit de regard sur toute nouvelle escalade.",
-      "dureeLectureMin": 5,
+      "titre": "Cuba sous la pression américaine : Trump resserre les rangs dans l'hémisphère",
+      "chapeau": "Deux jours après les frappes américaines contre La Havane, Washington revendique des négociations actives tandis que la France et une partie de la communauté internationale dénoncent une violation du droit international.",
+      "dureeLectureMin": 6,
       "corpsArticle": [
-        "Le président américain Donald Trump s'expose à un affrontement institutionnel avec le Congrès après les frappes menées lundi contre Cuba, la troisième opération militaire américaine d'ampleur en moins d'un an après l'Iran et la capture du président vénézuélien Nicolás Maduro il y a près d'un an. L'administration américaine vise ouvertement un changement de régime à La Havane et a déjà identifié d'éventuels successeurs pour diriger l'île.",
-        "Hakeem Jeffries, appelé à devenir président de la Chambre des représentants lorsque les démocrates en prendront le contrôle le 3 janvier, a annoncé que son camp déposerait une résolution visant à faire cesser « toute hostilité militaire » dès l'ouverture de la nouvelle législature. Des sénateurs démocrates, dont Tim Kaine, Ruben Gallego et Adam Schiff, ont de leur côté déjà déposé une résolution sur les pouvoirs de guerre, dans l'espoir d'un vote avant la fin de l'année. Une tentative d'accélérer son examen a toutefois été bloquée au Sénat par les républicains.",
-        "La contestation dépasse les clivages partisans : plusieurs élus républicains, dont le sénateur Bill Cassidy, ont rappelé que toute action militaire d'ampleur devait recevoir l'aval du Congrès en l'absence de menace imminente contre les États-Unis, tandis que d'autres, comme le sénateur Eric Schmitt, défendent le maintien de toutes les options pour l'exécutif. L'administration Trump considère pour sa part que la War Powers Resolution de 1973, qui encadre l'usage unilatéral de la force armée par le président, est inconstitutionnelle.",
-        "Sur le plan diplomatique, le Conseil de sécurité des Nations unies doit tenir une réunion d'urgence sur la situation cubaine. Trump a lui-même évoqué un « court » délai laissé à La Havane pour négocier avant toute nouvelle action, sans préciser ce que recouvrirait une telle négociation alors que l'autorité réelle sur l'île reste disputée entre plusieurs figures du pouvoir cubain.",
-        "Le dossier illustre une tension de fond entre l'exécutif américain et un Congrès qui, à l'approche du changement de majorité à la Chambre, cherche à reprendre pied sur les questions de guerre et de paix — un rapport de force dont l'issue conditionnera la marge de manœuvre de Washington dans l'hémisphère pour les deux prochaines années."
+        "Deux jours après les frappes américaines contre des installations militaires à Cuba et le port de La Havane, Donald Trump a affiché mardi sa détermination à maintenir la pression sur l'île tout en revendiquant des canaux de dialogue actifs. Réuni à Mar-a-Lago avec le président salvadorien Nayib Bukele et l'argentin Javier Milei, le président américain a assuré que les États-Unis menaient des « talks extrêmement bons » avec des représentants cubains, son secrétaire d'État Marco Rubio étant en contact, selon lui, « quotidien, voire horaire », avec La Havane depuis les frappes.",
+        "Trump a affirmé qu'une « Cuba libre » allait advenir, « si possible rapidement », tout en avertissant que « la patience de l'Amérique envers la dictature cubaine n'est pas illimitée ». Rubio a refusé de préciser avec qui il négociait ni les termes d'un éventuel accord. Le rassemblement de dirigeants sud et centraméricains à Mar-a-Lago a été perçu comme une mise en scène symbolique de ce que l'entourage de Trump appelle la « doctrine Donroe », en référence à la doctrine Monroe de 1823, qui revendiquait l'hémisphère occidental comme zone d'influence de Washington.",
+        "L'onde de choc internationale reste vive. Vladimir Poutine a exprimé sa solidarité à Cuba, qualifiant l'attaque, dans un message à Miguel Díaz-Canel, de « violation des principes et normes fondateurs du droit international ». Lors d'une réunion d'urgence du Conseil de sécurité des Nations unies, l'ambassadeur chinois Fu Cong a affirmé que Pékin « soutient fermement Cuba dans la sauvegarde de sa souveraineté, de sa sécurité et de sa dignité » et s'oppose à « toute ingérence extérieure ». L'ambassadeur américain à l'ONU, Mike Waltz, a répété la justification de Washington – Cuba « stockait », selon lui, une technologie de drones – sans convaincre des alliés clés des États-Unis.",
+        "Aux États-Unis, les démocrates promettent de contenir le recours à la force de Trump, de Cuba à l'Iran. Mais même après leur prise de contrôle de la Chambre le 3 janvier, ils disposent de peu de leviers rapides : sans majorité à l'épreuve d'un veto, leur principal outil reste le contrôle du budget militaire, gelé à son niveau actuel jusqu'à la mi-mars par un budget provisoire voté avant Noël. Le futur président de la Chambre, Hakeem Jeffries, a annoncé vouloir faire adopter une résolution sur les pouvoirs de guerre obligeant Trump à solliciter l'aval du Congrès avant toute nouvelle offensive contre Cuba. Le comité éditorial du Financial Times a qualifié la situation de « trifecta imprudent de guerres de choix » menées par Trump en une seule année.",
+        "Position de la France : dès le lendemain des frappes, le 28 décembre, Emmanuel Macron a dénoncé sur X une action américaine « menée en violation du droit international » et appelé Washington à la retenue. Le porte-parole du Quai d'Orsay a complété cette ligne en exprimant la « grave préoccupation » de Paris et en appelant à la « désescalade », à la « retenue » et au « dialogue », tout en se disant favorable à une saisine du Conseil de sécurité de l'ONU. Cette position a toutefois suscité des critiques en interne : Dominique de Villepin a opposé à la « diplomatie des communiqués tièdes » celle de « l'action », tandis que Marine Le Pen réclamait une condamnation plus nette, précisant que dénoncer l'action américaine « n'absout en rien la dictature communiste » cubaine. Donald Trump a rejeté ces critiques sur son réseau Truth Social, s'interrogeant publiquement sur les raisons pour lesquelles la France se mêlerait d'un sujet relevant, selon lui, des intérêts américains.",
+        "Trump a indiqué ne pas prévoir de nouvelles frappes dans l'immédiat, tout en menaçant d'une riposte plus large en cas d'escalade cubaine. À La Havane, c'est un directoire resserré de six dirigeants qui devra désormais gérer la suite des événements."
       ],
       "essentiel": [
-        "Troisième opération militaire majeure des États-Unis en moins d'un an, après l'Iran et le Venezuela",
-        "Jeffries promet une résolution dès la prise de contrôle démocrate de la Chambre le 3 janvier",
-        "Le Sénat bloque une tentative démocrate d'accélérer un vote sur les pouvoirs de guerre",
-        "L'administration juge la War Powers Resolution de 1973 inconstitutionnelle"
+        "Trump réunit Bukele et Milei à Mar-a-Lago pour afficher la « doctrine Donroe » sur l'hémisphère occidental.",
+        "Rubio négocie « quotidiennement » avec La Havane ; aucune nouvelle frappe annoncée pour l'instant.",
+        "Russie et Chine condamnent l'attaque à l'ONU ; les démocrates américains envisagent une résolution sur les pouvoirs de guerre.",
+        "Macron et le Quai d'Orsay dénoncent une violation du droit international et appellent à la désescalade, sous le feu de critiques internes."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 2,
       "rubrique": "GEOPOLITIQUE",
-      "titre": "Israël, Gibraltar, Chine-Royaume-Uni : trois fronts diplomatiques sous tension",
-      "dureeLectureMin": 6,
+      "titre": "Ukraine, Royaume-Uni/Chine, Corée du Nord : trois dossiers qui testent les équilibres",
+      "chapeau": "Le dialogue européen avec Moscou reste bloqué, Londres maintient sa fermeté envers Pékin et Pyongyang annonce un nouveau renforcement nucléaire.",
+      "dureeLectureMin": 4,
       "corpsArticle": [
-        "ISRAËL — Le gouvernement du nouveau Premier ministre Gadi Eisenkot, formé le 10 décembre après des mois de crise politique, traverse déjà une épreuve de force intérieure que la presse israélienne qualifie d'« intifada Netanyahou ». L'ancien Premier ministre, écarté du pouvoir, multiplie les critiques publiques et les initiatives pour fragiliser la coalition tout juste constituée, dans un climat de défiance aiguë entre les deux hommes qui s'est illustré ces derniers mois par des échanges d'accusations réciproques — Eisenkot jugeant Netanyahu inapte à gouverner, l'entourage de ce dernier qualifiant d'« irresponsables » les mises en garde de son rival sur la conduite des opérations de sécurité.",
-        "Position de la France : à l'arrivée de Gadi Eisenkot au pouvoir, Emmanuel Macron avait salué l'ouverture d'un « nouveau chapitre » dans la relation franco-israélienne, après des relations notoirement tendues avec le gouvernement précédent. Aucune réaction officielle française spécifique à la crise interne actuelle entre Eisenkot et Netanyahu n'a toutefois été identifiée à ce stade.",
-        "GIBRALTAR — La cheffe du gouvernement du Rocher, Gemma Arias-Vásquez, a averti le futur gouvernement de droite espagnol qu'elle n'accepterait aucune discussion sur la souveraineté du territoire, après que les élections en Espagne ont remis la question à l'agenda politique. Cette fermeté intervient alors que Londres a réaffirmé son soutien à la position gibraltarienne face au chef de file du Parti populaire espagnol, Alberto Núñez Feijóo, en invoquant le respect de l'accord UE-Royaume-Uni sur le statut du territoire signé en 2026.",
-        "Position de la France : aucune réaction officielle française n'a été identifiée sur ce dossier, qui relève d'un différend bilatéral entre le Royaume-Uni et l'Espagne, tiers au cadre de l'accord UE-Royaume-Uni.",
-        "ROYAUME-UNI/CHINE — Le Parlement britannique a refusé d'inviter le premier ministre chinois Li Qiang à s'exprimer devant les députés et pairs lors de sa visite prévue le mois prochain, maintenant ainsi l'interdiction visant les hauts responsables chinois en représailles aux sanctions prises par Pékin contre plusieurs parlementaires britanniques. Le geste illustre la persistance des tensions entre Londres et Pékin malgré la reprise des contacts diplomatiques de haut niveau.",
-        "Position de la France : aucune réaction officielle française n'a été identifiée, ce différend relevant des relations bilatérales entre le Royaume-Uni et la Chine."
+        "Les tentatives européennes d'ouvrir un dialogue avec la Russie et de s'associer au processus de paix sur l'Ukraine piloté par Washington restent dans l'impasse, en raison d'un désaccord persistant sur le format et le lieu des pourparlers, selon des informations du Financial Times. Les responsables européens refusent de rencontrer leurs homologues russes à Moscou et réclament un terrain neutre, alors que le Kremlin continue d'écarter tout rôle direct de l'Europe dans le format trilatéral qu'il juge déjà acté avec Washington et Kyiv.",
+        "Sur le terrain, Kyiv et Moscou doivent procéder mardi et mercredi à l'échange de 1 400 prisonniers de guerre, une nouvelle étape après les échanges record de la mi-décembre, qui avaient vu plus de 1 000 prisonniers rendus de chaque côté lors de la plus importante opération du genre depuis le début de la guerre.",
+        "Position de la France : Paris n'a pas publié de déclaration distincte sur ce nouveau blocage à ce stade. Le gouvernement français maintient toutefois la ligne défendue par Emmanuel Macron depuis novembre, selon laquelle « le contenu détermine le format » : l'Europe doit d'abord s'accorder sur une position de fond avant de désigner un émissaire unique. Paris avait par ailleurs convoqué, début décembre, le chargé d'affaires de l'ambassade de Russie après la diffusion par Moscou d'une prétendue transcription, jugée fausse par Paris et Londres, d'un échange entre Emmanuel Macron et un interlocuteur britannique.",
+        "Le Parlement britannique a par ailleurs maintenu son refus d'inviter le premier ministre chinois Li Qiang à s'exprimer devant les députés et les pairs le mois prochain, en réponse aux sanctions prises par Pékin contre plusieurs parlementaires britanniques. Ce déplacement, présenté comme la visite la plus significative d'un dirigeant chinois au Royaume-Uni depuis plus d'une décennie, doit néanmoins se tenir, le maire de Manchester Andy Burnham et le roi Charles III étant annoncés pour le recevoir.",
+        "Position de la France : aucune réaction officielle française n'a été identifiée à ce stade sur ce dossier, qui reste pour l'instant d'ordre bilatéral entre Londres et Pékin.",
+        "La Corée du Nord a, de son côté, réaffirmé son intention de renforcer ses forces nucléaires à l'issue d'une réunion plénière de son comité central, sans viser nommément les États-Unis ni la Corée du Sud. Ce raidissement intervient alors que Donald Trump a dit espérer rencontrer Kim Jong Un « l'année prochaine », et que le dirigeant nord-coréen a multiplié ces dernières semaines les signes de rapprochement avec Pékin, où il s'est rendu en visite d'État début décembre.",
+        "Position de la France : aucune réaction officielle française n'a été identifiée à ce stade sur ces derniers développements nord-coréens."
       ],
       "essentiel": [
-        "Israël : le nouveau gouvernement Eisenkot affronte une fronde interne menée par Netanyahu",
-        "Macron avait salué un « nouveau chapitre » franco-israélien à l'arrivée d'Eisenkot, sans réaction connue sur la crise actuelle",
-        "Gibraltar refuse toute négociation de souveraineté face à Madrid, Londres apporte son soutien",
-        "Le Parlement britannique maintient son refus d'accueillir le premier ministre chinois Li Qiang"
+        "Le dialogue Europe-Russie sur l'Ukraine reste bloqué par un désaccord de format et de lieu ; 1 400 prisonniers échangés cette semaine.",
+        "Paris maintient sa doctrine « le contenu détermine le format », sans réaction spécifique au blocage actuel.",
+        "Londres refuse toujours d'inviter Li Qiang devant le Parlement malgré la visite prévue du premier ministre chinois.",
+        "Kim Jong Un annonce un renforcement nucléaire nord-coréen, sans réaction française identifiée."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 3,
       "rubrique": "GEOECONOMIE",
-      "titre": "Sanctions russes, bras de fer technologique avec la Chine : la guerre économique s'intensifie",
-      "dureeLectureMin": 5,
+      "titre": "Puces, pharma, pétroliers : la guerre économique se joue sur les chaînes de valeur",
+      "chapeau": "Entre débat sur les subventions chinoises, contrebande de semi-conducteurs et flambée des profits du transport maritime, la rivalité économique mondiale continue de se redessiner.",
+      "dureeLectureMin": 3,
       "corpsArticle": [
-        "L'Union européenne a adopté le 17 décembre son 22e paquet de sanctions contre la Russie, le plus large depuis le début du conflit ukrainien sur certains volets. Le texte ajoute 81 personnes et 80 entités à la liste de gel des avoirs, cible le système financier russe, les revenus tirés de l'énergie et le complexe militaro-industriel, et étend pour la première fois les critères de désignation aux opérateurs et facilitateurs de la « flotte fantôme » de pétroliers utilisée par Moscou pour contourner l'embargo. Le Conseil a par ailleurs porté la durée de validité du régime de sanctions économiques jusqu'en 2029 et gelé le plafond du prix du pétrole russe à 44,10 dollars le baril pour un an.",
-        "Sur le front technologique, le Congrès américain a adopté le 21 décembre, par 331 voix contre zéro à la Chambre après un vote unanime au Sénat, l'Export Controls Modernization Act, qui inscrit dans la loi des contrôles à l'exportation jusqu'ici fondés sur de simples règles administratives — notamment ceux visant les semi-conducteurs avancés destinés à la Chine. Donald Trump n'a pas encore signé le texte, qu'il a critiqué publiquement sans toutefois exclure de le promulguer.",
-        "Selon des sources citées par la presse économique, Pékin étudierait en retour un durcissement sensible de ses propres contrôles à l'exportation de terres rares, pouvant aller jusqu'à un embargo plus large que les restrictions déjà en vigueur, mais seulement si le texte américain venait à être promulgué. Aucun responsable chinois n'a confirmé publiquement cette option à ce stade, et un accord sur une prolongation de la trêve commerciale bilatérale aurait par ailleurs été annoncé fin décembre.",
-        "Ces tensions s'ajoutent à une fragmentation croissante des chaînes d'approvisionnement mondiales : un négociant de premier plan a récemment alerté sur une « balkanisation » de l'approvisionnement alimentaire mondial, tandis que le secteur du transport maritime profite paradoxalement de l'instabilité géopolitique — les plus grandes compagnies de pétroliers s'apprêtent à voir leurs profits doubler en 2026, portées par la hausse des taux de fret liée aux conflits et aux conditions météorologiques extrêmes qui perturbent les routes commerciales. En Chine, les marchés actions ont par ailleurs connu leur pire année depuis la pandémie, sous l'effet d'un dégagement marqué sur les valeurs technologiques."
+        "Un rapport de l'OCDE affirmant que les entreprises chinoises ont bénéficié, entre 2005 et 2024, d'un soutien public trois à huit fois supérieur à celui de leurs rivales étrangères – principalement via des prêts préférentiels – a suscité une vive réaction à Pékin. Dans le Financial Times, l'analyste Robin Harding relativise toutefois ce diagnostic, estimant que les subventions ne sont en réalité « que le moindre » des leviers dont dispose la Chine pour asseoir son avantage commercial, loin derrière les économies d'échelle, la maîtrise des chaînes de valeur et la politique de change.",
+        "Le commerce illicite de semi-conducteurs continue par ailleurs de structurer la rivalité technologique sino-américaine : une entreprise chinoise, déjà identifiée pour avoir écoulé d'importantes quantités de puces Nvidia introduites en contrebande, utilise désormais cette même puissance financière et de calcul pour bâtir une activité d'intelligence artificielle légitime, illustrant l'imbrication croissante entre marché gris des puces et essor de la tech chinoise.",
+        "Les groupes pharmaceutiques occidentaux ont, de leur côté, engagé 162 milliards de dollars en 2026 pour acquérir les droits de molécules développées en Chine, confirmant le basculement d'une partie de l'innovation thérapeutique mondiale vers des acteurs chinois – une dépendance nouvelle qui fait écho aux débats sur les semi-conducteurs ou les terres rares.",
+        "Dans le transport maritime, les plus grands armateurs de pétroliers s'apprêtent à voir leurs profits doubler en 2026, portés par la flambée des taux de fret liée aux conflits en cours et à des conditions météorologiques difficiles, qui ont réduit l'offre de navires disponibles et permis des niveaux de rentabilité historiques – un indicateur indirect du coût croissant de la fragmentation des routes commerciales et énergétiques mondiales.",
+        "Sur les marchés, le baril de Brent a reculé de plus d'1 % mardi à 88,43 dollars, tandis que l'or se maintenait près de ses records à 3 550 dollars l'once, les investisseurs continuant d'arbitrer entre risque géopolitique accru – Cuba, Ukraine, mer Rouge – et perspectives de taux d'intérêt aux États-Unis, où la Réserve fédérale doit publier mardi les minutes de sa dernière réunion."
       ],
       "essentiel": [
-        "22e paquet de sanctions UE contre la Russie : flotte fantôme, validité prolongée jusqu'en 2029",
-        "Le Congrès américain légifère sur les contrôles à l'exportation visant les semi-conducteurs vers la Chine",
-        "Pékin envisagerait un durcissement de ses exportations de terres rares en représailles",
-        "Fragmentation des chaînes d'approvisionnement : alerte sur la « balkanisation » alimentaire, essor du fret pétrolier"
+        "L'OCDE pointe les subventions publiques chinoises, mais un décryptage du FT relativise leur poids réel dans l'avantage commercial de Pékin.",
+        "Une entreprise liée à la contrebande de puces Nvidia se reconvertit dans l'IA légitime, signe de l'enchevêtrement tech/marché gris.",
+        "162 milliards de dollars engagés en 2026 par la pharma occidentale pour des molécules chinoises.",
+        "Les profits des pétroliers vont doubler en 2026, portés par les conflits et la rareté des navires."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 4,
       "rubrique": "FRANCE",
-      "titre": "Budget 2027 définitivement adopté, drame du périscolaire parisien, mort du « routard du crime »",
-      "dureeLectureMin": 4,
+      "titre": "Budget, fiscalité, télécoms : la France solde l'année sous tension",
+      "chapeau": "Entre bras de fer budgétaire, aides de fin d'année et bouleversements dans les télécoms, l'actualité intérieure reste dense à l'approche du Nouvel An.",
+      "dureeLectureMin": 2,
       "corpsArticle": [
-        "Le budget de l'État pour 2027 a été définitivement adopté à la mi-décembre, après le rejet de quatorze motions de censure déposées par la gauche. Le ministre de l'Économie Roland Lescure a défendu un texte visant à ramener le déficit public à 5 % du PIB en 2027, contre 5,4 % en 2026, tandis que le déficit de la Sécurité sociale devrait reculer à 13,7 milliards d'euros, contre 22,3 milliards cette année. Le gouvernement de Sébastien Lecornu visait une promulgation des textes budgétaires avant le 31 décembre pour une entrée en vigueur au 1er janvier.",
-        "À Paris, un bilan communiqué par la mairie fait état de 281 animateurs périscolaires suspendus depuis le début de l'année 2026, dont 108 pour des suspicions de faits à caractère sexuel. Ce chiffre, qui illustre l'ampleur des signalements dans ce secteur, relance le débat sur les contrôles et les procédures de recrutement encadrant l'encadrement des enfants en dehors du temps scolaire.",
-        "Par ailleurs, Francis Heaulme, surnommé le « routard du crime », est mort en détention alors qu'il purgeait ses peines pour une série de meurtres commis dans les années 1980 et 1990 et pour lesquels il avait été arrêté en 1992. Sa mort met un terme à l'une des affaires criminelles les plus longues et les plus médiatisées de la justice française contemporaine."
+        "Le débat budgétaire continue de dominer l'actualité politique française. Le Premier ministre Sébastien Lecornu avait envisagé, début décembre, de recourir à l'article 49.3 pour faire adopter le projet de loi de financement de la Sécurité sociale, engageant la responsabilité de son gouvernement sur ce texte sensible, dans un contexte de tensions persistantes sur la trajectoire des finances publiques et la hausse annoncée de certains prélèvements, dont celui sur les carburants.",
+        "Plusieurs mesures entrent en vigueur ou se poursuivent en cette fin d'année : la prime de Noël, versée automatiquement depuis le 15 décembre à plus de deux millions de foyers modestes, et une série d'ajustements fiscaux qui doivent modifier, dès 2027, le calcul de l'impôt sur le revenu pour de nombreux particuliers.",
+        "Dans les télécommunications, la disparition de la marque Free Mobile au profit d'une offre unifiée, actée depuis le 1er décembre, continue de produire ses effets pour les 15,9 millions de forfaits concernés, entre interrogations des abonnés et ajustements commerciaux.",
+        "Sur le plan judiciaire, la condamnation de Nicolas Sarkozy continue d'alimenter la vie politique, l'ancien conseiller Henri Guaino étant récemment revenu sur ce dossier, dans un climat où plusieurs responsables de droite dénoncent une instrumentalisation de la justice, tandis que d'autres y voient la confirmation d'un principe d'égalité devant la loi.",
+        "Enfin, côté météo, après des fêtes de Noël sans neige dans la majeure partie du pays, Météo-France annonce un retour de précipitations neigeuses en plaine dans plusieurs départements pour le réveillon du 31 décembre."
       ],
       "essentiel": [
-        "Budget 2027 adopté après 14 motions de censure rejetées, déficit visé à 5 % du PIB",
-        "Déficit de la Sécurité sociale attendu en recul, à 13,7 milliards d'euros",
-        "281 animateurs périscolaires suspendus à Paris depuis le début 2026, dont 108 pour suspicion de faits sexuels",
-        "Mort en détention de Francis Heaulme, le « routard du crime »"
+        "Budget 2027 : Lecornu avait envisagé un recours au 49.3 sur le financement de la Sécurité sociale.",
+        "Prime de Noël versée automatiquement depuis le 15 décembre à plus de deux millions de foyers.",
+        "Fin de la marque Free Mobile : 15,9 millions de forfaits concernés par la bascule.",
+        "Neige attendue en plaine pour le réveillon du 31 décembre après des fêtes sans neige."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 5,
       "rubrique": "REGARD_DIPLOMATE",
-      "titre": "Le pouvoir de dire non",
-      "dureeLectureMin": 3,
+      "titre": "Le retour des « sphères d'influence »",
+      "chapeau": "Un regard éditorial sur ce que la crise cubaine et l'enlisement ukrainien disent de la grammaire de puissance contemporaine.",
+      "dureeLectureMin": 2,
       "corpsArticle": [
-        "Trois scènes distinctes de ce début de semaine — un président américain affrontant son Congrès sur Cuba, un Premier ministre israélien assailli par son propre prédécesseur, une dirigeante gibraltarienne opposant une fin de non-recevoir à un grand voisin — racontent, chacune à sa façon, la même histoire : celle du pouvoir de dire non face à une volonté plus forte. En diplomatie comme en politique intérieure, la capacité d'un acteur à résister à une pression qu'il ne peut égaler en force brute reste l'un des instruments les plus anciens et les plus sous-estimés de l'ordre international. Elle ne repose presque jamais sur un rapport de force matériel, mais sur un mélange de légitimité institutionnelle, de constance rhétorique et de pari sur le coût politique que l'adversaire devra assumer s'il force le passage.",
-        "Ce constat invite à une lecture prudente des rapports de force apparents. Un Congrès minoritaire qui dépose une résolution qu'il sait vouée à l'échec immédiat, une cheffe de gouvernement d'un territoire de 34 000 habitants qui tient tête à un État membre du G20, une alliance commerciale qui préfère graduer ses sanctions plutôt que de les porter d'un coup à leur maximum : dans chacun de ces cas, l'enjeu n'est pas de gagner tout de suite, mais de fixer, dans la durée, les limites que l'autre partie ne pourra franchir sans en payer le prix. C'est un pari sur le temps long — et c'est précisément ce que les professionnels de la diplomatie apprennent à lire sous le vacarme de l'actualité immédiate, qui, lui, ne retient que l'instant du rapport de force et non la patience de celui qui, en apparence, le perd."
+        "Ce qui frappe, dans la crise cubaine comme dans l'enlisement du dossier ukrainien, c'est le retour en force d'un vocabulaire que l'on croyait daté : celui des « sphères d'influence ». En rhabillant la doctrine Monroe de 1823 sous l'appellation informelle de « doctrine Donroe », Washington ne cherche pas seulement à justifier une action militaire ponctuelle ; il réaffirme une conception du monde où la proximité géographique vaut titre de propriété stratégique. Cette logique n'est pas l'apanage américain : le refus russe d'un format « élargi » pour les discussions sur l'Ukraine, ou l'insistance chinoise sur la souveraineté cubaine comme principe absolu – rarement invoqué avec la même constance pour ses propres marges –, relèvent de la même grammaire de puissance, où le droit international sert tour à tour d'arme rhétorique et d'habillage commode.",
+        "Pour des puissances moyennes comme la France, le dilemme reste constant : comment peser sans moyens de coercition comparables ? La ligne adoptée par Paris sur Cuba – condamnation verbale, appel à la désescalade, saisine onusienne – illustre les limites d'une diplomatie qui mise sur le droit et la parole quand d'autres misent sur le fait accompli. Ce n'est, à nos yeux, ni une faiblesse en soi ni une vertu automatique : c'est un pari, celui que la répétition des principes finisse, à défaut de les faire respecter dans l'instant, par peser sur la légitimité de long terme des acteurs qui les violent. L'histoire diplomatique offre autant d'exemples de ce pari payant que de cas où il n'aura servi qu'à consigner, après coup, le sens de la justice du côté des vaincus du moment."
       ],
       "essentiel": [
-        "Trois crises de la semaine illustrent le pouvoir de résistance institutionnelle face à la force brute",
-        "La résistance diplomatique se joue sur la durée, pas sur le rapport de force immédiat",
-        "Point de vue éditorial, à lire comme tel"
+        "La crise cubaine ravive le vocabulaire des « sphères d'influence », partagé par Washington, Moscou et Pékin selon les dossiers.",
+        "Point de vue éditorial : la diplomatie du droit et de la parole, choisie par Paris, est un pari sur la légitimité de long terme, non une garantie immédiate."
       ],
       "signature": "L'éditorial du Diplomate"
     }
