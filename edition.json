@@ -1,108 +1,100 @@
 {
-  "date": "2026-12-30",
-  "numero": 84,
-  "heureGeneration": "08:10",
+  "date": "2026-12-31",
+  "numero": 85,
+  "heureGeneration": "07:33",
   "sections": [
     {
       "ordre": 1,
       "rubrique": "UNE",
-      "titre": "Cuba sous la pression américaine : Trump resserre les rangs dans l'hémisphère",
-      "chapeau": "Deux jours après les frappes américaines contre La Havane, Washington revendique des négociations actives tandis que la France et une partie de la communauté internationale dénoncent une violation du droit international.",
-      "dureeLectureMin": 6,
+      "titre": "Cuba : La Havane défie Washington après les frappes américaines",
+      "chapeau": "Trois jours après les frappes américaines sur un chantier naval cubain, Miguel Díaz-Canel refuse de plier et Cuba rompt ses relations diplomatiques avec les États-Unis. Les alliés traditionnels de l'île en Amérique latine, eux, se contentent de paroles.",
+      "dureeLectureMin": 5,
       "corpsArticle": [
-        "Deux jours après les frappes américaines contre des installations militaires à Cuba et le port de La Havane, Donald Trump a affiché mardi sa détermination à maintenir la pression sur l'île tout en revendiquant des canaux de dialogue actifs. Réuni à Mar-a-Lago avec le président salvadorien Nayib Bukele et l'argentin Javier Milei, le président américain a assuré que les États-Unis menaient des « talks extrêmement bons » avec des représentants cubains, son secrétaire d'État Marco Rubio étant en contact, selon lui, « quotidien, voire horaire », avec La Havane depuis les frappes.",
-        "Trump a affirmé qu'une « Cuba libre » allait advenir, « si possible rapidement », tout en avertissant que « la patience de l'Amérique envers la dictature cubaine n'est pas illimitée ». Rubio a refusé de préciser avec qui il négociait ni les termes d'un éventuel accord. Le rassemblement de dirigeants sud et centraméricains à Mar-a-Lago a été perçu comme une mise en scène symbolique de ce que l'entourage de Trump appelle la « doctrine Donroe », en référence à la doctrine Monroe de 1823, qui revendiquait l'hémisphère occidental comme zone d'influence de Washington.",
-        "L'onde de choc internationale reste vive. Vladimir Poutine a exprimé sa solidarité à Cuba, qualifiant l'attaque, dans un message à Miguel Díaz-Canel, de « violation des principes et normes fondateurs du droit international ». Lors d'une réunion d'urgence du Conseil de sécurité des Nations unies, l'ambassadeur chinois Fu Cong a affirmé que Pékin « soutient fermement Cuba dans la sauvegarde de sa souveraineté, de sa sécurité et de sa dignité » et s'oppose à « toute ingérence extérieure ». L'ambassadeur américain à l'ONU, Mike Waltz, a répété la justification de Washington – Cuba « stockait », selon lui, une technologie de drones – sans convaincre des alliés clés des États-Unis.",
-        "Aux États-Unis, les démocrates promettent de contenir le recours à la force de Trump, de Cuba à l'Iran. Mais même après leur prise de contrôle de la Chambre le 3 janvier, ils disposent de peu de leviers rapides : sans majorité à l'épreuve d'un veto, leur principal outil reste le contrôle du budget militaire, gelé à son niveau actuel jusqu'à la mi-mars par un budget provisoire voté avant Noël. Le futur président de la Chambre, Hakeem Jeffries, a annoncé vouloir faire adopter une résolution sur les pouvoirs de guerre obligeant Trump à solliciter l'aval du Congrès avant toute nouvelle offensive contre Cuba. Le comité éditorial du Financial Times a qualifié la situation de « trifecta imprudent de guerres de choix » menées par Trump en une seule année.",
-        "Position de la France : dès le lendemain des frappes, le 28 décembre, Emmanuel Macron a dénoncé sur X une action américaine « menée en violation du droit international » et appelé Washington à la retenue. Le porte-parole du Quai d'Orsay a complété cette ligne en exprimant la « grave préoccupation » de Paris et en appelant à la « désescalade », à la « retenue » et au « dialogue », tout en se disant favorable à une saisine du Conseil de sécurité de l'ONU. Cette position a toutefois suscité des critiques en interne : Dominique de Villepin a opposé à la « diplomatie des communiqués tièdes » celle de « l'action », tandis que Marine Le Pen réclamait une condamnation plus nette, précisant que dénoncer l'action américaine « n'absout en rien la dictature communiste » cubaine. Donald Trump a rejeté ces critiques sur son réseau Truth Social, s'interrogeant publiquement sur les raisons pour lesquelles la France se mêlerait d'un sujet relevant, selon lui, des intérêts américains.",
-        "Trump a indiqué ne pas prévoir de nouvelles frappes dans l'immédiat, tout en menaçant d'une riposte plus large en cas d'escalade cubaine. À La Havane, c'est un directoire resserré de six dirigeants qui devra désormais gérer la suite des événements."
+        "Lundi 28 décembre, Donald Trump a annoncé que des chasseurs F-35 américains avaient mené des frappes de précision sur un chantier naval militaire dans le port de La Havane, qu'il a présenté comme détruit. L'opération fait suite à des semaines de tensions croissantes entre Washington et La Havane.",
+        "Le président cubain Miguel Díaz-Canel a répondu en affirmant que son pays ne se rendrait jamais et que le gouvernement américain cherche à \"exterminer\" Cuba. Son vice-ministre des Affaires étrangères a repris la formule historique \"Patrie ou mort, nous vaincrons\". Cuba a annoncé rompre ses relations diplomatiques avec les États-Unis et fixé aux diplomates américains un délai pour quitter le pays.",
+        "Donald Trump affirme ne pas prévoir de nouvelles frappes dans l'immédiat, tout en menaçant d'une riposte \"bien plus puissante\" si Cuba venait à passer à l'offensive. Washington ne définit pas précisément ce qui constituerait un tel basculement, laissant planer l'incertitude sur la suite.",
+        "Sur le plan régional, les alliés historiques de Cuba en Amérique latine n'ont offert jusqu'ici que des mots de soutien, sans mesure concrète, signe d'un basculement politique du sous-continent vers des gouvernements plus favorables à Washington. À l'inverse, le président colombien Abelardo de la Espriella a dit son soutien \"ferme\" aux frappes américaines, une position minoritaire dans la région. Le Kremlin a dénoncé une \"agression flagrante\" et l'Iran a condamné l'opération, tandis que le Mexique a appelé les États-Unis à renoncer à \"toute action militaire\" contre l'île.",
+        "Position de la France : dans un communiqué du 28 décembre, le Quai d'Orsay a dit sa \"grave préoccupation\" après les frappes américaines et appelé à la désescalade et au dialogue. Sur le réseau X, Emmanuel Macron a qualifié l'opération de violation du droit international et appelé Washington à la retenue, estimant qu'une intervention militaire ne produit jamais le changement que les peuples doivent porter eux-mêmes. En France, la classe politique a largement critiqué l'absence de réaction plus ferme de l'exécutif : Jean-Luc Mélenchon a dénoncé une diplomatie en décalage, Xavier Bertrand a demandé une réunion d'urgence du Conseil de sécurité de l'ONU, tandis que Dominique de Villepin et Raphaël Glucksmann ont réclamé des actes plutôt que des mots. Il s'agit, à notre connaissance, de la position française la plus récente sur ce dossier ; aucune déclaration officielle plus récente n'a été identifiée à ce stade."
       ],
       "essentiel": [
-        "Trump réunit Bukele et Milei à Mar-a-Lago pour afficher la « doctrine Donroe » sur l'hémisphère occidental.",
-        "Rubio négocie « quotidiennement » avec La Havane ; aucune nouvelle frappe annoncée pour l'instant.",
-        "Russie et Chine condamnent l'attaque à l'ONU ; les démocrates américains envisagent une résolution sur les pouvoirs de guerre.",
-        "Macron et le Quai d'Orsay dénoncent une violation du droit international et appellent à la désescalade, sous le feu de critiques internes."
+        "Trois jours après les frappes américaines sur un chantier naval à La Havane, Cuba rompt ses relations diplomatiques avec Washington.",
+        "Díaz-Canel refuse de \"plier\" ; Trump ne prévoit pas de nouvelles frappes immédiates mais menace d'une riposte \"bien plus puissante\".",
+        "Les alliés latino-américains historiques de Cuba se limitent à des mots, signe d'un basculement régional.",
+        "La France a dénoncé le 28 décembre une violation du droit international ; aucune déclaration plus récente identifiée."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 2,
       "rubrique": "GEOPOLITIQUE",
-      "titre": "Ukraine, Royaume-Uni/Chine, Corée du Nord : trois dossiers qui testent les équilibres",
-      "chapeau": "Le dialogue européen avec Moscou reste bloqué, Londres maintient sa fermeté envers Pékin et Pyongyang annonce un nouveau renforcement nucléaire.",
-      "dureeLectureMin": 4,
+      "titre": "Ukraine et Iran : deux trêves fragiles, deux lignes rouges",
+      "chapeau": "En Ukraine, la trêve du Nouvel An s'ouvre dans la défiance après l'échec de celle de Noël. Au Moyen-Orient, Washington évoquerait un retour à des frappes massives contre l'Iran.",
+      "dureeLectureMin": 6,
       "corpsArticle": [
-        "Les tentatives européennes d'ouvrir un dialogue avec la Russie et de s'associer au processus de paix sur l'Ukraine piloté par Washington restent dans l'impasse, en raison d'un désaccord persistant sur le format et le lieu des pourparlers, selon des informations du Financial Times. Les responsables européens refusent de rencontrer leurs homologues russes à Moscou et réclament un terrain neutre, alors que le Kremlin continue d'écarter tout rôle direct de l'Europe dans le format trilatéral qu'il juge déjà acté avec Washington et Kyiv.",
-        "Sur le terrain, Kyiv et Moscou doivent procéder mardi et mercredi à l'échange de 1 400 prisonniers de guerre, une nouvelle étape après les échanges record de la mi-décembre, qui avaient vu plus de 1 000 prisonniers rendus de chaque côté lors de la plus importante opération du genre depuis le début de la guerre.",
-        "Position de la France : Paris n'a pas publié de déclaration distincte sur ce nouveau blocage à ce stade. Le gouvernement français maintient toutefois la ligne défendue par Emmanuel Macron depuis novembre, selon laquelle « le contenu détermine le format » : l'Europe doit d'abord s'accorder sur une position de fond avant de désigner un émissaire unique. Paris avait par ailleurs convoqué, début décembre, le chargé d'affaires de l'ambassade de Russie après la diffusion par Moscou d'une prétendue transcription, jugée fausse par Paris et Londres, d'un échange entre Emmanuel Macron et un interlocuteur britannique.",
-        "Le Parlement britannique a par ailleurs maintenu son refus d'inviter le premier ministre chinois Li Qiang à s'exprimer devant les députés et les pairs le mois prochain, en réponse aux sanctions prises par Pékin contre plusieurs parlementaires britanniques. Ce déplacement, présenté comme la visite la plus significative d'un dirigeant chinois au Royaume-Uni depuis plus d'une décennie, doit néanmoins se tenir, le maire de Manchester Andy Burnham et le roi Charles III étant annoncés pour le recevoir.",
-        "Position de la France : aucune réaction officielle française n'a été identifiée à ce stade sur ce dossier, qui reste pour l'instant d'ordre bilatéral entre Londres et Pékin.",
-        "La Corée du Nord a, de son côté, réaffirmé son intention de renforcer ses forces nucléaires à l'issue d'une réunion plénière de son comité central, sans viser nommément les États-Unis ni la Corée du Sud. Ce raidissement intervient alors que Donald Trump a dit espérer rencontrer Kim Jong Un « l'année prochaine », et que le dirigeant nord-coréen a multiplié ces dernières semaines les signes de rapprochement avec Pékin, où il s'est rendu en visite d'État début décembre.",
-        "Position de la France : aucune réaction officielle française n'a été identifiée à ce stade sur ces derniers développements nord-coréens."
+        "La trêve de Noël entre la Russie et l'Ukraine, censée durer 48 heures, a été suivie de frappes russes sur les infrastructures énergétiques et hydrauliques de la région de Kyiv, environ une heure après son expiration. Ces frappes ont privé d'eau une partie de la rive orientale du Dniepr et coupé le chauffage de plusieurs milliers d'immeubles. Le ministère russe de la Défense affirme avoir visé une installation électrique alimentant la production militaire ukrainienne. Kyiv affirme de son côté avoir recensé plusieurs milliers de violations russes de la trêve, tandis que Moscou accuse l'Ukraine de plusieurs milliers de violations de son côté ; les deux bilans divergent fortement selon les sources.",
+        "Le porte-parole du Kremlin, Dmitri Peskov, a indiqué que Moscou n'avait reçu aucune \"proposition concrète\" pour prolonger la trêve au-delà des trois pauses déjà négociées sous médiation américaine : Noël (24-26 décembre), le Nouvel An (31 décembre-2 janvier) et le Noël orthodoxe (6-8 janvier). La trêve du Nouvel An s'ouvre donc ce soir dans un climat de défiance, le précédent de Noël laissant peu d'illusions sur sa tenue effective.",
+        "Position de la France : le 23 décembre, le Quai d'Orsay a condamné \"avec la plus grande fermeté\" des frappes russes survenues quelques heures avant le début de la trêve de Noël, y voyant la preuve de \"l'absence totale de volonté\" de Moscou de négocier de bonne foi. Le lendemain, la France, l'Allemagne, le Royaume-Uni, l'Italie et la Pologne, aux côtés des présidents du Conseil européen et de la Commission européenne, ont appelé conjointement à un \"cessez-le-feu total et continu\" pour toute la période des fêtes. Un conseiller de la présidence française a indiqué que l'objectif est désormais de prolonger la trêve au-delà du 8 janvier pour ouvrir la voie à un armistice puis à des négociations.",
+        "Au Moyen-Orient, les prix du pétrole remontent sur fond d'informations selon lesquelles Donald Trump envisagerait sérieusement un retour à des frappes militaires de grande ampleur contre l'Iran, dans la continuité des épisodes d'escalade survenus à plusieurs reprises depuis le printemps 2026. Aucun détail précis sur une opération imminente n'a toutefois été confirmé à ce stade.",
+        "Position de la France : aucune réaction officielle française n'a été identifiée à ce stade concernant ces informations spécifiques sur l'Iran. Lors des précédents épisodes d'escalade en 2026, Paris avait systématiquement appelé \"toutes les parties à la retenue et à éviter toute escalade\", mais cette position générale, antérieure, ne saurait être présentée comme une réaction à ce développement du jour."
       ],
       "essentiel": [
-        "Le dialogue Europe-Russie sur l'Ukraine reste bloqué par un désaccord de format et de lieu ; 1 400 prisonniers échangés cette semaine.",
-        "Paris maintient sa doctrine « le contenu détermine le format », sans réaction spécifique au blocage actuel.",
-        "Londres refuse toujours d'inviter Li Qiang devant le Parlement malgré la visite prévue du premier ministre chinois.",
-        "Kim Jong Un annonce un renforcement nucléaire nord-coréen, sans réaction française identifiée."
+        "Des frappes russes ont visé les infrastructures énergétiques de Kyiv moins d'une heure après la fin de la trêve de Noël ; Moscou refuse toute prolongation au-delà des trois pauses déjà prévues.",
+        "La trêve du Nouvel An (31 décembre-2 janvier) s'ouvre dans la défiance.",
+        "La France et quatre partenaires européens réclament un cessez-le-feu \"total et continu\" ; le Quai d'Orsay accuse Moscou de négocier de mauvaise foi.",
+        "Washington évoquerait un retour à des frappes massives contre l'Iran ; aucune réaction française spécifique identifiée à ce stade."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 3,
       "rubrique": "GEOECONOMIE",
-      "titre": "Puces, pharma, pétroliers : la guerre économique se joue sur les chaînes de valeur",
-      "chapeau": "Entre débat sur les subventions chinoises, contrebande de semi-conducteurs et flambée des profits du transport maritime, la rivalité économique mondiale continue de se redessiner.",
-      "dureeLectureMin": 3,
+      "titre": "Cuivre, nickel : la guerre des métaux stratégiques s'intensifie",
+      "chapeau": "Washington confirme une taxe sur le cuivre raffiné importé dès janvier, tandis que l'Indonésie hésite à réduire sa production de nickel pour soutenir les prix.",
+      "dureeLectureMin": 4,
       "corpsArticle": [
-        "Un rapport de l'OCDE affirmant que les entreprises chinoises ont bénéficié, entre 2005 et 2024, d'un soutien public trois à huit fois supérieur à celui de leurs rivales étrangères – principalement via des prêts préférentiels – a suscité une vive réaction à Pékin. Dans le Financial Times, l'analyste Robin Harding relativise toutefois ce diagnostic, estimant que les subventions ne sont en réalité « que le moindre » des leviers dont dispose la Chine pour asseoir son avantage commercial, loin derrière les économies d'échelle, la maîtrise des chaînes de valeur et la politique de change.",
-        "Le commerce illicite de semi-conducteurs continue par ailleurs de structurer la rivalité technologique sino-américaine : une entreprise chinoise, déjà identifiée pour avoir écoulé d'importantes quantités de puces Nvidia introduites en contrebande, utilise désormais cette même puissance financière et de calcul pour bâtir une activité d'intelligence artificielle légitime, illustrant l'imbrication croissante entre marché gris des puces et essor de la tech chinoise.",
-        "Les groupes pharmaceutiques occidentaux ont, de leur côté, engagé 162 milliards de dollars en 2026 pour acquérir les droits de molécules développées en Chine, confirmant le basculement d'une partie de l'innovation thérapeutique mondiale vers des acteurs chinois – une dépendance nouvelle qui fait écho aux débats sur les semi-conducteurs ou les terres rares.",
-        "Dans le transport maritime, les plus grands armateurs de pétroliers s'apprêtent à voir leurs profits doubler en 2026, portés par la flambée des taux de fret liée aux conflits en cours et à des conditions météorologiques difficiles, qui ont réduit l'offre de navires disponibles et permis des niveaux de rentabilité historiques – un indicateur indirect du coût croissant de la fragmentation des routes commerciales et énergétiques mondiales.",
-        "Sur les marchés, le baril de Brent a reculé de plus d'1 % mardi à 88,43 dollars, tandis que l'or se maintenait près de ses records à 3 550 dollars l'once, les investisseurs continuant d'arbitrer entre risque géopolitique accru – Cuba, Ukraine, mer Rouge – et perspectives de taux d'intérêt aux États-Unis, où la Réserve fédérale doit publier mardi les minutes de sa dernière réunion."
+        "L'administration Trump a confirmé l'imposition d'un droit de douane de 15 % sur les importations de cuivre raffiné, qui doit entrer en vigueur en janvier 2027. Cette mesure constitue la première étape d'un dispositif progressif annoncé depuis l'été 2025, qui doit porter ce taux à 30 % en 2028, et prolonge une précédente taxe de 50 % déjà appliquée aux produits semi-finis en cuivre. Les cours du métal ont bondi à l'annonce.",
+        "Les États-Unis importent massivement du cuivre raffiné : sur les huit premiers mois de 2026, ces importations ont atteint 17,1 milliards de dollars, plus de trois fois leur niveau sur la même période de 2024. La mesure vise à reconstituer une capacité de raffinage domestique jugée insuffisante, mais elle risque, à court terme, de tendre encore davantage les chaînes d'approvisionnement et de renchérir les prix sur le marché intérieur américain, le temps que de nouvelles capacités de fonderie se mettent en place.",
+        "En Asie du Sud-Est, l'Indonésie, premier producteur mondial de nickel, se trouve confrontée à un choix qualifié de \"difficile\" par les analystes : réduire ses quotas de production pour soutenir des prix durablement bas, au risque de pénaliser les investisseurs qui ont engagé des milliards de dollars dans des capacités de transformation locales ces dernières années. Le nickel est un métal stratégique pour les batteries de véhicules électriques, ce qui place cet arbitrage au cœur des rivalités industrielles entre la Chine, qui domine largement la transformation du nickel indonésien, et les producteurs occidentaux cherchant à diversifier leurs sources d'approvisionnement."
       ],
       "essentiel": [
-        "L'OCDE pointe les subventions publiques chinoises, mais un décryptage du FT relativise leur poids réel dans l'avantage commercial de Pékin.",
-        "Une entreprise liée à la contrebande de puces Nvidia se reconvertit dans l'IA légitime, signe de l'enchevêtrement tech/marché gris.",
-        "162 milliards de dollars engagés en 2026 par la pharma occidentale pour des molécules chinoises.",
-        "Les profits des pétroliers vont doubler en 2026, portés par les conflits et la rareté des navires."
+        "Washington confirme un droit de douane de 15 % sur le cuivre raffiné dès janvier 2027, qui doit grimper à 30 % en 2028.",
+        "Les cours du cuivre bondissent ; les États-Unis cherchent à relocaliser une capacité de raffinage très dépendante des importations.",
+        "L'Indonésie, premier producteur mondial de nickel, hésite sur des quotas de réduction de production pour soutenir les prix.",
+        "Ces arbitrages pèsent sur des investisseurs ayant engagé des milliards dans des capacités de transformation essentielles aux chaînes batteries/VE."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 4,
       "rubrique": "FRANCE",
-      "titre": "Budget, fiscalité, télécoms : la France solde l'année sous tension",
-      "chapeau": "Entre bras de fer budgétaire, aides de fin d'année et bouleversements dans les télécoms, l'actualité intérieure reste dense à l'approche du Nouvel An.",
-      "dureeLectureMin": 2,
+      "titre": "Budget 2027 bouclé, sécurité renforcée pour le réveillon",
+      "chapeau": "Les budgets de l'État et de la Sécurité sociale pour 2027 sont définitivement adoptés depuis le 18 décembre, tandis que les forces de l'ordre se déploient ce soir pour la nuit de la Saint-Sylvestre.",
+      "dureeLectureMin": 3,
       "corpsArticle": [
-        "Le débat budgétaire continue de dominer l'actualité politique française. Le Premier ministre Sébastien Lecornu avait envisagé, début décembre, de recourir à l'article 49.3 pour faire adopter le projet de loi de financement de la Sécurité sociale, engageant la responsabilité de son gouvernement sur ce texte sensible, dans un contexte de tensions persistantes sur la trajectoire des finances publiques et la hausse annoncée de certains prélèvements, dont celui sur les carburants.",
-        "Plusieurs mesures entrent en vigueur ou se poursuivent en cette fin d'année : la prime de Noël, versée automatiquement depuis le 15 décembre à plus de deux millions de foyers modestes, et une série d'ajustements fiscaux qui doivent modifier, dès 2027, le calcul de l'impôt sur le revenu pour de nombreux particuliers.",
-        "Dans les télécommunications, la disparition de la marque Free Mobile au profit d'une offre unifiée, actée depuis le 1er décembre, continue de produire ses effets pour les 15,9 millions de forfaits concernés, entre interrogations des abonnés et ajustements commerciaux.",
-        "Sur le plan judiciaire, la condamnation de Nicolas Sarkozy continue d'alimenter la vie politique, l'ancien conseiller Henri Guaino étant récemment revenu sur ce dossier, dans un climat où plusieurs responsables de droite dénoncent une instrumentalisation de la justice, tandis que d'autres y voient la confirmation d'un principe d'égalité devant la loi.",
-        "Enfin, côté météo, après des fêtes de Noël sans neige dans la majeure partie du pays, Météo-France annonce un retour de précipitations neigeuses en plaine dans plusieurs départements pour le réveillon du 31 décembre."
+        "Le budget de l'État et celui de la Sécurité sociale pour 2027 ont été définitivement adoptés le 18 décembre, après que le gouvernement de Sébastien Lecornu a engagé sa responsabilité pour les faire passer sans vote d'approbation à l'Assemblée nationale, et après le rejet des dernières motions de censure déposées contre lui. L'exécutif vise un déficit public ramené à 5 % du produit intérieur brut, contre 5,4 % attendus pour 2026, et un déficit de la Sécurité sociale réduit à 13,7 milliards d'euros, contre 23,1 milliards en 2026. Les prévisions de croissance ont par ailleurs été révisées à la baisse, à 0,2 % pour 2026 et 0,5 % pour 2027.",
+        "Pour la nuit de la Saint-Sylvestre, le ministère de l'Intérieur déploie un dispositif de sécurité comparable à celui des années précédentes, de l'ordre de plusieurs dizaines de milliers de policiers et de gendarmes sur l'ensemble du territoire, avec une concentration particulière à Paris et en petite couronne. Ce dispositif s'inscrit dans un contexte de vigilance renforcée, sur fond de tensions internationales vives cette semaine."
       ],
       "essentiel": [
-        "Budget 2027 : Lecornu avait envisagé un recours au 49.3 sur le financement de la Sécurité sociale.",
-        "Prime de Noël versée automatiquement depuis le 15 décembre à plus de deux millions de foyers.",
-        "Fin de la marque Free Mobile : 15,9 millions de forfaits concernés par la bascule.",
-        "Neige attendue en plaine pour le réveillon du 31 décembre après des fêtes sans neige."
+        "Les budgets 2027 de l'État et de la Sécurité sociale sont définitivement adoptés depuis le 18 décembre, via un engagement de responsabilité du gouvernement.",
+        "Objectif : un déficit public ramené à 5 % du PIB ; croissance attendue à seulement 0,5 % en 2027.",
+        "Dispositif de sécurité renforcé ce soir pour le réveillon du Nouvel An sur tout le territoire."
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 5,
       "rubrique": "REGARD_DIPLOMATE",
-      "titre": "Le retour des « sphères d'influence »",
-      "chapeau": "Un regard éditorial sur ce que la crise cubaine et l'enlisement ukrainien disent de la grammaire de puissance contemporaine.",
-      "dureeLectureMin": 2,
+      "titre": "Déclarer n'est pas agir",
+      "chapeau": "Un regard éditorial sur l'actualité de la semaine, présenté comme un point de vue et non comme un fait établi.",
+      "dureeLectureMin": 3,
       "corpsArticle": [
-        "Ce qui frappe, dans la crise cubaine comme dans l'enlisement du dossier ukrainien, c'est le retour en force d'un vocabulaire que l'on croyait daté : celui des « sphères d'influence ». En rhabillant la doctrine Monroe de 1823 sous l'appellation informelle de « doctrine Donroe », Washington ne cherche pas seulement à justifier une action militaire ponctuelle ; il réaffirme une conception du monde où la proximité géographique vaut titre de propriété stratégique. Cette logique n'est pas l'apanage américain : le refus russe d'un format « élargi » pour les discussions sur l'Ukraine, ou l'insistance chinoise sur la souveraineté cubaine comme principe absolu – rarement invoqué avec la même constance pour ses propres marges –, relèvent de la même grammaire de puissance, où le droit international sert tour à tour d'arme rhétorique et d'habillage commode.",
-        "Pour des puissances moyennes comme la France, le dilemme reste constant : comment peser sans moyens de coercition comparables ? La ligne adoptée par Paris sur Cuba – condamnation verbale, appel à la désescalade, saisine onusienne – illustre les limites d'une diplomatie qui mise sur le droit et la parole quand d'autres misent sur le fait accompli. Ce n'est, à nos yeux, ni une faiblesse en soi ni une vertu automatique : c'est un pari, celui que la répétition des principes finisse, à défaut de les faire respecter dans l'instant, par peser sur la légitimité de long terme des acteurs qui les violent. L'histoire diplomatique offre autant d'exemples de ce pari payant que de cas où il n'aura servi qu'à consigner, après coup, le sens de la justice du côté des vaincus du moment."
+        "Cette dernière semaine de l'année illustre un écart désormais familier en diplomatie : celui entre la déclaration et l'effet. La France a condamné les frappes sur Cuba comme une violation du droit international, elle a dénoncé l'\"absence totale de volonté\" de Moscou de négocier de bonne foi, et l'Union européenne, aux côtés de cinq capitales, a réclamé un cessez-le-feu \"total et continu\" en Ukraine - et pourtant, dans aucun de ces trois dossiers, la parole européenne n'a, à ce stade, changé le cours des événements. Ce constat n'est pas celui d'une impuissance totale : la diplomatie déclaratoire fixe des repères juridiques, nourrit une mémoire collective des engagements pris et prépare parfois des recours ultérieurs, devant une instance internationale ou dans une négociation future. Mais elle ne doit jamais être confondue, dans la lecture qu'on en fait, avec un levier d'action immédiate.",
+        "Le mot que la Financial Times retient pour résumer 2026, \"puissance moyenne\", dit la même chose autrement : un monde qui s'organise de plus en plus autour de deux pôles, Washington et Pékin, où les pays de rang intermédiaire - la France comme l'Indonésie, le Brésil comme la Turquie - cherchent des alliances et de l'influence sans disposer, seuls, des moyens de contraindre les grandes puissances. Pour qui étudie la diplomatie, la leçon de cette fin d'année n'est donc pas de mesurer la fermeté d'un communiqué à ses adjectifs, mais de se demander systématiquement ce qu'il engage concrètement : une sanction, une convocation d'ambassadeur, un vote au Conseil de sécurité, ou seulement un mot. C'est ce point de vue éditorial, et lui seul, qui est proposé ici : un principe de lecture, non un fait établi."
       ],
       "essentiel": [
-        "La crise cubaine ravive le vocabulaire des « sphères d'influence », partagé par Washington, Moscou et Pékin selon les dossiers.",
-        "Point de vue éditorial : la diplomatie du droit et de la parole, choisie par Paris, est un pari sur la légitimité de long terme, non une garantie immédiate."
+        "Point de vue : la diplomatie déclaratoire (condamnations, communiqués) ne doit pas être confondue avec un levier d'action immédiate.",
+        "Le concept de \"puissance moyenne\" (FT) éclaire la position d'acteurs comme la France dans un monde organisé autour de deux pôles, Washington et Pékin.",
+        "Grille de lecture proposée : toujours vérifier ce qu'une déclaration diplomatique engage concrètement."
       ],
       "signature": "L'éditorial du Diplomate"
     }
