@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Le Diplomate</title>
+<meta name="claude:search" content="Revue de presse diplomatique quotidienne en français, style broadsheet papier, avec cinq rubriques (Une, Géopolitique, Géoéconomie, France, éditorial) et un bouton d'écoute audio. Ressemble à une lettre d'information de politique étrangère ou à un journal imprimé numérisé.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#f3ecd9;
+    --paper-2:#eae1c9;
+    --ink:#241f17;
+    --ink-soft:#4b4435;
+    --rule:#cbbf9e;
+    --accent:#8a1f11;
+    --accent-ink:#fbeee9;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --paper:#171310;
+      --paper-2:#1f1a15;
+      --ink:#eee5d3;
+      --ink-soft:#c9bfa9;
+      --rule:#4a4234;
+      --accent:#e2694f;
+      --accent-ink:#241109;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"]{
+    --paper:#171310;
+    --paper-2:#1f1a15;
+    --ink:#eee5d3;
+    --ink-soft:#c9bfa9;
+    --rule:#4a4234;
+    --accent:#e2694f;
+    --accent-ink:#241109;
+    color-scheme: dark;
+  }
+
+  *{box-sizing:border-box;}
+  body{
+    background: var(--paper);
+    background-image:
+      radial-gradient(ellipse at top left, rgba(0,0,0,0.035), transparent 60%),
+      repeating-linear-gradient(0deg, rgba(0,0,0,0.018) 0px, rgba(0,0,0,0.018) 1px, transparent 1px, transparent 3px);
+    color: var(--ink);
+    font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  .sheet{
+    max-width: 680px;
+    margin: 0 auto;
+    padding-block: 28px 64px;
+  }
+
+  .masthead{
+    text-align:center;
+    padding-bottom: 18px;
+    border-bottom: 3px solid var(--ink);
+  }
+  .masthead .eyebrow{
+    font-family:"IBM Plex Mono", monospace;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  .masthead h1{
+    font-family:"Fraunces", Georgia, serif;
+    font-weight: 700;
+    font-size: clamp(2.6rem, 9vw, 4rem);
+    letter-spacing: 0.01em;
+    margin: 6px 0 10px;
+    line-height: 0.95;
+  }
+  .dateline{
+    display:flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-family:"IBM Plex Mono", monospace;
+    font-size: 11.5px;
+    letter-spacing: 0.04em;
+    color: var(--ink-soft);
+    padding-top: 6px;
+    text-transform: uppercase;
+  }
+
+  .listen-row{
+    display:flex;
+    justify-content:center;
+    margin: 16px 0 6px;
+  }
+  .listen-btn{
+    font-family:"IBM Plex Mono", monospace;
+    font-size: 12.5px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent-ink);
+    background: var(--accent);
+    border: none;
+    border-radius: 999px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: transform 0.15s ease, opacity 0.15s ease;
+  }
+  .listen-btn:hover{ opacity:0.9; }
+  .listen-btn:active{ transform: scale(0.97); }
+  .listen-btn[data-state="speaking"]{ background: var(--ink); }
+  .listen-status{
+    font-family:"IBM Plex Mono", monospace;
+    font-size: 10.5px;
+    color: var(--ink-soft);
+    text-align:center;
+    min-height: 14px;
+    margin-top: 6px;
+  }
+
+  article{
+    padding-top: 30px;
+    padding-bottom: 26px;
+    border-bottom: 1px solid var(--rule);
+  }
+  article:last-of-type{ border-bottom: none; }
+
+  .rubrique{
+    font-family:"IBM Plex Mono", monospace;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent);
+    display:flex;
+    align-items:center;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  .rubrique::after{
+    content:"";
+    flex:1;
+    height:1px;
+    background: var(--rule);
+  }
+
+  h2.titre{
+    font-family:"Fraunces", Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(1.5rem, 5.4vw, 2.05rem);
+    line-height: 1.12;
+    margin: 0 0 10px;
+    text-wrap: balance;
+  }
+  p.chapeau{
+    font-family:"Fraunces", Georgia, serif;
+    font-style: italic;
+    font-weight: 500;
+    font-size: 1.07rem;
+    line-height: 1.5;
+    color: var(--ink-soft);
+    margin: 0 0 16px;
+    max-width: 65ch;
+  }
+  .meta-row{
+    font-family:"IBM Plex Mono", monospace;
+    font-size: 10.5px;
+    color: var(--ink-soft);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 16px;
+  }
+
+  .corps p{
+    font-size: 1.04rem;
+    line-height: 1.68;
+    margin: 0 0 1em;
+    max-width: 65ch;
+  }
+  .corps p:first-of-type::first-letter{
+    font-family:"Fraunces", Georgia, serif;
+    font-weight: 700;
+    font-size: 3.1em;
+    line-height: 0.82;
+    float:left;
+    padding-right: 7px;
+    padding-top: 2px;
+    color: var(--accent);
+  }
+  .corps p strong.position-tag{
+    font-family:"IBM Plex Mono", monospace;
+    font-weight:500;
+    font-style:normal;
+    letter-spacing: 0.02em;
+    color: var(--accent);
+  }
+
+  .essentiel{
+    margin-top: 20px;
+    background: var(--paper-2);
+    border-left: 3px solid var(--accent);
+    padding: 14px 18px;
+    max-width: 65ch;
+  }
+  .essentiel .label{
+    font-family:"IBM Plex Mono", monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 8px;
+    display:block;
+  }
+  .essentiel ul{
+    margin:0;
+    padding-left: 1.1em;
+  }
+  .essentiel li{
+    font-family:"Source Serif 4", serif;
+    font-size: 0.93rem;
+    line-height: 1.5;
+    margin-bottom: 6px;
+  }
+  .essentiel li:last-child{ margin-bottom:0; }
+
+  .signature{
+    margin-top: 16px;
+    font-family:"IBM Plex Mono", monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+
+  footer{
+    text-align:center;
+    padding-top: 26px;
+    font-family:"IBM Plex Mono", monospace;
+    font-size: 10px;
+    color: var(--ink-soft);
+    letter-spacing: 0.06em;
+  }
+
+  @media (prefers-reduced-motion: no-preference){
+    article{ animation: rise 0.5s ease backwards; }
+    article:nth-of-type(1){ animation-delay: 0.02s; }
+    article:nth-of-type(2){ animation-delay: 0.06s; }
+    article:nth-of-type(3){ animation-delay: 0.1s; }
+    article:nth-of-type(4){ animation-delay: 0.14s; }
+    article:nth-of-type(5){ animation-delay: 0.18s; }
+    @keyframes rise{ from{ opacity:0; transform: translateY(6px);} to{ opacity:1; transform:none; } }
+  }
+</style>
+
+<div class="sheet">
+  <div class="masthead">
+    <div class="eyebrow">Revue de presse diplomatique &middot; édition quotidienne</div>
+    <h1>Le Diplomate</h1>
+    <div class="dateline">
+      <span id="meta-date">Samedi 2 janvier 2027</span>
+      <span id="meta-numero">N&deg; 87</span>
+    </div>
+  </div>
+
+  <div class="listen-row">
+    <button class="listen-btn" id="listenBtn" data-state="idle" aria-pressed="false">&#128266; &Eacute;couter l'&eacute;dition</button>
+  </div>
+  <div class="listen-status" id="listenStatus">&nbsp;</div>
+
+  <main id="articles">
+
+    <article data-rubrique="UNE">
+      <div class="rubrique">À la une</div>
+      <h2 class="titre">Le Moyen-Orient replonge dans la guerre : nouvelles frappes américano-israéliennes sur l'Iran</h2>
+      <p class="chapeau">Washington et Tel-Aviv ont lancé le 1er janvier une vague de frappes massives contre l'Iran, visant sites stratégiques et hauts responsables. Téhéran affirme avoir riposté contre des cibles américaines et israéliennes, faisant à nouveau planer la menace d'un embrasement régional.</p>
+      <div class="meta-row">6 min de lecture &middot; Par la rédaction du Diplomate</div>
+      <div class="corps">
+        <p>Le 1er janvier, les forces américaines et israéliennes ont lancé une nouvelle campagne de frappes contre l'Iran, mêlant tirs de missiles, frappes aériennes et drones. Donald Trump a présenté l'opération comme une réponse à ce qu'il a qualifié de « conduite de plus en plus provocatrice » de Téhéran. Plusieurs médias, dont CNN et Al Jazeera, rapportent que les frappes ont visé des sites soupçonnés d'abriter des programmes d'armes chimiques ainsi que des installations nucléaires, notamment le site souterrain de Pickaxe Mountain, dans la province d'Ispahan, que Washington avait déjà visé lors de précédentes campagnes depuis le début de 2026.</p>
+        <p>Selon plusieurs sources de presse, l'opération aurait également visé des responsables de haut rang, certains médias évoquant une tentative d'assassinat contre le dirigeant suprême iranien Mojtaba Khamenei, information non confirmée de façon indépendante et dont le sort demeure, à l'heure de la rédaction de cette édition, incertain. Les agences de presse continuent de faire état de versions divergentes sur l'ampleur exacte des cibles touchées et sur le bilan humain, ce qui invite à la prudence sur ces premiers éléments.</p>
+        <p>Téhéran a annoncé avoir engagé des « frappes lourdes et dévastatrices » contre des cibles américaines et israéliennes. Les Gardiens de la révolution affirment avoir visé des bases américaines dans le Golfe, tandis que l'Arabie saoudite dit avoir intercepté cinq missiles tirés depuis le territoire iranien. Donald Trump a averti Téhéran que toute frappe contre des infrastructures énergétiques régionales entraînerait, selon ses mots, la destruction de l'ensemble des infrastructures du régime.</p>
+        <p>Cette nouvelle escalade s'inscrit dans un conflit plus large engagé depuis le début de l'année 2026 autour du programme nucléaire iranien, ponctué de plusieurs vagues de frappes et de ripostes. Sur le plan intérieur américain, la Financial Times souligne que le président Trump assume ce regain de confrontation en dépit d'une opinion publique majoritairement opposée à une implication prolongée, à quelques jours de l'arrivée des démocrates à la tête du Congrès.</p>
+        <p>Conséquence immédiate de cette flambée de tensions, le Royaume-Uni a de nouveau retiré son personnel diplomatique de Téhéran, évoquant le risque de nouvelles frappes américaines. Les prix du pétrole ont grimpé dans l'anticipation d'une poursuite des hostilités, selon la Financial Times.</p>
+        <p><strong class="position-tag">Position de la France :</strong> aucune réaction officielle française spécifique à cette nouvelle vague de frappes du 1er janvier n'a pu être identifiée à l'heure de la rédaction de cette édition. Lors des précédents épisodes du conflit en 2026, Paris avait constamment appelé, par la voix de l'Élysée et du Quai d'Orsay, à la retenue de toutes les parties et à éviter toute escalade incontrôlée, tout en se disant prêt à participer à la défense des pays du Golfe en cas de demande de leur part. Il n'est pas possible, à ce stade, d'affirmer que cette position a été réitérée pour cet épisode précis.</p>
+      </div>
+      <div class="essentiel">
+        <span class="label">L'essentiel</span>
+        <ul>
+          <li>Frappes américano-israéliennes massives sur l'Iran le 1er janvier, visant sites stratégiques et hauts responsables</li>
+          <li>Téhéran affirme avoir riposté contre des cibles américaines et saoudiennes ; bilan et détails encore incertains</li>
+          <li>Le Royaume-Uni retire à nouveau ses diplomates de Téhéran, les prix du pétrole remontent</li>
+          <li>Aucune réaction officielle française identifiée à ce stade pour cet épisode précis</li>
+        </ul>
+      </div>
+    </article>
+
+    <article data-rubrique="GEOPOLITIQUE">
+      <div class="rubrique">Géopolitique</div>
+      <h2 class="titre">Cuba, Venezuela : l'Amérique latine et les Caraïbes sous la pression de Washington</h2>
+      <p class="chapeau">Au-delà de l'Iran, deux dossiers occupent la diplomatie américaine dans l'hémisphère occidental : la contestation persistante autour des frappes contre Cuba, et la gestion de l'après-Maduro au Venezuela.</p>
+      <div class="meta-row">5 min de lecture &middot; Par la rédaction du Diplomate</div>
+      <div class="corps">
+        <p>Les frappes américaines du 28 décembre contre des installations attribuées à un programme de drones et de missiles cubain continuent de susciter la controverse. La Maison Blanche a présenté l'opération, menée par le Commandement Sud, comme la neutralisation d'une menace militaire émergente au large des côtes américaines, Donald Trump invoquant explicitement la doctrine Monroe. Le secrétaire à la Défense Pete Hegseth a affirmé disposer de renseignements sur un programme clandestin d'assemblage et de test de drones d'attaque à Cuba.</p>
+        <p>Plusieurs experts en sécurité et des élus américains, dont le représentant démocrate Gregory Meeks, contestent la réalité ou l'ampleur de la menace invoquée et qualifient l'opération d'illégale, faute d'autorisation du Congrès. La Havane dément disposer d'un tel programme. Le secrétaire d'État Marco Rubio doit être auditionné le 27 janvier par la commission des Affaires étrangères du Sénat, où les justifications de l'administration seront examinées.</p>
+        <p><strong class="position-tag">Position de la France :</strong> le 28 décembre, Emmanuel Macron a dénoncé sur les réseaux sociaux une action menée en violation du droit international et appelé les États-Unis à la retenue, rappelant que l'ingérence militaire ne produit jamais le changement que seuls les peuples peuvent mener pour eux-mêmes. Le Quai d'Orsay a de son côté fait état d'une « grave préoccupation » et plaidé pour la désescalade, la retenue et le dialogue. Cette position a suscité des critiques politiques internes, certains responsables, dont Dominique de Villepin et Jean-Luc Mélenchon, jugeant la réaction du gouvernement trop prudente.</p>
+        <p>Au Venezuela, la situation reste marquée par les suites de la capture de Nicolás Maduro par les forces américaines le 3 janvier 2026. La vice-présidente Delcy Rodríguez, devenue présidente par intérim, dirige un pouvoir où l'appareil du parti au pouvoir reste largement en place, tandis que l'opposition dénonce une atmosphère toujours « très autoritaire ». L'Assemblée nationale vénézuélienne a approuvé un budget 2027 en hausse de 39 % par rapport à l'année précédente, signe d'une tentative de normalisation économique, alors que des élections sont espérées par Washington d'ici 2027 ou 2028.</p>
+        <p><strong class="position-tag">Position de la France :</strong> aucune réaction officielle française n'a pu être identifiée concernant l'évolution récente de la situation vénézuélienne.</p>
+      </div>
+      <div class="essentiel">
+        <span class="label">L'essentiel</span>
+        <ul>
+          <li>Frappes du 28 décembre contre Cuba : controverse persistante sur la réalité de la menace invoquée, audition de Rubio prévue le 27 janvier</li>
+          <li>France : Macron et le Quai d'Orsay ont dénoncé une violation du droit international et appelé à la désescalade</li>
+          <li>Venezuela : transition post-Maduro sous Delcy Rodríguez, budget 2027 en forte hausse, élections espérées en 2027-2028</li>
+          <li>Aucune réaction officielle française identifiée sur le dossier vénézuélien</li>
+        </ul>
+      </div>
+    </article>
+
+    <article data-rubrique="GEOECONOMIE">
+      <div class="rubrique">Géoéconomie</div>
+      <h2 class="titre">Guerre commerciale et minéraux critiques : Washington durcit le ton face au Canada et à la Chine</h2>
+      <p class="chapeau">Nouvelle salve tarifaire contre le Canada, difficultés du programme américain de stockage de minéraux critiques, et perspectives économiques mondiales assombries pour 2027 : la géoéconomie reste dominée par l'agenda commercial de Washington.</p>
+      <div class="meta-row">5 min de lecture &middot; Par la rédaction du Diplomate</div>
+      <div class="corps">
+        <p>La Financial Times rapporte que Donald Trump s'apprête à frapper les automobiles canadiennes d'un droit de douane de 35 %, une nouvelle escalade dans la guerre commerciale qui oppose Washington à Ottawa depuis 2025. Cette annonce s'ajoute à une série de mesures tarifaires imposées au Canada depuis juillet 2025, date à laquelle un premier relèvement à 35 % avait déjà touché une large part des importations canadiennes, à l'exception des biens couverts par l'accord USMCA. Des droits spécifiques de 50 % sur certains biens canadiens liés au secteur automobile avaient également été introduits à l'été 2026.</p>
+        <p>Le programme américain de stockage stratégique de minéraux critiques, baptisé « Project Vault » et doté d'environ 12 milliards de dollars, peine à conclure des accords d'importation significatifs, selon la Financial Times. Conçu comme un partenariat public-privé distinct du stock de défense national, ce programme vise à sécuriser l'approvisionnement américain en minéraux listés comme critiques par l'agence géologique américaine. Des analystes, notamment du Center for Strategic and International Studies et du Columbia's Center on Global Energy Policy, relèvent une tension de fond : faute d'alternatives suffisantes, une partie des approvisionnements continuerait de transiter par la Chine, ce qui limiterait la portée stratégique de l'initiative face à Pékin.</p>
+        <p>Sur le plan macroéconomique, la Financial Times évoque un « mur d'inquiétudes » pour les marchés en 2027, citant l'inflation, l'essor de l'automatisation et l'endettement comme principaux facteurs de risque pour une année qui pourrait s'avérer, selon plusieurs analystes cités, terne voire compliquée pour les investisseurs.</p>
+      </div>
+      <div class="essentiel">
+        <span class="label">L'essentiel</span>
+        <ul>
+          <li>Nouveau droit de douane de 35 % annoncé par Washington sur les automobiles canadiennes</li>
+          <li>Le programme américain « Project Vault » (12 Md$) peine à sécuriser ses importations de minéraux critiques</li>
+          <li>Une partie des approvisionnements resterait dépendante de la Chine malgré l'objectif affiché de s'en affranchir</li>
+          <li>Les marchés entrent dans 2027 avec un « mur d'inquiétudes » : inflation, automatisation, endettement</li>
+        </ul>
+      </div>
+    </article>
+
+    <article data-rubrique="FRANCE">
+      <div class="rubrique">France</div>
+      <h2 class="titre">Budget 2027 : le tournant fiscal entre en vigueur, sur fond de survie politique du gouvernement</h2>
+      <p class="chapeau">Définitivement adopté à l'Assemblée nationale après sept recours au 49.3, le budget 2027 entre en application avec son lot de hausses ciblées d'impôts, tandis que la séquence politique de fin d'année laisse le gouvernement Lecornu en sursis.</p>
+      <div class="meta-row">4 min de lecture &middot; Par la rédaction du Diplomate</div>
+      <div class="corps">
+        <p>Le projet de loi de finances pour 2027 a été définitivement adopté par l'Assemblée nationale le 18 décembre dernier, au terme d'un parcours parlementaire mouvementé marqué par sept recours à l'article 49.3 et deux motions de censure, toutes deux rejetées grâce à l'abstention du Rassemblement national. Le texte, transmis au Conseil constitutionnel pour examen de conformité, devait être publié au Journal officiel avant le 31 décembre pour s'appliquer dès le 1er janvier 2027.</p>
+        <p>Le gouvernement de Sébastien Lecornu avait écarté toute hausse généralisée de l'impôt sur le revenu, mais le texte comporte plusieurs mesures ciblées : réduction de l'abattement fiscal sur les pensions de retraite, ramené d'environ 4 500 à 3 000 euros, fiscalisation de certaines indemnités liées aux arrêts maladie de longue durée, et revalorisation du barème de l'impôt sur le revenu de 2,2 % pour tenir compte de l'inflation. Des organisations patronales, dont le Medef, ont dénoncé un alourdissement des impôts et charges pesant sur les entreprises, évalué à environ 20 milliards d'euros.</p>
+        <p>Sur le plan social, le chèque énergie doit être versé aux ménages éligibles dès janvier 2027, et les pensions de retraite ont été revalorisées au 1er janvier. Sur le plan politique, la séquence budgétaire laisse un gouvernement fragilisé mais maintenu en fonction, dans un climat déjà marqué par les spéculations sur l'élection présidentielle de 2027, où plusieurs personnalités, dont François Bayrou et Dominique de Villepin, laissent planer l'hypothèse d'une candidature.</p>
+      </div>
+      <div class="essentiel">
+        <span class="label">L'essentiel</span>
+        <ul>
+          <li>Budget 2027 définitivement adopté le 18 décembre après sept 49.3, examiné par le Conseil constitutionnel</li>
+          <li>Hausses ciblées : abattement retraite réduit, fiscalisation de certains arrêts maladie, barème revalorisé de 2,2 %</li>
+          <li>Chèque énergie versé dès janvier, pensions revalorisées au 1er janvier</li>
+          <li>Gouvernement Lecornu maintenu grâce à l'abstention du RN, dans un climat pré-présidentielle 2027</li>
+        </ul>
+      </div>
+    </article>
+
+    <article data-rubrique="REGARD_DIPLOMATE">
+      <div class="rubrique">Le regard du diplomate</div>
+      <h2 class="titre">La tentation du fait accompli</h2>
+      
+      <div class="meta-row">3 min de lecture &middot; L'éditorial du Diplomate</div>
+      <div class="corps">
+        <p>Trois dossiers de cette édition, l'Iran, Cuba et, dans une moindre mesure, le Venezuela, partagent un même ressort : le recours à la force militaire justifié a posteriori, souvent par une doctrine ancienne réactivée plutôt que par un mandat international construit en amont. La doctrine Monroe invoquée pour Cuba, comme les frappes préventives répétées contre l'Iran, illustrent une diplomatie qui agit d'abord et explique ensuite, reléguant le droit international et les instances multilatérales au rang de chambre d'enregistrement plutôt que d'arbitre. Ce schéma n'est pas nouveau dans l'histoire des relations internationales, mais sa répétition rapprochée, sur plusieurs théâtres distincts en l'espace de quelques mois, interroge sur l'érosion progressive du coût politique et diplomatique que représentait, autrefois, le franchissement de ce seuil.</p>
+        <p>Face à cette dynamique, la posture française d'appel systématique à la « retenue » et à la « désescalade » peut sembler, à certains, en décalage avec l'urgence des situations. Elle correspond pourtant à un registre classique de diplomatie de puissance moyenne : ne pas endosser l'action, sans pour autant rompre les canaux de dialogue avec son auteur. Ce choix, qui relève ici d'une lecture éditoriale et non d'un constat établi, a un prix, celui d'une visibilité diplomatique modeste face à des crises où l'attention se polarise sur les seuls acteurs de la force. Mais il préserve, pour l'avenir, une capacité de médiation que l'alignement inconditionnel, dans un sens comme dans l'autre, tendrait à dissoudre.</p>
+      </div>
+      <div class="essentiel">
+        <span class="label">L'essentiel</span>
+        <ul>
+          <li>Un même ressort relie Iran, Cuba et Venezuela : l'action militaire justifiée après coup par une doctrine réactivée</li>
+          <li>La répétition de ces précédents interroge sur l'érosion du coût politique du franchissement de ce seuil</li>
+          <li>La retenue diplomatique française, lecture éditoriale : visibilité modeste mais capacité de médiation préservée</li>
+        </ul>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    Le Diplomate &middot; revue de presse g&eacute;n&eacute;r&eacute;e automatiquement &agrave; usage d'&eacute;tudes de diplomatie &middot; sources publiques
+  </footer>
+</div>
+
+<script>
+(function(){
+  'use strict';
+  var btn = document.getElementById('listenBtn');
+  var status = document.getElementById('listenStatus');
+  var synth = window.speechSynthesis;
+
+  if (!synth) {
+    btn.textContent = 'Lecture audio indisponible';
+    btn.disabled = true;
+    return;
+  }
+
+  function collectText(){
+    var parts = [];
+    document.querySelectorAll('#articles article').forEach(function(art){
+      var rub = art.querySelector('.rubrique');
+      var titre = art.querySelector('.titre');
+      var chapeau = art.querySelector('.chapeau');
+      if (rub) parts.push(rub.textContent.trim() + '.');
+      if (titre) parts.push(titre.textContent.trim() + '.');
+      if (chapeau) parts.push(chapeau.textContent.trim());
+      art.querySelectorAll('.corps p').forEach(function(p){
+        parts.push(p.textContent.trim());
+      });
+      var essentielItems = art.querySelectorAll('.essentiel li');
+      if (essentielItems.length){
+        parts.push("L'essentiel.");
+        essentielItems.forEach(function(li){ parts.push(li.textContent.trim()); });
+      }
+    });
+    return parts;
+  }
+
+  var queue = [];
+  var idx = 0;
+  var state = 'idle';
+
+  function setState(s){
+    state = s;
+    btn.setAttribute('data-state', s);
+    if (s === 'idle'){
+      btn.textContent = '\uD83D\uDD0A \u00C9couter l\u2019\u00E9dition';
+      btn.setAttribute('aria-pressed', 'false');
+      status.textContent = ' ';
+    } else if (s === 'speaking'){
+      btn.textContent = '\u23F8 Pause';
+      btn.setAttribute('aria-pressed', 'true');
+    } else if (s === 'paused'){
+      btn.textContent = '\u25B6 Reprendre';
+      btn.setAttribute('aria-pressed', 'true');
+    }
+  }
+
+  function speakNext(){
+    if (idx >= queue.length){
+      setState('idle');
+      idx = 0;
+      return;
+    }
+    var utt = new SpeechSynthesisUtterance(queue[idx]);
+    utt.lang = 'fr-FR';
+    utt.rate = 1.0;
+    status.textContent = 'Paragraphe ' + (idx + 1) + ' / ' + queue.length;
+    utt.onend = function(){
+      idx++;
+      speakNext();
+    };
+    utt.onerror = function(){
+      idx++;
+      speakNext();
+    };
+    synth.speak(utt);
+  }
+
+  btn.addEventListener('click', function(){
+    try {
+      if (state === 'idle'){
+        queue = collectText();
+        idx = 0;
+        synth.cancel();
+        setState('speaking');
+        speakNext();
+      } else if (state === 'speaking'){
+        synth.pause();
+        setState('paused');
+      } else if (state === 'paused'){
+        synth.resume();
+        setState('speaking');
+      }
+    } catch (e) {
+      status.textContent = "Lecture audio indisponible dans ce navigateur.";
+    }
+  });
+
+  window.addEventListener('beforeunload', function(){
+    try { synth.cancel(); } catch(e){}
+  });
+})();
+</script>
+</html>
