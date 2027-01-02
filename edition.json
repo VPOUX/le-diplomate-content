@@ -1,99 +1,102 @@
 {
-  "date": "2027-01-01",
-  "numero": 86,
-  "heureGeneration": "07:20",
+  "date": "2027-01-02",
+  "numero": 87,
+  "heureGeneration": "07:15",
   "sections": [
     {
       "ordre": 1,
       "rubrique": "UNE",
-      "titre": "Cuba : l'étau américain se resserre, les exilés de Miami y croient de nouveau",
-      "chapeau": "Quatre jours après les frappes sur La Havane et la rupture des relations diplomatiques, la diaspora cubaine de Miami veut croire à un basculement historique. Mais des experts interrogent déjà la réalité de la menace militaire brandie par Washington pour justifier l'opération.",
-      "dureeLectureMin": 5,
+      "titre": "Le Moyen-Orient replonge dans la guerre : nouvelles frappes américano-israéliennes sur l'Iran",
+      "chapeau": "Washington et Tel-Aviv ont lancé le 1er janvier une vague de frappes massives contre l'Iran, visant sites stratégiques et hauts responsables. Téhéran affirme avoir riposté contre des cibles américaines et israéliennes, faisant à nouveau planer la menace d'un embrasement régional.",
+      "dureeLectureMin": 6,
       "corpsArticle": [
-        "Quatre jours après les frappes américaines sur un chantier naval militaire de La Havane et la rupture des relations diplomatiques annoncée par Cuba, la crise reste à son point culminant. Le président cubain Miguel Díaz-Canel avait juré que son pays ne se rendrait jamais, reprenant la formule historique \"Patrie ou mort, nous vaincrons\", tandis que Donald Trump avait évoqué une possible riposte \"bien plus puissante\" en cas de nouvelle provocation cubaine.",
-        "Dans la presse américaine, l'accent se déplace désormais vers Miami, où la diaspora cubaine en exil voit dans les frappes la concrétisation d'un espoir vieux de plusieurs décennies : la chute du régime communiste. Pour une partie de cette communauté, qui attend ce dénouement depuis l'exil forcé des années 1960, l'opération militaire ravive un rêve politique resté en suspens depuis deux générations.",
-        "Cet optimisme tranche toutefois avec les doutes exprimés par plusieurs experts sur la réalité de la menace que Washington a invoquée pour justifier son intervention. Des analyses consacrées au programme de drones cubain, décrit comme reposant sur des pièces détournées et peu sophistiquées (\"very crude\"), relativisent la capacité offensive réelle de La Havane et interrogent la proportionnalité de la réponse américaine.",
-        "Sur le plan régional, la situation reste inchangée par rapport aux derniers jours : les alliés historiques de Cuba en Amérique latine continuent de se limiter à des déclarations de soutien sans mesure concrète, signe persistant d'un basculement politique du sous-continent vers des gouvernements plus proches de Washington.",
-        "Position de la France : la dernière prise de position connue du Quai d'Orsay remonte au 28 décembre, exprimant sa \"grave préoccupation\" après les frappes et appelant à la désescalade et au dialogue. Sur le réseau X, Emmanuel Macron avait qualifié l'opération de violation du droit international, appelant Washington à la retenue et rappelant qu'une intervention militaire ne produit jamais le changement que les peuples doivent porter eux-mêmes. Aucune déclaration officielle française plus récente n'a été identifiée à ce stade."
+        "Le 1er janvier, les forces américaines et israéliennes ont lancé une nouvelle campagne de frappes contre l'Iran, mêlant tirs de missiles, frappes aériennes et drones. Donald Trump a présenté l'opération comme une réponse à ce qu'il a qualifié de « conduite de plus en plus provocatrice » de Téhéran. Plusieurs médias, dont CNN et Al Jazeera, rapportent que les frappes ont visé des sites soupçonnés d'abriter des programmes d'armes chimiques ainsi que des installations nucléaires, notamment le site souterrain de Pickaxe Mountain, dans la province d'Ispahan, que Washington avait déjà visé lors de précédentes campagnes depuis le début de 2026.",
+        "Selon plusieurs sources de presse, l'opération aurait également visé des responsables de haut rang, certains médias évoquant une tentative d'assassinat contre le dirigeant suprême iranien Mojtaba Khamenei, information non confirmée de façon indépendante et dont le sort demeure, à l'heure de la rédaction de cette édition, incertain. Les agences de presse continuent de faire état de versions divergentes sur l'ampleur exacte des cibles touchées et sur le bilan humain, ce qui invite à la prudence sur ces premiers éléments.",
+        "Téhéran a annoncé avoir engagé des « frappes lourdes et dévastatrices » contre des cibles américaines et israéliennes. Les Gardiens de la révolution affirment avoir visé des bases américaines dans le Golfe, tandis que l'Arabie saoudite dit avoir intercepté cinq missiles tirés depuis le territoire iranien. Donald Trump a averti Téhéran que toute frappe contre des infrastructures énergétiques régionales entraînerait, selon ses mots, la destruction de l'ensemble des infrastructures du régime.",
+        "Cette nouvelle escalade s'inscrit dans un conflit plus large engagé depuis le début de l'année 2026 autour du programme nucléaire iranien, ponctué de plusieurs vagues de frappes et de ripostes. Sur le plan intérieur américain, la Financial Times souligne que le président Trump assume ce regain de confrontation en dépit d'une opinion publique majoritairement opposée à une implication prolongée, à quelques jours de l'arrivée des démocrates à la tête du Congrès.",
+        "Conséquence immédiate de cette flambée de tensions, le Royaume-Uni a de nouveau retiré son personnel diplomatique de Téhéran, évoquant le risque de nouvelles frappes américaines. Les prix du pétrole ont grimpé dans l'anticipation d'une poursuite des hostilités, selon la Financial Times.",
+        "Position de la France : aucune réaction officielle française spécifique à cette nouvelle vague de frappes du 1er janvier n'a pu être identifiée à l'heure de la rédaction de cette édition. Lors des précédents épisodes du conflit en 2026, Paris avait constamment appelé, par la voix de l'Élysée et du Quai d'Orsay, à la retenue de toutes les parties et à éviter toute escalade incontrôlée, tout en se disant prêt à participer à la défense des pays du Golfe en cas de demande de leur part. Il n'est pas possible, à ce stade, d'affirmer que cette position a été réitérée pour cet épisode précis."
       ],
       "essentiel": [
-        "Quatre jours après les frappes sur La Havane, la crise diplomatique reste à son point culminant entre Washington et Cuba.",
-        "À Miami, une partie de la diaspora cubaine exilée veut croire à la chute prochaine du régime communiste.",
-        "Des experts questionnent la réalité de la menace militaire cubaine invoquée par Washington pour justifier l'opération.",
-        "La position française la plus récente connue date du 28 décembre ; aucune déclaration plus récente identifiée."
+        "Frappes américano-israéliennes massives sur l'Iran le 1er janvier, visant sites stratégiques et hauts responsables",
+        "Téhéran affirme avoir riposté contre des cibles américaines et saoudiennes ; bilan et détails encore incertains",
+        "Le Royaume-Uni retire à nouveau ses diplomates de Téhéran, les prix du pétrole remontent",
+        "Aucune réaction officielle française identifiée à ce stade pour cet épisode précis"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 2,
       "rubrique": "GEOPOLITIQUE",
-      "titre": "Ukraine : une deuxième trêve sous tension ; Iran, la nervosité des marchés",
-      "chapeau": "Après l'échec largement constaté de la trêve de Noël, la pause du Nouvel An s'ouvre dans la défiance entre Moscou et Kyiv. Au Moyen-Orient, les propos de Donald Trump sur l'Iran n'ont pas suffi à calmer les marchés pétroliers.",
-      "dureeLectureMin": 6,
+      "titre": "Cuba, Venezuela : l'Amérique latine et les Caraïbes sous la pression de Washington",
+      "chapeau": "Au-delà de l'Iran, deux dossiers occupent la diplomatie américaine dans l'hémisphère occidental : la contestation persistante autour des frappes contre Cuba, et la gestion de l'après-Maduro au Venezuela.",
+      "dureeLectureMin": 5,
       "corpsArticle": [
-        "La trêve de Noël, censée durer 48 heures sous médiation américaine, s'est soldée par des accusations réciproques de violations massives : le ministère russe de la Défense a fait état de plusieurs milliers d'entorses ukrainiennes (3 556 selon Moscou), tandis que l'état-major ukrainien a dénoncé plus de 7 000 violations russes. Vladimir Poutine a néanmoins estimé que le cessez-le-feu avait été \"globalement respecté\", une appréciation que Kyiv ne partage pas.",
-        "C'est dans ce climat de défiance que s'est ouverte, dans la nuit du 31 décembre au 1er janvier, la deuxième des trois pauses négociées sous l'égide de Washington : la trêve du Nouvel An, censée durer jusqu'au 1er ou au 2 janvier selon les versions (les autorités russes et ukrainiennes ne s'accordent pas sur l'heure exacte d'expiration). Moscou a par ailleurs refusé toute prolongation de la trêve au-delà des trois pauses déjà actées, malgré les appels de Kyiv à couvrir l'ensemble de la période des fêtes. La troisième pause, celle du Noël orthodoxe, est prévue du 6 au 8 janvier.",
-        "Position de la France : le 24 décembre, la France, l'Allemagne, le Royaume-Uni, l'Italie et la Pologne, aux côtés des présidents du Conseil européen et de la Commission européenne, avaient appelé conjointement à un \"cessez-le-feu total et continu\" pour toute la période des fêtes. Un conseiller de la présidence française avait indiqué vouloir prolonger la trêve au-delà du 8 janvier pour ouvrir la voie à un armistice puis à des négociations. Aucune déclaration officielle française plus récente, spécifique à la trêve du Nouvel An, n'a été identifiée à ce stade.",
-        "Au Moyen-Orient, Donald Trump a affirmé qu'aucune nouvelle frappe contre l'Iran n'était \"imminente\". Cette assurance n'a toutefois pas rassuré les marchés : les prix du pétrole et les rendements des bons du Trésor américain ont progressé, les investisseurs redoutant une reprise des hostilités après plusieurs épisodes d'escalade survenus au cours de l'année 2026.",
-        "Position de la France : aucune réaction officielle française n'a été identifiée à ce stade concernant ces développements sur l'Iran. Lors des précédents épisodes d'escalade en 2026, Paris avait appelé \"toutes les parties à la retenue\", mais cette position, antérieure et générale, ne saurait être présentée comme une réaction aux informations du jour."
+        "Les frappes américaines du 28 décembre contre des installations attribuées à un programme de drones et de missiles cubain continuent de susciter la controverse. La Maison Blanche a présenté l'opération, menée par le Commandement Sud, comme la neutralisation d'une menace militaire émergente au large des côtes américaines, Donald Trump invoquant explicitement la doctrine Monroe. Le secrétaire à la Défense Pete Hegseth a affirmé disposer de renseignements sur un programme clandestin d'assemblage et de test de drones d'attaque à Cuba.",
+        "Plusieurs experts en sécurité et des élus américains, dont le représentant démocrate Gregory Meeks, contestent la réalité ou l'ampleur de la menace invoquée et qualifient l'opération d'illégale, faute d'autorisation du Congrès. La Havane dément disposer d'un tel programme. Le secrétaire d'État Marco Rubio doit être auditionné le 27 janvier par la commission des Affaires étrangères du Sénat, où les justifications de l'administration seront examinées.",
+        "Position de la France : le 28 décembre, Emmanuel Macron a dénoncé sur les réseaux sociaux une action menée en violation du droit international et appelé les États-Unis à la retenue, rappelant que l'ingérence militaire ne produit jamais le changement que seuls les peuples peuvent mener pour eux-mêmes. Le Quai d'Orsay a de son côté fait état d'une « grave préoccupation » et plaidé pour la désescalade, la retenue et le dialogue. Cette position a suscité des critiques politiques internes, certains responsables, dont Dominique de Villepin et Jean-Luc Mélenchon, jugeant la réaction du gouvernement trop prudente.",
+        "Au Venezuela, la situation reste marquée par les suites de la capture de Nicolás Maduro par les forces américaines le 3 janvier 2026. La vice-présidente Delcy Rodríguez, devenue présidente par intérim, dirige un pouvoir où l'appareil du parti au pouvoir reste largement en place, tandis que l'opposition dénonce une atmosphère toujours « très autoritaire ». L'Assemblée nationale vénézuélienne a approuvé un budget 2027 en hausse de 39 % par rapport à l'année précédente, signe d'une tentative de normalisation économique, alors que des élections sont espérées par Washington d'ici 2027 ou 2028.",
+        "Position de la France : aucune réaction officielle française n'a pu être identifiée concernant l'évolution récente de la situation vénézuélienne."
       ],
       "essentiel": [
-        "La trêve de Noël s'est soldée par des accusations réciproques de plusieurs milliers de violations entre Moscou et Kyiv.",
-        "La trêve du Nouvel An (31 décembre-1er/2 janvier) s'ouvre dans la défiance ; Moscou refuse toute prolongation au-delà des trois pauses prévues.",
-        "La France et quatre partenaires européens avaient réclamé le 24 décembre un cessez-le-feu \"total et continu\" ; rien de plus récent identifié.",
-        "Trump écarte toute frappe \"imminente\" sur l'Iran, mais pétrole et rendements obligataires grimpent sur fond de craintes d'escalade."
+        "Frappes du 28 décembre contre Cuba : controverse persistante sur la réalité de la menace invoquée, audition de Rubio prévue le 27 janvier",
+        "France : Macron et le Quai d'Orsay ont dénoncé une violation du droit international et appelé à la désescalade",
+        "Venezuela : transition post-Maduro sous Delcy Rodríguez, budget 2027 en forte hausse, élections espérées en 2027-2028",
+        "Aucune réaction officielle française identifiée sur le dossier vénézuélien"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 3,
       "rubrique": "GEOECONOMIE",
-      "titre": "Guerre commerciale : Trump frappe l'automobile canadienne, le cuivre s'envole",
-      "chapeau": "Washington relève à 35 % les droits de douane sur les voitures canadiennes, provoquant la colère d'Ottawa, tandis qu'une nouvelle taxe sur le cuivre raffiné entre en vigueur ce 1er janvier.",
+      "titre": "Guerre commerciale et minéraux critiques : Washington durcit le ton face au Canada et à la Chine",
+      "chapeau": "Nouvelle salve tarifaire contre le Canada, difficultés du programme américain de stockage de minéraux critiques, et perspectives économiques mondiales assombries pour 2027 : la géoéconomie reste dominée par l'agenda commercial de Washington.",
       "dureeLectureMin": 5,
       "corpsArticle": [
-        "Donald Trump a annoncé une hausse à 35 % des droits de douane sur les véhicules canadiens, une nouvelle escalade dans la guerre commerciale qui oppose Washington à Ottawa depuis plusieurs mois. Le premier ministre canadien Mark Carney a vivement réagi, avertissant que cette décision risquait de \"rompre l'économie mondiale\" et d'aggraver une crise du coût de la vie déjà sensible pour les ménages canadiens comme américains, compte tenu du poids de l'industrie automobile dans les échanges entre les deux pays.",
-        "Le même 1er janvier marque l'entrée en vigueur d'une nouvelle taxe américaine de 15 % sur les importations de cuivre raffiné, une mesure distincte des droits déjà appliqués aux produits dérivés du cuivre. Cette annonce a provoqué une envolée des cours du cuivre, les opérateurs anticipant une contraction de l'offre disponible sur le marché américain. Selon le calendrier annoncé, ce taux pourrait doubler pour atteindre 30 % au 1er janvier 2028.",
-        "Ces annonces interviennent alors que Wall Street clôture une année 2026 marquée par sa plus faible performance depuis 2022 : la hausse des taux d'intérêt et les inquiétudes entourant les dépenses massives liées à l'intelligence artificielle ont mis un coup d'arrêt à un rallye boursier jusque-là soutenu, alimentant une prudence accrue des marchés à l'entrée de 2027."
+        "La Financial Times rapporte que Donald Trump s'apprête à frapper les automobiles canadiennes d'un droit de douane de 35 %, une nouvelle escalade dans la guerre commerciale qui oppose Washington à Ottawa depuis 2025. Cette annonce s'ajoute à une série de mesures tarifaires imposées au Canada depuis juillet 2025, date à laquelle un premier relèvement à 35 % avait déjà touché une large part des importations canadiennes, à l'exception des biens couverts par l'accord USMCA. Des droits spécifiques de 50 % sur certains biens canadiens liés au secteur automobile avaient également été introduits à l'été 2026.",
+        "Le programme américain de stockage stratégique de minéraux critiques, baptisé « Project Vault » et doté d'environ 12 milliards de dollars, peine à conclure des accords d'importation significatifs, selon la Financial Times. Conçu comme un partenariat public-privé distinct du stock de défense national, ce programme vise à sécuriser l'approvisionnement américain en minéraux listés comme critiques par l'agence géologique américaine. Des analystes, notamment du Center for Strategic and International Studies et du Columbia's Center on Global Energy Policy, relèvent une tension de fond : faute d'alternatives suffisantes, une partie des approvisionnements continuerait de transiter par la Chine, ce qui limiterait la portée stratégique de l'initiative face à Pékin.",
+        "Sur le plan macroéconomique, la Financial Times évoque un « mur d'inquiétudes » pour les marchés en 2027, citant l'inflation, l'essor de l'automatisation et l'endettement comme principaux facteurs de risque pour une année qui pourrait s'avérer, selon plusieurs analystes cités, terne voire compliquée pour les investisseurs."
       ],
       "essentiel": [
-        "Trump relève à 35 % les droits de douane sur les voitures canadiennes ; Carney dénonce un risque de \"rupture de l'économie mondiale\".",
-        "Une nouvelle taxe de 15 % sur le cuivre raffiné entre en vigueur ce 1er janvier, provoquant une envolée des cours.",
-        "Wall Street termine 2026 sur sa pire performance depuis 2022, entre hausse des taux et inquiétudes sur les dépenses liées à l'IA."
+        "Nouveau droit de douane de 35 % annoncé par Washington sur les automobiles canadiennes",
+        "Le programme américain « Project Vault » (12 Md$) peine à sécuriser ses importations de minéraux critiques",
+        "Une partie des approvisionnements resterait dépendante de la Chine malgré l'objectif affiché de s'en affranchir",
+        "Les marchés entrent dans 2027 avec un « mur d'inquiétudes » : inflation, automatisation, endettement"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 4,
       "rubrique": "FRANCE",
-      "titre": "Ce qui change pour les Français au 1er janvier 2027",
-      "chapeau": "Pensions revalorisées, gaz et tabac plus chers, chèque énergie avancé : tour d'horizon des mesures qui entrent en vigueur ce 1er janvier pour les ménages français.",
-      "dureeLectureMin": 3,
+      "titre": "Budget 2027 : le tournant fiscal entre en vigueur, sur fond de survie politique du gouvernement",
+      "chapeau": "Définitivement adopté à l'Assemblée nationale après sept recours au 49.3, le budget 2027 entre en application avec son lot de hausses ciblées d'impôts, tandis que la séquence politique de fin d'année laisse le gouvernement Lecornu en sursis.",
+      "dureeLectureMin": 4,
       "corpsArticle": [
-        "Plusieurs mesures économiques et sociales entrent en vigueur ce 1er janvier 2027. Les pensions de retraite de base sont revalorisées de 1,8 %, tandis que le chèque énergie, destiné aux ménages modestes, sera envoyé dès le 14 janvier, soit bien plus tôt que l'année précédente où son versement n'intervenait qu'en avril.",
-        "À l'inverse, plusieurs dépenses du quotidien augmentent. Le prix repère du gaz publié par la Commission de régulation de l'énergie (CRE) progresse de 3,9 % TTC. Certains paquets de cigarettes voient leur prix grimper jusqu'à 1,40 euro. Les tarifs postaux relevant du service universel augmentent en moyenne de 6,73 %, et les tarifs des transports en Île-de-France de 2,8 %.",
-        "Les soldes d'hiver, elles, débuteront le 6 janvier dans la majorité des départements métropolitains. Par ailleurs, la loi sur l'aide à mourir, dont le vote définitif est intervenu en 2026, est attendue pour une entrée en vigueur au cours du mois de janvier, une échéance encore à confirmer dans le détail de son calendrier d'application."
+        "Le projet de loi de finances pour 2027 a été définitivement adopté par l'Assemblée nationale le 18 décembre dernier, au terme d'un parcours parlementaire mouvementé marqué par sept recours à l'article 49.3 et deux motions de censure, toutes deux rejetées grâce à l'abstention du Rassemblement national. Le texte, transmis au Conseil constitutionnel pour examen de conformité, devait être publié au Journal officiel avant le 31 décembre pour s'appliquer dès le 1er janvier 2027.",
+        "Le gouvernement de Sébastien Lecornu avait écarté toute hausse généralisée de l'impôt sur le revenu, mais le texte comporte plusieurs mesures ciblées : réduction de l'abattement fiscal sur les pensions de retraite, ramené d'environ 4 500 à 3 000 euros, fiscalisation de certaines indemnités liées aux arrêts maladie de longue durée, et revalorisation du barème de l'impôt sur le revenu de 2,2 % pour tenir compte de l'inflation. Des organisations patronales, dont le Medef, ont dénoncé un alourdissement des impôts et charges pesant sur les entreprises, évalué à environ 20 milliards d'euros.",
+        "Sur le plan social, le chèque énergie doit être versé aux ménages éligibles dès janvier 2027, et les pensions de retraite ont été revalorisées au 1er janvier. Sur le plan politique, la séquence budgétaire laisse un gouvernement fragilisé mais maintenu en fonction, dans un climat déjà marqué par les spéculations sur l'élection présidentielle de 2027, où plusieurs personnalités, dont François Bayrou et Dominique de Villepin, laissent planer l'hypothèse d'une candidature."
       ],
       "essentiel": [
-        "Les pensions de retraite de base sont revalorisées de 1,8 % au 1er janvier.",
-        "Gaz (+3,9 %), tabac (jusqu'à +1,40 €) et tarifs postaux (+6,73 %) augmentent ; le chèque énergie est envoyé dès le 14 janvier.",
-        "Les soldes d'hiver débutent le 6 janvier ; la loi sur l'aide à mourir est attendue en janvier, calendrier précis à confirmer."
+        "Budget 2027 définitivement adopté le 18 décembre après sept 49.3, examiné par le Conseil constitutionnel",
+        "Hausses ciblées : abattement retraite réduit, fiscalisation de certains arrêts maladie, barème revalorisé de 2,2 %",
+        "Chèque énergie versé dès janvier, pensions revalorisées au 1er janvier",
+        "Gouvernement Lecornu maintenu grâce à l'abstention du RN, dans un climat pré-présidentielle 2027"
       ],
       "signature": "Par la rédaction du Diplomate"
     },
     {
       "ordre": 5,
       "rubrique": "REGARD_DIPLOMATE",
-      "titre": "Une trêve n'est pas une paix",
-      "dureeLectureMin": 2,
+      "titre": "La tentation du fait accompli",
+      "dureeLectureMin": 3,
       "corpsArticle": [
-        "L'actualité de ce début d'année offre une illustration presque clinique d'un principe ancien de la diplomatie : une cessation des hostilités négociée dans l'urgence, sans mécanisme de vérification ni volonté partagée d'aboutir, ne vaut guère mieux que son absence. La trêve de Noël entre la Russie et l'Ukraine, donnée pour respectée par Moscou et dénoncée comme violée des milliers de fois par Kyiv, illustre combien un cessez-le-feu peut devenir un simple répit tactique pour les belligérants plutôt qu'un premier pas vers un règlement. La trêve du Nouvel An qui s'ouvre aujourd'hui portera la même ambiguïté tant qu'aucune des parties n'aura d'intérêt réel à transformer la pause en processus.",
-        "La crise cubaine invite à une réflexion symétrique, sur les limites du changement de régime importé de l'extérieur. L'histoire diplomatique du XXe siècle, de la baie des Cochons aux printemps arabes, suggère qu'une pression militaire ou économique externe peut fragiliser un pouvoir sans pour autant produire la transition démocratique espérée par ceux qui la soutiennent depuis l'exil. C'est un point de vue éditorial, non un pronostic : l'issue cubaine reste, à ce jour, largement ouverte."
+        "Trois dossiers de cette édition, l'Iran, Cuba et, dans une moindre mesure, le Venezuela, partagent un même ressort : le recours à la force militaire justifié a posteriori, souvent par une doctrine ancienne réactivée plutôt que par un mandat international construit en amont. La doctrine Monroe invoquée pour Cuba, comme les frappes préventives répétées contre l'Iran, illustrent une diplomatie qui agit d'abord et explique ensuite, reléguant le droit international et les instances multilatérales au rang de chambre d'enregistrement plutôt que d'arbitre. Ce schéma n'est pas nouveau dans l'histoire des relations internationales, mais sa répétition rapprochée, sur plusieurs théâtres distincts en l'espace de quelques mois, interroge sur l'érosion progressive du coût politique et diplomatique que représentait, autrefois, le franchissement de ce seuil.",
+        "Face à cette dynamique, la posture française d'appel systématique à la « retenue » et à la « désescalade » peut sembler, à certains, en décalage avec l'urgence des situations. Elle correspond pourtant à un registre classique de diplomatie de puissance moyenne : ne pas endosser l'action, sans pour autant rompre les canaux de dialogue avec son auteur. Ce choix, qui relève ici d'une lecture éditoriale et non d'un constat établi, a un prix, celui d'une visibilité diplomatique modeste face à des crises où l'attention se polarise sur les seuls acteurs de la force. Mais il préserve, pour l'avenir, une capacité de médiation que l'alignement inconditionnel, dans un sens comme dans l'autre, tendrait à dissoudre."
       ],
       "essentiel": [
-        "Un cessez-le-feu sans mécanisme de vérification ni volonté partagée reste un répit tactique, non un pas vers la paix.",
-        "La pression extérieure fragilise parfois un pouvoir sans garantir la transition démocratique espérée par ses opposants en exil.",
-        "Point de vue éditorial : l'issue des crises cubaine et ukrainienne reste ouverte à ce stade."
+        "Un même ressort relie Iran, Cuba et Venezuela : l'action militaire justifiée après coup par une doctrine réactivée",
+        "La répétition de ces précédents interroge sur l'érosion du coût politique du franchissement de ce seuil",
+        "La retenue diplomatique française, lecture éditoriale : visibilité modeste mais capacité de médiation préservée"
       ],
       "signature": "L'éditorial du Diplomate"
     }
